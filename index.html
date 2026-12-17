@@ -1,0 +1,118 @@
+---
+layout: default
+body_class: home
+seo_title: "Curtain Call: Meeting Alerts for Mac"
+description: "A Mac menu bar app that takes over every screen just before the meetings that matter, joins the call with one keystroke, and stays quiet for focus blocks, holidays and broadcasts."
+---
+{%- assign t = site.data.i18n.en -%}
+{%- assign s = site.data.site -%}
+<section class="hero">
+  <div class="curtain curtain-l" aria-hidden="true"></div>
+  <div class="curtain curtain-r" aria-hidden="true"></div>
+  <div class="beam" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ t.hero.eyebrow }}</p>
+      <h1>{{ t.hero.title }}</h1>
+      <p class="lead">{{ t.hero.lead }}</p>
+      {% include store-cta.html %}
+      <p class="fine">{{ t.hero.note }}</p>
+    </div>
+    <div class="demo" role="img" aria-label="Curtain Call's full-screen alert for a meeting called {{ t.demo.title }}, with Join, Snooze and Dismiss.">
+      <div class="alert" aria-hidden="true">
+        <p class="alert-when">{{ t.demo.starts }}</p>
+        <p class="alert-count" data-countdown="42">0:42</p>
+        <h2 class="alert-title">{{ t.demo.title }}</h2>
+        <p class="alert-meta">{{ t.demo.time }}<br>{{ t.demo.with }}</p>
+        <div class="alert-actions">
+          <span class="alert-join">{{ t.demo.join }} <kbd>{{ t.demo.joinkey }}</kbd></span>
+          <span class="alert-sec">{{ t.demo.snooze }} <kbd>{{ t.demo.snoozekey }}</kbd></span>
+          <span class="alert-sec">{{ t.demo.dismiss }} <kbd>{{ t.demo.dismisskey }}</kbd></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2 class="section-title">{{ t.steps.title }}</h2>
+    <ol class="steps">
+      {%- for i in t.steps.items %}
+      <li><span class="step-n">{{ forloop.index }}</span><h3>{{ i.h }}</h3><p>{{ i.p }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <div class="wrap why-grid">
+    <div class="why-copy">
+      <p class="eyebrow">{{ t.why.eyebrow }}</p>
+      <h2 class="section-title left">{{ t.why.title }}</h2>
+      <p class="lead">{{ t.why.lead }}</p>
+      <ul class="points">
+        {%- for p in t.why.points %}
+        <li><h3>{{ p.h }}</h3><p>{{ p.p }}</p></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="menu-mock" role="img" aria-label="Curtain Call's menu listing today's events, each marked as will alert or won't alert with the reason.">
+      <ul aria-hidden="true">
+        {%- for e in t.why.list %}
+        <li class="{% if e.ok %}ok{% else %}no{% endif %}">
+          <span class="dot"></span>
+          <span class="ev"><strong>{{ e.t }}</strong><small>{{ e.m }}</small></span>
+          <span class="verdict"><em>{% if e.ok %}{{ t.why.will }}{% else %}{{ t.why.wont }}{% endif %}</em><small>{{ e.r }}</small></span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2 class="section-title">{{ t.features.title }}</h2>
+    <div class="features">
+      {%- for f in t.features.items %}
+      <article><h3>{{ f.h }}</h3><p>{{ f.p }}</p></article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band pricing" id="pricing">
+  <div class="wrap">
+    <h2 class="section-title">{{ t.pricing.title }}</h2>
+    <p class="lead center">{{ t.pricing.lead }}</p>
+    <div class="plans">
+      <article class="plan plan-year">
+        <h3>{{ t.pricing.year.name }}</h3>
+        <p class="price">{{ t.pricing.year.price }}<span>{{ t.pricing.year.per }}</span></p>
+        <p class="trial">{{ s.trial_days }} days free</p>
+        <p>{{ t.pricing.year.note }}</p>
+      </article>
+      <article class="plan">
+        <h3>{{ t.pricing.life.name }}</h3>
+        <p class="price">{{ t.pricing.life.price }}<span>{{ t.pricing.life.per }}</span></p>
+        <p class="trial">&nbsp;</p>
+        <p>{{ t.pricing.life.note }}</p>
+      </article>
+    </div>
+    <p class="fine center">{{ t.pricing.both }}</p>
+    <div class="center">{% include store-cta.html %}</div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap narrow">
+    <h2 class="section-title">{{ t.faq.title }}</h2>
+    {%- for i in t.faq.items %}
+    <details><summary>{{ i.q }}</summary><p>{{ i.a }}</p></details>
+    {%- endfor %}
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for i in t.faq.items %}{"@type":"Question","name":{{ i.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ i.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

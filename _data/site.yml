@@ -1,0 +1,13 @@
+name: Curtain Call
+store_name: "Curtain Call: Meeting Alerts"
+domain: curtaincall.wwarby.com
+tagline: Never miss your cue.
+api: https://curtaincall-api.wwarby.com
+turnstile_sitekey: ""   # set when the Turnstile widget exists
+price_year: "$14.99"
+price_lifetime: "$39.99"
+trial_days: 14
+store:
+  live: false
+  url: ""
+updated_privacy: "17 December 2026"

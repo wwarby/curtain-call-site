@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://curtaincall.wwarby.com/sitemap.xml

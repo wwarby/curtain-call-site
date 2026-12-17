@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import worker from './src/index.js';
+const env = { TO_EMAIL: 'to@x', FROM_EMAIL: 'from@x', ALLOWED_ORIGINS: 'https://curtaincall.wwarby.com', TURNSTILE_HOSTNAMES: 'curtaincall.wwarby.com', APP_NAME: 'CC', TURNSTILE_SECRET: 's', RESEND_API_KEY: 'k' };
+const mk = fields => { const f = new FormData(); for (const [k, v] of Object.entries(fields)) f.append(k, v); return new Request('https://api/contact', { method: 'POST', headers: { origin: 'https://curtaincall.wwarby.com' }, body: f }); };
+const fake = ({ ok = true, hostname = 'curtaincall.wwarby.com' } = {}) => { const sent = []; globalThis.fetch = async (u, o) => { if (String(u).includes('siteverify')) return Response.json({ success: ok, hostname }); sent.push(JSON.parse(o.body)); return new Response('{}'); }; return sent; };
+const good = { name: 'A', email: 'a@b.co', message: 'hi <b>', 'cf-turnstile-response': 't' };
+test('sends with a valid token', async () => { const sent = fake(); const r = await worker.fetch(mk(good), env); assert.equal(r.status, 200); assert.equal(sent[0].reply_to, 'a@b.co'); assert.ok(sent[0].html.includes('&lt;b&gt;')); });
+test('rejects a missing token', async () => { const sent = fake(); const r = await worker.fetch(mk({ ...good, 'cf-turnstile-response': '' }), env); assert.equal(r.status, 400); assert.equal(sent.length, 0); });
+test('rejects the wrong hostname', async () => { fake({ hostname: 'evil.com' }); assert.equal((await worker.fetch(mk(good), env)).status, 400); });
+test('honeypot sends nothing', async () => { const sent = fake(); await worker.fetch(mk({ ...good, website: 'x' }), env); assert.equal(sent.length, 0); });
+test('rejects other origins', async () => { fake(); const q = mk(good); q.headers.set('origin', 'https://evil.com'); assert.equal((await worker.fetch(q, env)).status, 403); });

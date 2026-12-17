@@ -1,0 +1,9 @@
+{%- assign t = site.data.i18n.en -%}
+<div class="cta-block">
+  {%- if site.data.site.store.live %}
+  <a class="btn btn-primary" href="{{ site.data.site.store.url }}">{{ t.cta.store }}</a>
+  {%- else %}
+  <span class="btn btn-primary is-soon">{{ t.cta.soon }}</span>
+  {%- endif %}
+  <p class="cta-note">{{ t.cta.try }} · {{ t.cta.requires }}</p>
+</div>

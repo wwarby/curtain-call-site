@@ -1,0 +1,7 @@
+title: Curtain Call
+url: https://curtaincall.wwarby.com
+lang: en
+permalink: pretty
+exclude: [scripts, contact-worker, README.md, Gemfile, Gemfile.lock, node_modules, vendor]
+plugins: []
+sass: {style: compressed}

@@ -1,0 +1,25 @@
+---
+layout: default
+seo_title: Curtain Call support
+description: Get help with Curtain Call, the Mac meeting alert app. Answers to common questions and a form to contact the developer.
+---
+<section class="page wrap narrow">
+  <h1>Support</h1>
+  <p class="lead">Something not working, or an idea to share? Send a message and I'll reply by email.</p>
+  <form id="contact" class="form" method="post" action="{{ site.data.site.api }}/contact" enctype="multipart/form-data" data-sitekey="{{ site.data.site.turnstile_sitekey }}">
+    <label>Your name<input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+    <label>What's happening?<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+    <label>Screenshots or logs (optional)<input name="files" type="file" multiple accept="image/*,video/*,.pdf,.txt,.log,.zip"></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="cf-turnstile" data-appearance="interaction-only"></div>
+    <button class="btn btn-primary" type="submit">Send message</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+  <h2>Quick answers</h2>
+  <details><summary>Nothing alerts at all</summary><p>Curtain Call needs an active trial or purchase to alert, so open its menu and check there first. Then check that the calendar the event is on is switched on in Settings, and that macOS Calendar access is allowed in System Settings › Privacy &amp; Security › Calendars. The menu shows each event's reason for alerting or not.</p></details>
+  <details><summary>An event alerted that shouldn't have</summary><p>Right-click it in the menu and choose never alert for this event or this series. To catch a whole kind of event, add a rule in Settings. It shows what it would change before you save it.</p></details>
+  <details><summary>My Google or Microsoft calendar needs signing in again</summary><p>Open Settings, find the account, and sign in again. The macOS Calendar copy is used meanwhile, so alerts keep working.</p></details>
+  <details><summary>How do I restore my purchase?</summary><p>On the Curtain Call paywall choose Restore Purchases. It finds anything bought with your Apple Account, including Family Sharing.</p></details>
+  <details><summary>How do I cancel the subscription?</summary><p>In the App Store, open your account, then Subscriptions, and choose Curtain Call. Cancel at least a day before the trial or the year ends.</p></details>
+</section>

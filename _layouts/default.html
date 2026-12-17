@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+{%- if page.url == '/' %}{% include ld-app.html %}{% endif %}
+{%- if page.ld %}{{ page.ld }}{% endif %}
+</head>
+<body class="{{ page.body_class }}">
+<a class="skip" href="#main">Skip to content</a>
+{% include header.html %}
+<main id="main">
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

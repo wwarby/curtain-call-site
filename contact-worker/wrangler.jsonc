@@ -1,0 +1,14 @@
+{
+  "name": "curtaincall-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "curtaincall-api.wwarby.com", "custom_domain": true }],
+  "vars": {
+    "TO_EMAIL": "curtaincall@wwarby.com",
+    "FROM_EMAIL": "Curtain Call website <curtaincall-site@wwarby.com>",
+    "ALLOWED_ORIGINS": "https://curtaincall.wwarby.com",
+    "TURNSTILE_HOSTNAMES": "curtaincall.wwarby.com",
+    "APP_NAME": "Curtain Call"
+  },
+  "unsafe": { "bindings": [{ "name": "LIMITER", "type": "ratelimit", "namespace_id": "4201", "simple": { "limit": 5, "period": 60 } }] }
+}

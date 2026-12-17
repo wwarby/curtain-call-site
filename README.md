@@ -4,5 +4,5 @@ Plain Jekyll, served by GitHub Pages at curtaincall.wwarby.com (`CNAME`). Englis
 
 - Build: `LANG=C.UTF-8 LC_ALL=C.UTF-8 JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build`
 - Favicons, touch icon and social image: `node scripts/favicons.mjs && python3 scripts/ico.py` (source `favicon.svg`, `scripts/og.html`).
-- `contact-worker/`: Cloudflare Worker behind the support form (see its README). Not deployed yet.
+- `contact-worker/`: Cloudflare Worker behind the support form (see its README). Deployed as `curtaincall-contact` on curtaincall-api.wwarby.com.
 - The hero alert and the menu list are HTML mock-ups, not screenshots; swap in real captures when wanted.

@@ -14,16 +14,36 @@ hero:
   lead: Curtain Call takes over every screen just before the meetings that matter, and puts you in the call with one keystroke. Focus blocks, broadcasts you never answered and holidays stay out of the spotlight.
   note: "Zoom, Google Meet, Microsoft Teams, Webex and more. Your calendar stays on your Mac."
 demo:
+  menubar: in 1 min
+  clock: Thu 9:59 AM
+  starts: Starts in 42 seconds
   title: Weekly planning
-  starts: Starts in
-  time: 10:00 – 10:30
-  with: "Calendar: Work · Zoom"
+  time: "10:00 – 10:30 AM  ·  Work"
   join: Join Zoom
-  snooze: Snooze
+  snooze1: Snooze 1 min
+  snooze5: Snooze 5 min
   dismiss: Dismiss
-  joinkey: Return
-  snoozekey: S
-  dismisskey: Esc
+  hint: Return to join · Esc to dismiss · 1 or 2 to snooze
+  ignore: Don't alert me about this again…
+banner:
+  starts: Starts in 1 minute
+  title: Weekly planning
+  time: "10:00 – 10:30 AM  ·  Work"
+  note: You're on a call, so this stays small. It fills the screen when the call ends.
+menu:
+  next: {title: Weekly planning, detail: "Next alert, in 4 minutes"}
+  synced: Synced 9:56 AM
+  days:
+    - day: Today
+      items:
+        - {t: Weekly planning, time: 10:00 – 10:30 AM, color: "#4a86e8", join: true, rep: true}
+        - {t: Company all-hands, time: 11:00 – 11:45 AM, color: "#a479e2", off: true, why: "You haven't responded"}
+        - {t: 1:1 with Sam, time: 2:30 – 3:00 PM, color: "#16a765", join: true, rep: true}
+        - {t: Deep focus, time: 3:00 – 5:00 PM, color: "#4a86e8", off: true, why: Focus time}
+    - day: Tomorrow
+      items:
+        - {t: No Meeting Day, time: All day, color: "#fb4c2f", off: true, rep: true, why: All-day event}
+        - {t: Team stand-up, time: 9:30 – 9:45 AM, color: "#4a86e8", join: true, rep: true, place: Room 4B}
 steps:
   title: Three keystrokes from any screen
   items:
@@ -32,30 +52,24 @@ steps:
     - h: One key joins
       p: Press Return and the right app opens with the right link. Zoom, Meet, Teams, Webex and more are recognised, and you set which service wins when an event has two.
     - h: Or put it off
-      p: Snooze it for a few minutes. Dismiss it with Escape. Keys are held back for under a second, so the Return you were already typing never joins a call by accident.
+      p: Snooze it with 1 or 2 for a minute or five. Dismiss it with Escape. Keys are held back for under a second, so the Return you were already typing never joins a call by accident.
 why:
   eyebrow: The part that matters
   title: Alerts you can trust, because you can see why
   lead: Most meeting alerts either shout at everything or miss the one you needed. Curtain Call decides for each event, and shows its reasoning in the menu, so you never wonder why something did or didn't appear.
-  list:
-    - {t: Weekly planning, m: "10:00 · Zoom", ok: true, r: "Accepted, other people, video link"}
-    - {t: No Meeting Day, m: "All day", ok: false, r: "Long event: a block, not a meeting"}
-    - {t: Company all-hands, m: "11:00 · Zoom", ok: false, r: "You haven't responded"}
-    - {t: "1:1 with Sam", m: "14:30 · Meet", ok: true, r: "Organised by you, video link"}
-    - {t: Deep focus, m: "15:00", ok: false, r: "Focus time"}
-    - {t: Public holidays, m: "All day", ok: false, r: "Calendar is turned off"}
-  will: Will alert
-  wont: Won't alert
   points:
     - {h: Right out of the box, p: "Built-in filters skip all-day and long events, events you declined or haven't answered, free time, focus and out of office, and solo events with no video link."}
     - {h: Flip any event in a click, p: "Right-click an event to alert or ignore it, or the whole series. Your choice wins over everything else."}
     - {h: Rules that show their effect, p: "Write a rule on title, organiser, calendar, duration, time of day and more, and preview what it would change before you save."}
     - {h: It suggests, never silently learns, p: "Dismiss the same series three times without joining and Curtain Call offers to stop alerting for it. Your call."}
+call:
+  title: Quiet while you're on a call
+  lead: During a call the alert stays a small banner in the corner, with Join, Snooze and Dismiss, and fills the screen when the call ends. To know you're on a call, Curtain Call asks macOS only whether a microphone is in use. It never listens.
 features:
   title: Small, quick and well mannered
   items:
     - {h: Every calendar you have, p: "Everything in macOS Calendar (iCloud, Google, Exchange, CalDAV and subscribed calendars), or connect Google and Microsoft 365 directly for faster sync and more detail. A meeting that shows up twice alerts once."}
-    - {h: Knows when you're on a call, p: "During a call the alert stays a small banner, and fills the screen when the call ends. It only checks whether a microphone is in use. It never listens."}
+    - {h: One-off reminders, p: "Add a reminder from the menu and it takes the stage like any meeting."}
     - {h: Menu bar countdown, p: "The next meeting and the minutes to it, always in view, with today's list and a one-click pause."}
     - {h: Private by design, p: "No account, no servers, no tracking. Your events are read on your Mac and never leave it."}
     - {h: Pause when you need quiet, p: "Hold alerts for a while from the menu bar, then pick up where you left off."}

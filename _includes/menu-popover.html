@@ -1,0 +1,24 @@
+{%- assign m = site.data.i18n.en.menu -%}
+<div class="pop" role="img" aria-label="Curtain Call's menu bar window: the next alert, then a week of events where those that won't alert are greyed out with the reason.">
+  <div class="pop-in" aria-hidden="true">
+    <div class="pop-bar"><span class="pop-name"><svg class="ic"><use href="#i-masks"/></svg>Curtain Call</span><span class="pop-tools"><svg class="ic"><use href="#i-plus"/></svg><svg class="ic"><use href="#i-pause"/></svg><svg class="ic"><use href="#i-gear"/></svg><svg class="ic"><use href="#i-power"/></svg></span></div>
+    <div class="pop-banner"><svg class="ic blue"><use href="#i-bell"/></svg><div><strong>{{ m.next.title }}</strong><span>{{ m.next.detail }}</span></div><span class="pop-btn">Join</span></div>
+    <div class="pop-head"><strong>Upcoming</strong><span class="seg"><i>Today</i><i class="on">Week</i></span></div>
+    {%- for g in m.days %}
+    <div class="pop-day"><span>{{ g.day }}</span><hr></div>
+    {%- for e in g.items %}
+    <div class="pop-row{% if e.off %} off{% endif %}">
+      <span class="bar" style="background:{{ e.color }}"></span>
+      <div class="pop-txt">
+        <strong>{% if e.rep %}<svg class="ic sm"><use href="#i-repeat"/></svg>{% endif %}{{ e.t }}</strong>
+        <span>{{ e.time }}</span>
+        {%- if e.place %}<span>{{ e.place }}</span>{% endif %}
+        {%- if e.why %}<small><svg class="ic sm"><use href="#i-bell-slash"/></svg>{{ e.why }}</small>{% endif %}
+      </div>
+      {%- if e.join %}<svg class="ic blue vid"><use href="#i-video"/></svg>{% endif %}
+    </div>
+    {%- endfor %}
+    {%- endfor %}
+    <p class="pop-sync">{{ m.synced }}</p>
+  </div>
+</div>

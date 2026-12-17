@@ -1,0 +1,24 @@
+{%- assign d = site.data.i18n.en.demo -%}
+<div class="screen" role="img" aria-label="Curtain Call's full-screen alert over a Mac desktop: the countdown, the meeting title, a Join Zoom button, Snooze 1 min, Snooze 5 min and Dismiss, with the keys that trigger them.">
+  <div class="desk" aria-hidden="true">
+    <div class="win"><i></i><i></i><i></i><b></b><b></b><b class="s"></b><b></b><b class="s"></b></div>
+  </div>
+  <div class="menubar" aria-hidden="true">
+    <span class="mb-r"><svg class="ic"><use href="#i-masks"/></svg><span>{{ d.menubar }}</span><span class="mb-clock">{{ d.clock }}</span></span>
+  </div>
+  <div class="dim" aria-hidden="true">
+    <div class="tk">
+      <p class="tk-count" data-countdown="42">{{ d.starts }}</p>
+      <h2 class="tk-title">{{ d.title }}</h2>
+      <p class="tk-when">{{ d.time }}</p>
+      <div class="tk-btns">
+        <span class="mac-btn prominent big"><svg class="ic"><use href="#i-video"/></svg>{{ d.join }}</span>
+        <span class="mac-btn">{{ d.snooze1 }}</span>
+        <span class="mac-btn">{{ d.snooze5 }}</span>
+        <span class="mac-btn">{{ d.dismiss }}</span>
+      </div>
+      <p class="tk-hint">{{ d.hint }}</p>
+      <p class="tk-link">{{ d.ignore }}</p>
+    </div>
+  </div>
+</div>

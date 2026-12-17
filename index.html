@@ -7,6 +7,7 @@ description: "A Mac menu bar app that takes over every screen just before the me
 {%- assign t = site.data.i18n.en -%}
 {%- assign s = site.data.site -%}
 <section class="hero">
+  <div class="pelmet" aria-hidden="true"></div>
   <div class="curtain curtain-l" aria-hidden="true"></div>
   <div class="curtain curtain-r" aria-hidden="true"></div>
   <div class="beam" aria-hidden="true"></div>
@@ -18,19 +19,7 @@ description: "A Mac menu bar app that takes over every screen just before the me
       {% include store-cta.html %}
       <p class="fine">{{ t.hero.note }}</p>
     </div>
-    <div class="demo" role="img" aria-label="Curtain Call's full-screen alert for a meeting called {{ t.demo.title }}, with Join, Snooze and Dismiss.">
-      <div class="alert" aria-hidden="true">
-        <p class="alert-when">{{ t.demo.starts }}</p>
-        <p class="alert-count" data-countdown="42">0:42</p>
-        <h2 class="alert-title">{{ t.demo.title }}</h2>
-        <p class="alert-meta">{{ t.demo.time }}<br>{{ t.demo.with }}</p>
-        <div class="alert-actions">
-          <span class="alert-join">{{ t.demo.join }} <kbd>{{ t.demo.joinkey }}</kbd></span>
-          <span class="alert-sec">{{ t.demo.snooze }} <kbd>{{ t.demo.snoozekey }}</kbd></span>
-          <span class="alert-sec">{{ t.demo.dismiss }} <kbd>{{ t.demo.dismisskey }}</kbd></span>
-        </div>
-      </div>
-    </div>
+    <div class="demo">{% include takeover-mock.html %}</div>
   </div>
 </section>
 
@@ -47,26 +36,26 @@ description: "A Mac menu bar app that takes over every screen just before the me
 
 <section class="band why" id="why">
   <div class="wrap why-grid">
-    <div class="why-copy">
+    <div class="why-head">
       <p class="eyebrow">{{ t.why.eyebrow }}</p>
       <h2 class="section-title left">{{ t.why.title }}</h2>
       <p class="lead">{{ t.why.lead }}</p>
-      <ul class="points">
-        {%- for p in t.why.points %}
-        <li><h3>{{ p.h }}</h3><p>{{ p.p }}</p></li>
-        {%- endfor %}
-      </ul>
     </div>
-    <div class="menu-mock" role="img" aria-label="Curtain Call's menu listing today's events, each marked as will alert or won't alert with the reason.">
-      <ul aria-hidden="true">
-        {%- for e in t.why.list %}
-        <li class="{% if e.ok %}ok{% else %}no{% endif %}">
-          <span class="dot"></span>
-          <span class="ev"><strong>{{ e.t }}</strong><small>{{ e.m }}</small></span>
-          <span class="verdict"><em>{% if e.ok %}{{ t.why.will }}{% else %}{{ t.why.wont }}{% endif %}</em><small>{{ e.r }}</small></span>
-        </li>
-        {%- endfor %}
-      </ul>
+    <div class="why-shot pop-wrap">{% include menu-popover.html %}</div>
+    <ul class="points">
+      {%- for p in t.why.points %}
+      <li><h3>{{ p.h }}</h3><p>{{ p.p }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="calls">
+  <div class="wrap why-grid call-grid">
+    <div class="shot-wrap">{% include banner-mock.html %}</div>
+    <div>
+      <h2 class="section-title left">{{ t.call.title }}</h2>
+      <p class="lead">{{ t.call.lead }}</p>
     </div>
   </div>
 </section>

@@ -5,8 +5,8 @@
     const start = +el.dataset.countdown;
     let n = start;
     setInterval(() => {
-      n = n <= 1 ? start : n - 1;
-      el.textContent = `0:${String(n).padStart(2, '0')}`;
+      n = n <= 6 ? start : n - 1;
+      el.textContent = `Starts in ${n} seconds`;
     }, 1000);
   }
 
@@ -45,5 +45,17 @@
     } finally {
       btn.disabled = false;
     }
+  });
+})();
+
+// Language picker: go to the same page in the chosen language (only enabled languages are selectable).
+(() => {
+  const picker = document.getElementById('lang-picker');
+  if (!picker) return;
+  picker.addEventListener('change', () => {
+    const slug = picker.value;
+    try { localStorage.lang = slug || 'en'; } catch {}
+    const path = location.pathname.replace(/^\/[a-zA-Z-]+(?=\/)/, m => (m === '/support' || m === '/privacy' ? m : ''));
+    location.href = (slug ? `/${slug}` : '') + (path === '/' ? '/' : path);
   });
 })();

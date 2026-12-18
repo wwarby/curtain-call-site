@@ -1,0 +1,227 @@
+nav:
+  how: "Cách hoạt động"
+  pricing: "Giá"
+  faq: "Câu hỏi thường gặp"
+  support: "Hỗ trợ"
+cta:
+  soon: "Sắp có trên Mac App Store"
+  store: "Tải về từ Mac App Store"
+  try: "Dùng thử miễn phí 14 ngày, sau đó trả $7.99 một lần"
+  requires: "Yêu cầu macOS 15 trở lên"
+hero:
+  eyebrow: "Thông báo cuộc họp cho Mac"
+  title: "Đừng bao giờ bỏ lỡ cuộc họp quan trọng."
+  lead: "Curtain Call chiếm toàn màn hình ngay trước những cuộc họp quan trọng và đưa bạn vào cuộc gọi chỉ với một phím bấm. Các khoảng thời gian tập trung, thông báo phát sóng bạn chưa trả lời và ngày nghỉ sẽ không làm phiền bạn."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex và nhiều dịch vụ khác. Lịch của bạn luôn ở trên Mac."
+demo:
+  menubar: "sau 1 phút"
+  clock: "T5 09:59"
+  starts: "Bắt đầu sau 42 giây"
+  title: "Lập kế hoạch hằng tuần"
+  time: "10:00 – 10:30  ·  Công việc"
+  join: "Tham gia Zoom"
+  snooze1: "Hoãn 1 phút"
+  snooze5: "Hoãn 5 phút"
+  dismiss: "Bỏ qua"
+  hint: "Return để tham gia · Esc để bỏ qua · 1 hoặc 2 để hoãn"
+  ignore: "Đừng thông báo cho tôi về việc này nữa…"
+  turnaround: "Sau đó lúc 10:35: Đồng bộ thiết kế, chỉ còn 5 phút chuyển tiếp"
+  why: "Bạn đã chấp nhận, và cuộc họp có khách mời hoặc liên kết video"
+banner:
+  starts: "Bắt đầu sau 1 phút"
+  title: "Lập kế hoạch hằng tuần"
+  time: "10:00 – 10:30  ·  Công việc"
+  note: "Bạn đang trình bày nên thông báo này được thu nhỏ. Nó sẽ chiếm toàn màn hình khi bạn dừng lại."
+menu:
+  next: {title: "Lập kế hoạch hằng tuần", detail: "Thông báo tiếp theo sau 4 phút"}
+  synced: "Đã đồng bộ lúc 09:56"
+  days:
+    - day: "Hôm nay"
+      items:
+        - {t: "Lập kế hoạch hằng tuần", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Họp toàn công ty", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Bạn chưa trả lời"}
+        - {t: "Trao đổi 1:1 với Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Tập trung sâu", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Thời gian tập trung"}
+    - day: "Ngày mai"
+      items:
+        - {t: "Ngày không họp", time: "Cả ngày", color: "#fb4c2f", off: true, rep: true, why: "Sự kiện cả ngày"}
+        - {t: "Họp đứng nhanh của nhóm", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Phòng 4B"}
+steps:
+  title: "Ba phím từ bất kỳ màn hình nào"
+  items:
+    - h: "Xuất hiện trên mọi thứ"
+      p: "Một thông báo toàn màn hình phủ kín mọi màn hình, kể cả trên ứng dụng toàn màn hình và trên mọi Không gian, một phút trước khi cuộc họp bắt đầu. Bạn chọn báo sớm bao nhiêu và nhắc bao nhiêu lần."
+    - h: "Một phím để tham gia"
+      p: "Nhấn Return và ứng dụng phù hợp sẽ mở ra với đúng liên kết. Zoom, Meet, Teams, Webex và nhiều dịch vụ khác đều được nhận diện, và bạn chọn dịch vụ nào được ưu tiên khi một sự kiện có hai liên kết."
+    - h: "Hoặc hoãn lại"
+      p: "Hoãn bằng 1 hoặc 2 trong một hoặc năm phút. Bỏ qua bằng Escape. Các phím được giữ lại trong chưa đến một giây, nên Return mà bạn đang gõ dở sẽ không vô tình tham gia cuộc gọi."
+why:
+  eyebrow: "Phần quan trọng nhất"
+  title: "Thông báo đáng tin cậy, vì bạn thấy được lý do"
+  lead: "Hầu hết ứng dụng thông báo họp hoặc báo động mọi thứ, hoặc bỏ sót đúng cuộc họp bạn cần. Curtain Call quyết định cho từng sự kiện và hiển thị lý do trên thanh menu, để bạn không bao giờ phải tự hỏi vì sao một điều gì đó xuất hiện hoặc không xuất hiện."
+  points:
+    - {h: "Sẵn sàng ngay từ đầu", p: "Các bộ lọc có sẵn sẽ bỏ qua sự kiện cả ngày và sự kiện dài, sự kiện bạn đã từ chối hoặc chưa trả lời, thời gian rảnh, thời gian tập trung và vắng mặt, cùng các sự kiện một mình không có liên kết video."}
+    - {h: "Đổi bất kỳ sự kiện nào chỉ với một cú nhấp", p: "Nhấp chuột phải vào sự kiện để thông báo hoặc bỏ qua, hoặc cả chuỗi sự kiện. Lựa chọn của bạn luôn được ưu tiên hơn mọi thứ khác."}
+    - {h: "Quy tắc hiển thị được tác dụng của chúng", p: "Viết quy tắc theo tiêu đề, người tổ chức, lịch, thời lượng, giờ trong ngày và nhiều hơn nữa, rồi xem trước những gì nó sẽ thay đổi trước khi lưu."}
+    - {h: "Gợi ý, không bao giờ âm thầm học", p: "Bỏ qua cùng một chuỗi sự kiện ba lần mà không tham gia, và Curtain Call sẽ đề nghị ngừng thông báo cho chuỗi đó. Quyết định là của bạn."}
+call:
+  title: "Luôn thu gọn khi bạn đang trong cuộc gọi hoặc trình bày"
+  lead: "Khi bạn đang trong cuộc gọi hoặc chia sẻ màn hình, thông báo thu nhỏ thành một biểu ngữ nhỏ ở góc, với Tham gia, Hoãn và Bỏ qua. Thông báo sẽ chiếm toàn màn hình khi bạn xong việc. Curtain Call chỉ hỏi macOS xem micrô có đang được dùng không và những cửa sổ nào đang hiển thị. Ứng dụng không bao giờ nghe và không bao giờ ghi màn hình của bạn."
+features:
+  title: "Nhỏ gọn, nhanh và lịch thiệp"
+  items:
+    - {h: "Mọi lịch bạn có", p: "Mọi thứ trong Lịch của macOS (iCloud, Google, Exchange, CalDAV và các lịch đã đăng ký), hoặc kết nối Google và Microsoft 365 trực tiếp để đồng bộ nhanh hơn và chi tiết hơn. Cuộc họp xuất hiện hai lần thì chỉ thông báo một lần."}
+    - {h: "Mọi thông báo đều giải thích lý do", p: "Một dòng mờ trên thông báo cho biết điều gì khiến nó xuất hiện, chẳng hạn như “Bạn đã chấp nhận, và cuộc họp có khách mời hoặc liên kết video” hoặc “Quy tắc của bạn yêu cầu thông báo”."}
+    - {h: "Cảnh báo nối tiếp", p: "Nếu một cuộc họp khác bắt đầu ngay sau khi cuộc này kết thúc, thông báo sẽ cho bạn biết và thời gian chuyển tiếp của bạn sẽ là bao lâu."}
+    - {h: "Giữ lại khi bạn trình bày", p: "Đang chia sẻ màn hình? Thông báo sẽ chờ dưới dạng biểu ngữ nhỏ cho đến khi bạn dừng, để không ai bất ngờ thấy lịch của bạn."}
+    - {h: "Lời nhắc một lần", p: "Thêm lời nhắc từ thanh menu và nó sẽ chiếm màn hình như bất kỳ cuộc họp nào. Xem và xóa chúng trong Cài đặt."}
+    - {h: "Đếm ngược trên thanh menu", p: "Cuộc họp tiếp theo và số phút còn lại luôn hiển thị, cùng danh sách hôm nay và nút tạm dừng chỉ một cú nhấp."}
+    - {h: "Riêng tư theo thiết kế", p: "Không tài khoản, không máy chủ, không theo dõi. Sự kiện của bạn được đọc trên Mac và không bao giờ rời khỏi máy."}
+    - {h: "Tạm dừng khi bạn cần yên tĩnh", p: "Tạm giữ thông báo trong một lúc từ thanh menu, rồi tiếp tục từ chỗ bạn đã dừng."}
+fair:
+  eyebrow: "Giá hợp lý"
+  title: "$7.99, một lần. Vậy thôi."
+  lead: "Curtain Call làm một việc đơn giản, và chi phí vận hành gần như bằng không vì không có máy chủ. Vì vậy không có đăng ký, không quảng cáo và không bán thêm. Dùng thử miễn phí 14 ngày, và bản dùng thử không bao giờ tính phí bạn. Nếu thích, bạn trả $7.99 một lần và ứng dụng sẽ thuộc về bạn."
+  points:
+    - {h: "Không đăng ký", p: "Phần mềm không tốn chi phí vận hành thì không nên thu phí bạn mỗi năm."}
+    - {h: "Không quảng cáo, không theo dõi", p: "Không hôm nay, cũng không sau này. Lịch của bạn không bao giờ rời khỏi Mac."}
+    - {h: "Bao gồm tất cả", p: "Không có tính năng bị khóa và không có bậc “pro”."}
+pricing:
+  title: "Một mức giá, trả một lần"
+  lead: "Dùng thử miễn phí 14 ngày. Sau đó trả một lần và giữ mãi, kèm mọi bản cập nhật trong tương lai."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "một lần"
+  list:
+    - "Dùng thử miễn phí 14 ngày"
+    - "Không đăng ký, mãi mãi"
+    - "Không quảng cáo và không theo dõi"
+    - "Bao gồm mọi tính năng"
+    - "Bao gồm Chia sẻ trong gia đình"
+  both: "Giá bằng các loại tiền khác do App Store quyết định."
+faq:
+  title: "Câu hỏi thường gặp"
+  items:
+    - q: "Curtain Call hoạt động với những lịch nào?"
+      a: "Bất kỳ lịch nào trong Lịch của macOS, bao gồm iCloud, Google, Microsoft Exchange và 365, Yahoo, CalDAV và các lịch đã đăng ký. Bạn cũng có thể kết nối trực tiếp Google Calendar và Microsoft 365 hoặc Outlook.com."
+    - q: "Nó có thể tham gia những dịch vụ video nào?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex và nhiều dịch vụ khác. Khi một sự kiện có nhiều hơn một liên kết, Curtain Call sẽ mở liên kết được xếp cao nhất theo thứ tự bạn đã đặt."
+    - q: "Nó có hoạt động trên ứng dụng toàn màn hình và trên mọi màn hình không?"
+      a: "Có. Thông báo phủ mọi màn hình, nằm trên ứng dụng toàn màn hình và trên mọi Không gian. Bạn cũng có thể chỉ hiện trên màn hình mà con trỏ đang ở."
+    - q: "Nó có khiến tôi vô tình tham gia cuộc gọi không?"
+      a: "Các phím sẽ bị bỏ qua trong giây đầu tiên sau khi thông báo xuất hiện, nên một Return bạn đang gõ dở không thể tham gia cuộc gọi."
+    - q: "Nó có xem hoặc lưu lịch của tôi không?"
+      a: "Curtain Call đọc sự kiện của bạn trên Mac để quyết định cần thông báo gì. Không có tài khoản và không có máy chủ của chúng tôi, nên lịch của bạn không bao giờ đến được với chúng tôi. Cài đặt và lịch sử thông báo là các tệp thông thường trên Mac của bạn. Xem chính sách quyền riêng tư để biết chi tiết."
+    - q: "Đây có phải là đăng ký không?"
+      a: "Không. Bạn trả $7.99 một lần và giữ mãi. Không có máy chủ nào cần trả tiền, nên không có gì để đăng ký."
+    - q: "Có phiên bản miễn phí không?"
+      a: "Không, nhưng có thể dùng thử miễn phí 14 ngày. Sau đó là khoản mua một lần $7.99, không đăng ký, và có bao gồm Chia sẻ trong gia đình."
+    - q: "Nó cần gì?"
+      a: "Một Mac chạy macOS 15 trở lên. Lần đầu mở, ứng dụng sẽ xin quyền đọc lịch của bạn."
+    - q: "Nó có nghe micrô của tôi không?"
+      a: "Không. Để biết bạn đang trong cuộc gọi, ứng dụng chỉ hỏi macOS xem có ứng dụng nào đang dùng micrô không. Nó không bao giờ ghi hay nghe bất cứ thứ gì."
+footer:
+  by: "Thực hiện bởi"
+  more: "Thêm sản phẩm của William Warby"
+  privacy: "Chính sách quyền riêng tư"
+  support: "Hỗ trợ"
+  rights: "Bảo lưu mọi quyền."
+  apple: "Mac, macOS và Mac App Store là nhãn hiệu của Apple Inc. Zoom, Google Meet, Microsoft Teams và Webex là nhãn hiệu của chủ sở hữu tương ứng, chỉ được dùng để nói rõ Curtain Call có thể tham gia những dịch vụ nào."
+ui:
+  skip: "Chuyển đến nội dung"
+  home_aria: "Trang chủ Curtain Call"
+  language: "Ngôn ngữ"
+  soon: "sắp ra mắt"
+  join: "Tham gia"
+  snooze: "Hoãn"
+  upcoming: "Sắp tới"
+  today: "Hôm nay"
+  week: "Tuần"
+meta:
+  home_title: "Curtain Call: Thông báo họp cho Mac"
+  home_desc: "Ứng dụng thanh menu cho Mac: chiếm màn hình ngay trước các cuộc họp quan trọng, vào cuộc gọi bằng một phím và im lặng khi tập trung hoặc nghỉ lễ."
+  support_title: "Hỗ trợ Curtain Call"
+  support_desc: "Nhận trợ giúp cho Curtain Call, ứng dụng thông báo họp trên Mac. Câu trả lời cho các câu hỏi thường gặp và biểu mẫu để liên hệ với nhà phát triển."
+  privacy_title: "Chính sách quyền riêng tư · Curtain Call"
+  privacy_desc: "Cách Curtain Call xử lý dữ liệu của bạn. Lịch của bạn được đọc trên Mac và không bao giờ gửi cho chúng tôi. Không tài khoản, không theo dõi."
+  og_alt: "Thông báo toàn màn hình của Curtain Call cho cuộc họp tiếp theo"
+  app_desc: "Ứng dụng thanh menu cho Mac, chiếm mọi màn hình ngay trước các cuộc họp quan trọng và vào cuộc gọi chỉ với một phím."
+aria:
+  demo: "Thông báo toàn màn hình của Curtain Call trên màn hình Mac: đếm ngược, tiêu đề cuộc họp, nút Tham gia Zoom, Hoãn 1 phút, Hoãn 5 phút và Bỏ qua, cùng các phím kích hoạt chúng."
+  menu: "Cửa sổ thanh menu của Curtain Call: thông báo tiếp theo, rồi một tuần sự kiện, trong đó những sự kiện sẽ không thông báo được làm mờ kèm lý do."
+  banner: "Biểu ngữ nhỏ của Curtain Call hiển thị khi bạn đang trình bày, với Tham gia, Hoãn và Bỏ qua."
+support:
+  title: "Hỗ trợ"
+  lead: "Có gì đó không hoạt động, hoặc bạn có ý tưởng muốn chia sẻ? Gửi tin nhắn và tôi sẽ trả lời qua email."
+  name: "Tên của bạn"
+  email: "Email của bạn"
+  message: "Chuyện gì đang xảy ra?"
+  files: "Ảnh chụp màn hình hoặc nhật ký (không bắt buộc)"
+  send: "Gửi tin nhắn"
+  sending: "Đang gửi…"
+  ok: "Cảm ơn, tin nhắn của bạn đang được gửi đi. Tôi sẽ trả lời qua email."
+  fail: "Chưa gửi được. Vui lòng kiểm tra lại thông tin và thử lại."
+  quick: "Câu trả lời nhanh"
+  items:
+    - q: "Không có thông báo nào cả"
+      a: "Trước tiên hãy mở thanh menu: nó cho biết thông báo có đang tạm dừng không. Sau đó kiểm tra xem lịch chứa sự kiện đã được bật trong Cài đặt chưa, và quyền truy cập Lịch của macOS có được cho phép trong Cài đặt Hệ thống › Quyền riêng tư và bảo mật › Lịch không. Thanh menu hiển thị lý do mỗi sự kiện có hoặc không thông báo."
+    - q: "Một sự kiện đã thông báo nhưng không nên như vậy"
+      a: "Nhấp chuột phải vào sự kiện trên thanh menu và chọn không bao giờ thông báo cho sự kiện này hoặc chuỗi này. Để chặn cả một loại sự kiện, hãy thêm quy tắc trong Cài đặt. Quy tắc sẽ cho thấy nó sẽ thay đổi gì trước khi bạn lưu."
+    - q: "Lịch Google hoặc Microsoft của tôi cần đăng nhập lại"
+      a: "Mở Cài đặt, tìm tài khoản và đăng nhập lại. Trong lúc đó, bản sao trong Lịch của macOS sẽ được dùng, nên thông báo vẫn hoạt động."
+    - q: "Làm sao để khôi phục giao dịch mua?"
+      a: "Trên màn hình mua hàng của Curtain Call, chọn Khôi phục mua hàng. Ứng dụng sẽ tìm mọi thứ đã mua bằng Tài khoản Apple của bạn, kể cả qua Chia sẻ trong gia đình."
+privacy:
+  title: "Chính sách quyền riêng tư"
+  updated_label: "Cập nhật lần cuối"
+  updated: "18 tháng 12 năm 2026"
+  body: |
+    Curtain Call do William Warby thực hiện (“tôi”). Chính sách này áp dụng cho ứng dụng Curtain Call trên Mac và trang web này. Tóm lại: lịch của bạn ở lại trên Mac, tôi không có máy chủ nào nhận được nó, và không có tài khoản cũng không có theo dõi nào.
+
+    ## Ứng dụng làm gì với dữ liệu của bạn
+
+    **Lịch của bạn.** Để quyết định cuộc họp nào cần thông báo, Curtain Call đọc các sự kiện của bạn (tiêu đề, thời gian, địa điểm, ghi chú, danh sách khách mời và phản hồi của bạn, cùng mọi liên kết video) từ các lịch trên Mac, thông qua quyền truy cập lịch của Apple, và ứng dụng sẽ hỏi ý bạn trước. Nếu bạn kết nối Google Calendar, Microsoft 365 hoặc Outlook.com, ứng dụng sẽ đọc cùng loại chi tiết chỉ đọc trực tiếp từ Google hoặc Microsoft. Mọi thứ đều được xử lý trên Mac của bạn. Không gì được gửi cho tôi hay bất kỳ ai khác.
+
+    **Mã đăng nhập.** Khi bạn kết nối tài khoản Google hoặc Microsoft, mã đăng nhập được lưu trong Chuỗi khóa trên Mac của bạn. Curtain Call không bao giờ thấy mật khẩu của bạn. Bạn có thể ngắt kết nối tài khoản trong Cài đặt, và thao tác đó sẽ xóa mã đăng nhập của tài khoản.
+
+    **Cài đặt và lịch sử thông báo.** Lựa chọn, quy tắc và bản ghi các thông báo gần đây của bạn được lưu thành tệp thông thường trong thư mục của ứng dụng trên Mac. Chúng không bao giờ rời khỏi Mac của bạn, và xóa dữ liệu của ứng dụng sẽ xóa chúng.
+
+    **Micrô.** Để biết khi nào bạn đang trong cuộc gọi, Curtain Call chỉ hỏi macOS xem có ứng dụng nào đang dùng micrô không. Ứng dụng không bao giờ ghi, nhận hoặc nghe âm thanh, và nó không xin quyền micrô.
+
+    **Mua hàng.** Việc mua hàng do Apple xử lý hoàn toàn qua App Store. Tôi không nhận được thông tin thanh toán hay thông tin cá nhân nào của người mua. Curtain Call chỉ hỏi App Store xem bạn có sở hữu ứng dụng hay không, để biết có nên thông báo hay không.
+
+    **Phân tích và theo dõi.** Không có. Curtain Call không có dịch vụ phân tích, quảng cáo hay báo cáo sự cố nào, cũng không có hệ thống tài khoản, và không xây dựng hồ sơ về bạn. Nếu điều đó có thay đổi, chính sách này sẽ được cập nhật trước và thay đổi sẽ được mô tả trong ghi chú phát hành của ứng dụng.
+
+    ## Dữ liệu của Google và Microsoft
+
+    Nếu bạn kết nối tài khoản Google, Curtain Call sẽ xin quyền chỉ đọc đối với lịch của bạn (quyền `calendar.readonly`) và địa chỉ email của bạn, để liệt kê sự kiện và hiển thị sự kiện đến từ tài khoản nào. Việc Curtain Call sử dụng và chuyển thông tin nhận từ các API của Google sang bất kỳ ứng dụng nào khác tuân theo [Chính sách Dữ liệu người dùng của Dịch vụ API Google](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu Sử dụng hạn chế: dữ liệu chỉ được dùng để gửi thông báo cho bạn trên Mac của bạn, không được chuyển cho bất kỳ ai, không được dùng cho quảng cáo và không có người nào đọc.
+
+    Nếu bạn kết nối tài khoản Microsoft, Curtain Call sẽ xin quyền chỉ đọc đối với lịch và hồ sơ cơ bản của bạn thông qua Microsoft Graph, với cùng các giới hạn.
+
+    Bạn có thể thu hồi quyền truy cập bất cứ lúc nào trong [trang quyền truy cập của bên thứ ba trong tài khoản Google](https://myaccount.google.com/permissions) của bạn hoặc trong quyền ứng dụng của tài khoản Microsoft, và bằng cách xóa tài khoản trong Cài đặt của Curtain Call.
+
+    ## Trang web này
+
+    Trang web này không đặt cookie và không dùng công cụ phân tích hay theo dõi quảng cáo nào. Các trang và phông chữ được phục vụ từ chính trang web. Cũng như mọi máy chủ lưu trữ web, nhà cung cấp lưu trữ (GitHub Pages) và nhà cung cấp DNS (Cloudflare) của trang có thể giữ nhật ký máy chủ thông thường như địa chỉ IP, theo chính sách riêng của họ.
+
+    **Biểu mẫu liên hệ.** Nếu bạn gửi tin nhắn từ trang hỗ trợ, các thông tin bạn nhập, mọi tệp đính kèm và địa chỉ email của bạn sẽ được dùng để trả lời bạn. Chúng được bảo vệ khỏi thư rác bởi Cloudflare Turnstile, được gửi qua email bằng Resend, và được đọc trong hộp thư của tôi. Tôi giữ email hỗ trợ miễn là chúng còn hữu ích để giúp bạn và cải thiện ứng dụng, và sẽ xóa theo yêu cầu.
+
+    ## Tôi chia sẻ dữ liệu với ai
+
+    Không ai cả, ngoài các dịch vụ nêu trên, những dịch vụ xử lý những gì cần thiết cho công việc của họ (Apple cho việc mua hàng; Google và Microsoft cho các tài khoản bạn kết nối; các dịch vụ biểu mẫu liên hệ cho tin nhắn bạn gửi). Tôi không bán dữ liệu của bạn và sẽ không bao giờ làm vậy.
+
+    ## Quyền của bạn
+
+    Bạn có thể xem, sửa hoặc yêu cầu tôi xóa mọi thông tin về bạn mà tôi giữ, với hầu hết mọi người thì đó chỉ là một email hỗ trợ, bằng cách dùng [biểu mẫu hỗ trợ](/support/). Nếu bạn ở Anh hoặc EU, bạn cũng có quyền khiếu nại lên cơ quan bảo vệ dữ liệu của mình.
+
+    ## Trẻ em
+
+    Curtain Call là công cụ làm việc và không nhắm đến trẻ em dưới 13 tuổi.
+
+    ## Thay đổi
+
+    Nếu chính sách này thay đổi, phiên bản mới sẽ xuất hiện tại đây với ngày mới ở đầu trang.
+notfound:
+  title: "Trang này đã cúi chào và rời sân khấu."
+  lead: "Chúng tôi không tìm thấy nội dung bạn đang tìm."
+  back: "Quay lại sân khấu"

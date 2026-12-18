@@ -1,0 +1,227 @@
+nav:
+  how: "Hoe dit werk"
+  pricing: "Pryse"
+  faq: "Vrae"
+  support: "Ondersteuning"
+cta:
+  soon: "Kom binnekort na die Mac App Store"
+  store: "Laai af op die Mac App Store"
+  try: "Gratis vir 14 dae, dan $7.99 een keer"
+  requires: "Vereis macOS 15 of later"
+hero:
+  eyebrow: "Vergaderwaarskuwings vir Mac"
+  title: "Mis nooit die vergadering wat saak maak nie."
+  lead: "Curtain Call neem elke skerm oor net voor die vergaderings wat saak maak, en plaas jou met een sleutelaanslag in die oproep. Fokusblokke, uitsendings wat jy nooit beantwoord het nie, en vakansiedae bly uit jou pad."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex en meer. Jou kalender bly op jou Mac."
+demo:
+  menubar: "oor 1 min"
+  clock: "Do 09:59"
+  starts: "Begin oor 42 sekondes"
+  title: "Weekbeplanning"
+  time: "10:00 – 10:30  ·  Werk"
+  join: "Sluit by Zoom aan"
+  snooze1: "Sluimer 1 min"
+  snooze5: "Sluimer 5 min"
+  dismiss: "Maak toe"
+  hint: "Return om aan te sluit · Esc om toe te maak · 1 of 2 om te sluimer"
+  ignore: "Moenie my weer hieroor waarsku nie…"
+  turnaround: "Dan om 10:35: Ontwerpsinkronisering, net 5 min tussentyd"
+  why: "Jy het aanvaar, en dit het gaste of 'n videoskakel"
+banner:
+  starts: "Begin oor 1 minuut"
+  title: "Weekbeplanning"
+  time: "10:00 – 10:30  ·  Werk"
+  note: "Jy lê aanbieding, so dit bly klein. Dit vul die skerm wanneer jy ophou."
+menu:
+  next: {title: "Weekbeplanning", detail: "Volgende waarskuwing, oor 4 minute"}
+  synced: "Gesinkroniseer 09:56"
+  days:
+    - day: "Vandag"
+      items:
+        - {t: "Weekbeplanning", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Maatskappy-algemene vergadering", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Jy het nie geantwoord nie"}
+        - {t: "1:1 met Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Diepfokus", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Fokustyd"}
+    - day: "Môre"
+      items:
+        - {t: "Geen vergaderdag", time: "Die hele dag", color: "#fb4c2f", off: true, rep: true, why: "Heeldaggebeurtenis"}
+        - {t: "Spanvergadering", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Kamer 4B"}
+steps:
+  title: "Drie sleutelaanslae vanaf enige skerm"
+  items:
+    - h: "Dit verskyn oor alles"
+      p: "'n Volskermwaarskuwing dek elke skerm, oor volskermprogramme en elke Spasie, 'n minuut voor die vergadering begin. Jy kies hoe vroeg, en hoeveel keer."
+    - h: "Een sleutel sluit aan"
+      p: "Druk Return en die regte program open met die regte skakel. Zoom, Meet, Teams, Webex en meer word herken, en jy stel vas watter diens wen wanneer 'n gebeurtenis twee het."
+    - h: "Of stel dit uit"
+      p: "Sluimer dit met 1 of 2 vir 'n minuut of vyf. Maak dit toe met Esc. Sleutels word vir minder as 'n sekonde teruggehou, sodat die Return wat jy reeds tik nooit per ongeluk 'n oproep aansluit nie."
+why:
+  eyebrow: "Die deel wat saak maak"
+  title: "Waarskuwings wat jy kan vertrou, omdat jy kan sien waarom"
+  lead: "Die meeste vergaderwaarskuwings skree vir alles of mis die een wat jy nodig gehad het. Curtain Call besluit vir elke gebeurtenis, en wys sy redenasie in die menu, sodat jy nooit wonder waarom iets wel of nie verskyn het nie."
+  points:
+    - {h: "Reg uit die boks", p: "Ingeboude filters slaan heeldagse en lang gebeurtenisse oor, gebeurtenisse wat jy afgeslaan of nog nie beantwoord het nie, vrye tyd, fokus en buite kantoor, en alleen-gebeurtenisse sonder videoskakel."}
+    - {h: "Verander enige gebeurtenis met een klik", p: "Regsklik op 'n gebeurtenis om dit te laat waarsku of te ignoreer, of die hele reeks. Jou keuse wen bo alles anders."}
+    - {h: "Reëls wat hul effek wys", p: "Skryf 'n reël oor titel, organiseerder, kalender, duur, tyd van die dag en meer, en bekyk wat dit sal verander voordat jy stoor."}
+    - {h: "Dit stel voor, leer nooit stilweg nie", p: "Verwerp dieselfde reeks drie keer sonder om aan te sluit, en Curtain Call bied aan om op te hou om daarvoor te waarsku. Jou besluit."}
+call:
+  title: "Bly klein terwyl jy op 'n oproep is of aanbied"
+  lead: "Wanneer jy op 'n oproep is, of jou skerm deel, krimp die waarskuwing tot 'n klein banier in die hoek, met Sluit aan, Sluimer en Maak toe. Dit vul die skerm wanneer jy klaar is. Curtain Call vra net macOS of 'n mikrofoon in gebruik is en watter vensters op die skerm is. Dit luister nooit en neem nooit jou skerm op nie."
+features:
+  title: "Klein, vinnig en goed gemanierd"
+  items:
+    - {h: "Elke kalender wat jy het", p: "Alles in macOS Kalender (iCloud, Google, Exchange, CalDAV en ingetekende kalenders), of koppel Google en Microsoft 365 direk vir vinniger sinkronisering en meer besonderhede. 'n Vergadering wat twee keer verskyn, waarsku een keer."}
+    - {h: "Elke waarskuwing sê waarom", p: "'n Flou lyntjie op die waarskuwing vertel jou wat dit laat verskyn het, soos \"Jy het aanvaar, en dit het gaste of 'n videoskakel\" of \"Jou reël sê om te waarsku\"."}
+    - {h: "Waarskuwing vir agtermekaar-vergaderings", p: "As 'n ander vergadering net nadat hierdie een eindig begin, vertel die waarskuwing jou, en hoe lank jou tussentyd sal wees."}
+    - {h: "Hou terug terwyl jy aanbied", p: "Deel jy jou skerm? Die waarskuwing wag as 'n klein banier totdat jy ophou, sodat niemand jou kalender onverwags sien nie."}
+    - {h: "Eenmalige herinneringe", p: "Voeg 'n herinnering by vanuit die menu, en dit neem die skerm oor soos enige vergadering. Sien en vee hulle uit in Instellings."}
+    - {h: "Aftelling in die menubalk", p: "Die volgende vergadering en die minute daarna, altyd in sig, met vandag se lys en 'n pouse met een klik."}
+    - {h: "Privaat ontwerp", p: "Geen rekening, geen bedieners, geen opsporing nie. Jou gebeurtenisse word op jou Mac gelees en verlaat dit nooit."}
+    - {h: "Pouseer wanneer jy stilte nodig het", p: "Hou waarskuwings vir 'n tydjie in die menubalk teë, en gaan dan voort waar jy opgehou het."}
+fair:
+  eyebrow: "'n Billike prys"
+  title: "$7.99, een keer. Dis al."
+  lead: "Curtain Call doen een eenvoudige ding, en dit kos niks om aan die gang te hou nie, want daar is geen bedieners nie. So daar is geen intekening, geen advertensies en geen opgradering nie. Probeer dit gratis vir 14 dae, en die proeftydperk fakteer jou nooit nie. As jy dit hou, betaal jy $7.99 een keer en dit is joune."
+  points:
+    - {h: "Geen intekening", p: "Sagteware sonder lopende koste hoef jou nie elke jaar te fakteer nie."}
+    - {h: "Geen advertensies, geen opsporing", p: "Nie nou nie, nie later nie. Jou kalender verlaat nooit jou Mac nie."}
+    - {h: "Alles ingesluit", p: "Geen gesluite funksies en geen \"pro\"-vlak nie."}
+pricing:
+  title: "Een prys, een keer betaal"
+  lead: "Probeer dit gratis vir 14 dae. Betaal dan een keer en hou dit, met elke toekomstige opdatering."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "een keer"
+  list:
+    - "14 dae gratis om te probeer"
+    - "Nooit 'n intekening nie"
+    - "Geen advertensies en geen opsporing nie"
+    - "Elke funksie ingesluit"
+    - "Familiedeling ingesluit"
+  both: "Prys in ander geldeenhede word deur die App Store bepaal."
+faq:
+  title: "Vrae"
+  items:
+    - q: "Watter kalenders werk met Curtain Call?"
+      a: "Enige kalender in macOS Kalender, wat iCloud, Google, Microsoft Exchange en 365, Yahoo, CalDAV en ingetekende kalenders dek. Jy kan ook Google Calendar en Microsoft 365 of Outlook.com direk koppel."
+    - q: "Watter videodienste kan dit aansluit?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex en baie ander. As 'n gebeurtenis meer as een skakel het, open Curtain Call die een wat hoogste staan in die volgorde wat jy gestel het."
+    - q: "Werk dit oor volskermprogramme en op elke skerm?"
+      a: "Ja. Die waarskuwing dek elke skerm, bo volskermprogramme en op elke Spasie. Jy kan ook kies dat dit net op die skerm verskyn waarop jou aanwyser is."
+    - q: "Sal dit my keer om per ongeluk by 'n oproep aan te sluit?"
+      a: "Sleutels word geïgnoreer vir die eerste sekonde nadat 'n waarskuwing verskyn, sodat 'n Return wat jy reeds getik het nie 'n oproep kan aansluit nie."
+    - q: "Sien of stoor dit my kalender?"
+      a: "Curtain Call lees jou gebeurtenisse op jou Mac om te besluit waarvoor om te waarsku. Daar is geen rekening en geen bediener van ons nie, so jou kalender bereik ons nooit. Instellings en waarskuwingsgeskiedenis is gewone lêers op jou Mac. Sien die privaatheidsbeleid vir die besonderhede."
+    - q: "Is dit 'n intekening?"
+      a: "Nee. Jy betaal $7.99 een keer en hou dit. Daar is geen bedieners om vir te betaal nie, so daar is niks om in te teken nie."
+    - q: "Is daar 'n gratis weergawe?"
+      a: "Nee, maar dit is gratis om te probeer vir 14 dae. Daarna is dit 'n eenmalige aankoop van $7.99 sonder intekening, en Familiedeling is ingesluit."
+    - q: "Wat benodig dit?"
+      a: "'n Mac met macOS 15 of later. Die eerste keer wat jy dit oopmaak, sal dit jou vra om toestemming om jou kalenders te lees."
+    - q: "Luister dit na my mikrofoon?"
+      a: "Nee. Om te weet dat jy op 'n oproep is, vra dit macOS net of enige program die mikrofoon gebruik. Dit neem nooit iets op of hoor iets nie."
+footer:
+  by: "Gemaak deur"
+  more: "Meer deur William Warby"
+  privacy: "Privaatheidsbeleid"
+  support: "Ondersteuning"
+  rights: "Alle regte voorbehou."
+  apple: "Mac, macOS en die Mac App Store is handelsmerke van Apple Inc. Zoom, Google Meet, Microsoft Teams en Webex is handelsmerke van hul onderskeie eienaars, en word net gebruik om te sê wat Curtain Call kan aansluit."
+ui:
+  skip: "Spring na inhoud"
+  home_aria: "Curtain Call-tuisblad"
+  language: "Taal"
+  soon: "binnekort"
+  join: "Sluit aan"
+  snooze: "Sluimer"
+  upcoming: "Komend"
+  today: "Vandag"
+  week: "Week"
+meta:
+  home_title: "Curtain Call: Vergaderwaarskuwings vir Mac"
+  home_desc: "Mac-menubalkprogram wat elke skerm oorneem net voor belangrike vergaderings en jou met een sleutelaanslag in die oproep plaas. Stil vir fokusblokke en vakansiedae."
+  support_title: "Curtain Call-ondersteuning"
+  support_desc: "Kry hulp met Curtain Call, die Mac-vergaderwaarskuwingsprogram. Antwoorde op algemene vrae en 'n vorm om die ontwikkelaar te kontak."
+  privacy_title: "Privaatheidsbeleid · Curtain Call"
+  privacy_desc: "Hoe Curtain Call jou data hanteer. Jou kalender word op jou Mac gelees en nooit na ons gestuur nie. Geen rekening, geen opsporing nie."
+  og_alt: "Curtain Call se volskermwaarskuwing vir die volgende vergadering"
+  app_desc: "Mac-menubalkprogram wat elke skerm oorneem net voor belangrike vergaderings en jou met een sleutelaanslag in die oproep plaas."
+aria:
+  demo: "Curtain Call se volskermwaarskuwing oor 'n Mac-lessenaar: die aftelling, die vergaderingstitel, 'n Sluit by Zoom aan-knoppie, Sluimer 1 min, Sluimer 5 min en Maak toe, met die sleutels wat hulle aktiveer."
+  menu: "Curtain Call se menubalkvenster: die volgende waarskuwing, dan 'n week se gebeurtenisse waar dié wat nie sal waarsku nie grys is, met die rede."
+  banner: "Curtain Call se klein banier wat wys terwyl jy aanbied, met Sluit aan, Sluimer en Maak toe."
+support:
+  title: "Ondersteuning"
+  lead: "Iets werk nie, of 'n idee om te deel? Stuur 'n boodskap en ek antwoord per e-pos."
+  name: "Jou naam"
+  email: "Jou e-posadres"
+  message: "Wat gebeur?"
+  files: "Skermkiekies of logs (opsioneel)"
+  send: "Stuur boodskap"
+  sending: "Stuur…"
+  ok: "Dankie, jou boodskap is op pad. Ek antwoord per e-pos."
+  fail: "Dit kon nie gestuur word nie. Kontroleer asseblief jou besonderhede en probeer weer."
+  quick: "Vinnige antwoorde"
+  items:
+    - q: "Niks waarsku nie"
+      a: "Maak eers die menu oop: dit sê as waarskuwings gepouseer is. Kontroleer dan dat die kalender waarop die gebeurtenis is, aan is in Instellings, en dat toegang tot macOS Kalender in Systeeminstellings › Privaatheid en sekuriteit › Kalenders toegelaat is. Die menu wys elke gebeurtenis se rede om wel of nie te waarsku."
+    - q: "'n Gebeurtenis het gewaarsku wat dit nie moes nie"
+      a: "Regsklik daarop in die menu en kies om nooit vir hierdie gebeurtenis of hierdie reeks te waarsku nie. Om 'n hele soort gebeurtenis te vang, voeg 'n reël in Instellings by. Dit wys wat dit sal verander voordat jy dit stoor."
+    - q: "My Google- of Microsoft-kalender moet weer aanmeld"
+      a: "Maak Instellings oop, vind die rekening, en meld weer aan. Die macOS Kalender-kopie word intussen gebruik, sodat waarskuwings aanhou werk."
+    - q: "Hoe herstel ek my aankoop?"
+      a: "Kies op die Curtain Call-betaalskerm Herstel aankope. Dit vind enigiets wat met jou Apple-rekening gekoop is, insluitend Familiedeling."
+privacy:
+  title: "Privaatheidsbeleid"
+  updated_label: "Laas opgedateer"
+  updated: "18 Desember 2026"
+  body: |
+    Curtain Call is gemaak deur William Warby ("ek", "my"). Hierdie beleid dek die Curtain Call Mac-program en hierdie webwerf. Die kort weergawe: jou kalender bly op jou Mac, ek het geen bedieners wat dit ontvang nie, en daar is geen rekening en geen opsporing nie.
+
+    ## Wat die program met jou data doen
+
+    **Jou kalender.** Om te besluit watter vergaderings 'n waarskuwing nodig het, lees Curtain Call jou gebeurtenisse (titels, tye, liggings, notas, gastelyste en jou antwoord, en enige videoskakel) uit die kalenders op jou Mac, deur Apple se kalendertoegang, wat eers jou toestemming vra. As jy Google Calendar of Microsoft 365 of Outlook.com koppel, lees dit dieselfde soort alleenlees-besonderhede direk van Google of Microsoft. Alles hiervan word op jou Mac verwerk. Niks daarvan word aan my of aan iemand anders gestuur nie.
+
+    **Aanmeldtokens.** Wanneer jy 'n Google- of Microsoft-rekening koppel, word die aanmeldtokens in jou Mac se Sleutelhanger bewaar. Curtain Call sien nooit jou wagwoord nie. Jy kan 'n rekening in Instellings ontkoppel, en dit vee sy tokens uit.
+
+    **Instellings en waarskuwingsgeskiedenis.** Jou keuses, reëls en 'n rekord van onlangse waarskuwings word as gewone lêers in die program se vouer op jou Mac gestoor. Hulle verlaat nooit jou Mac nie, en as jy die program se data uitvee, verdwyn hulle.
+
+    **Mikrofoon.** Om te weet wanneer jy op 'n oproep is, vra Curtain Call macOS net of enige program 'n mikrofoon gebruik. Dit neem nooit oudio op, ontvang of luister daarna nie, en dit vra nie om mikrofoontoestemming nie.
+
+    **Aankope.** Die aankoop word heeltemal deur Apple deur die App Store hanteer. Ek ontvang geen betaalbesonderhede of persoonlike inligting oor kopers nie. Curtain Call vra die App Store net of jy dit besit, sodat dit weet of dit moet waarsku.
+
+    **Ontleding en opsporing.** Geen. Curtain Call het geen ontleding-, advertensie- of foutverslagdiens en geen rekeningstelsel nie, en dit bou nie 'n profiel van jou nie. As dit ooit verander, sal hierdie beleid eerste opgedateer word, en die verandering sal in die program se vrystellingsnotas beskryf word.
+
+    ## Google- en Microsoft-data
+
+    As jy 'n Google-rekening koppel, vra Curtain Call vir alleenlestoegang tot jou kalenders (die `calendar.readonly`-toestemming) en jou e-posadres, om jou gebeurtenisse te lys en te wys watter rekening hulle van kom. Curtain Call se gebruik en oordrag van inligting wat van Google-API's ontvang is na enige ander program, voldoen aan die [Google API Services-beleid vir gebruikersdata](https://developers.google.com/terms/api-services-user-data-policy), insluitend die Beperkte Gebruik-vereistes: die data word net gebruik om waarskuwings aan jou op jou eie Mac te gee, word aan niemand oorgedra nie, word nie vir advertensies gebruik nie, en word nie deur mense gelees nie.
+
+    As jy 'n Microsoft-rekening koppel, vra Curtain Call vir alleenlestoegang tot jou kalender en basiese profiel deur Microsoft Graph, met dieselfde beperkings.
+
+    Jy kan toegang enige tyd intrek op jou [bladsy vir derdeparty-toegang van jou Google-rekening](https://myaccount.google.com/permissions) of in jou Microsoft-rekening se program-toestemmings, en deur die rekening in Curtain Call se Instellings te verwyder.
+
+    ## Hierdie webwerf
+
+    Hierdie webwerf plaas geen koekies nie en gebruik geen ontleding- of advertensie-opsporingsprogramme nie. Die bladsye en lettertipes word van die webwerf self bedien. Soos enige webgasheer, kan sy gasheer (GitHub Pages) en DNS-verskaffer (Cloudflare) gewone bedienerlogs soos IP-adresse hou, onder hul eie beleide.
+
+    **Kontakvorm.** As jy 'n boodskap van die ondersteuningsbladsy stuur, word die besonderhede wat jy tik, enige lêers wat jy aanheg, en jou e-posadres gebruik om jou te antwoord. Dit word teen strooipos beskerm deur Cloudflare Turnstile, per e-pos afgelewer met Resend, en in my posbus gelees. Ek hou ondersteuningse-posse solank hulle nuttig is om jou te help en die program te verbeter, en vee hulle op versoek uit.
+
+    ## Met wie ek data deel
+
+    Niemand nie, behalwe die dienste hierbo wat net hanteer wat hulle vir hul eie werk nodig het (Apple vir aankope; Google en Microsoft vir die rekeninge wat jy koppel; die kontakvormdienste vir boodskappe wat jy stuur). Ek verkoop nie jou data nie en sal dit nooit doen nie.
+
+    ## Jou regte
+
+    Jy kan enigiets wat ek oor jou hou, sien, regstel of my vra om uit te vee, wat vir die meeste mense net 'n ondersteuningse-pos is, deur die [ondersteuningsvorm](/support/) te gebruik. As jy in die Verenigde Koninkryk of EU is, het jy ook die reg om by jou data-beskermingsowerheid te kla.
+
+    ## Kinders
+
+    Curtain Call is 'n werkinstrument en is nie op kinders onder 13 gerig nie.
+
+    ## Veranderinge
+
+    As hierdie beleid verander, verskyn die nuwe weergawe hier met 'n nuwe datum bo aan.
+notfound:
+  title: "Hierdie bladsy het 'n buiging gemaak."
+  lead: "Ons kon nie vind waarna jy gesoek het nie."
+  back: "Terug na die verhoog"

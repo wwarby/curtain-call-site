@@ -1,20 +1,20 @@
-{%- assign t = site.data.i18n.en -%}
+{%- include t.html -%}
 <header class="site-header">
-  <a class="brand" href="/" aria-label="Curtain Call home">
+  <a class="brand" href="{{ prefix }}/" aria-label="{{ t.ui.home_aria }}">
     <img src="/assets/img/icon-96.png" width="34" height="34" alt="">
     <span>Curtain Call</span>
   </a>
   <nav aria-label="Main">
-    <a href="/#how">{{ t.nav.how }}</a>
-    <a href="/#pricing">{{ t.nav.pricing }}</a>
-    <a href="/#faq">{{ t.nav.faq }}</a>
-    <a href="/support/">{{ t.nav.support }}</a>
+    <a href="{{ prefix }}/#how">{{ t.nav.how }}</a>
+    <a href="{{ prefix }}/#pricing">{{ t.nav.pricing }}</a>
+    <a href="{{ prefix }}/#faq">{{ t.nav.faq }}</a>
+    <a href="{{ prefix }}/support/">{{ t.nav.support }}</a>
   </nav>
   <label class="lang">
-    <span class="sr">Language</span>
-    <select id="lang-picker" aria-label="Language">
+    <span class="sr">{{ t.ui.language }}</span>
+    <select id="lang-picker" aria-label="{{ t.ui.language }}">
       {%- for l in site.data.languages %}
-      <option value="{{ l.slug }}" lang="{{ l.hreflang }}"{% if l.code == 'en' %} selected{% endif %}{% unless l.enabled %} disabled{% endunless %}>{{ l.name }}{% unless l.enabled %} · soon{% endunless %}</option>
+      <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.base }}" data-slug="{{ l.slug }}" lang="{{ l.hreflang }}"{% if l.code == lang %} selected{% endif %}{% unless l.enabled %} disabled{% endunless %}>{{ l.name }}{% unless l.enabled %} · {{ t.ui.soon }}{% endunless %}</option>
       {%- endfor %}
     </select>
   </label>

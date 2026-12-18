@@ -1,0 +1,227 @@
+nav:
+  how: "Kuidas see töötab"
+  pricing: "Hind"
+  faq: "KKK"
+  support: "Tugi"
+cta:
+  soon: "Varsti Mac App Store'is"
+  store: "Laadi alla Mac App Store'ist"
+  try: "Tasuta 14 päeva, seejärel $7.99 üks kord"
+  requires: "Nõuab macOS 15 või uuemat"
+hero:
+  eyebrow: "Koosolekuteated Macile"
+  title: "Ära jäta vahele koosolekut, mis loeb."
+  lead: "Curtain Call katab iga ekraani vahetult enne olulisi koosolekuid ja viib sind ühe klahvivajutusega kõnesse. Keskendumisplokid, kinnitamata jäänud üldteated ja pühad jäävad sind segamata."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex ja veel. Sinu kalender jääb su Maci."
+demo:
+  menubar: "1 min pärast"
+  clock: "N 09:59"
+  starts: "Algab 42 sekundi pärast"
+  title: "Nädalaplaneerimine"
+  time: "10:00 – 10:30  ·  Töö"
+  join: "Liitu Zoomiga"
+  snooze1: "Lükka 1 min edasi"
+  snooze5: "Lükka 5 min edasi"
+  dismiss: "Sulge"
+  hint: "Return liitumiseks · Esc sulgemiseks · 1 või 2 edasilükkamiseks"
+  ignore: "Ära hoiata mind seda sündmust enam…"
+  turnaround: "Seejärel kell 10:35: disainisünkroon, vahet vaid 5 min"
+  why: "Oled kinnitanud ja sündmusel on külalisi või videolink"
+banner:
+  starts: "Algab 1 minuti pärast"
+  title: "Nädalaplaneerimine"
+  time: "10:00 – 10:30  ·  Töö"
+  note: "Sa esitad, seega jääb see väikeseks. Kui lõpetad, täidab see ekraani."
+menu:
+  next: {title: Nädalaplaneerimine, detail: "Järgmine hoiatus 4 minuti pärast"}
+  synced: "Sünkroonitud 09:56"
+  days:
+    - day: Täna
+      items:
+        - {t: Nädalaplaneerimine, time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: Ettevõtte üldkoosolek, time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Sa pole vastanud"}
+        - {t: 1:1 Samiga, time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: Sügav keskendumine, time: "15:00 – 17:00", color: "#4a86e8", off: true, why: Keskendumisaeg}
+    - day: Homme
+      items:
+        - {t: Ei ole koosolekute päev, time: Terve päev, color: "#fb4c2f", off: true, rep: true, why: Terve päeva sündmus}
+        - {t: Meeskonna püstkoosolek, time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: Ruum 4B}
+steps:
+  title: "Kolm klahvivajutust mis tahes ekraanilt"
+  items:
+    - h: "See ilmub kõige peale"
+      p: "Täisekraanihoiatus katab kõik ekraanid, täisekraanirakendused ja kõik tööruumid (Space) minut enne koosoleku algust. Sina otsustad, kui varakult ja mitu korda."
+    - h: "Üks klahv viib kohale"
+      p: "Vajuta Return ja õige rakendus avaneb õige lingiga. Zoom, Meet, Teams, Webex ja veel tuvastatakse, ning kui sündmusel on kaks linki, valid ise, kumb neist eelistatakse."
+    - h: "Või lükka edasi"
+      p: "Lükka edasi klahvidega 1 või 2 minutiks või viieks. Sulge klahviga Esc. Klahve ignoreeritakse alla ühe sekundi, et juba trükitav Return ei viiks sind kogemata kõnesse."
+why:
+  eyebrow: "Oluline osa"
+  title: "Hoiatused, mida saad usaldada, sest näed põhjust"
+  lead: "Enamik koosolekuteateid kas karjub kõige peale või jätab vajaliku vahele. Curtain Call otsustab iga sündmuse puhul ise ja näitab menüüs oma põhjendust, nii et sa ei pea iial arvama, miks midagi ilmus või ei ilmunud."
+  points:
+    - {h: "Kohe karbist välja", p: "Sisseehitatud filtrid jätavad vahele terve päeva ja pikad sündmused, sündmused, millest oled keeldunud või millele pole vastanud, vaba aja, keskendumise ja kontorist eemal oleku ning sündmused, kus oled ainus osaleja ja videolinki pole."}
+    - {h: "Pööra iga sündmus ühe klikiga", p: "Parema klikiga sündmusel saad lülitada hoiatuse sisse või välja, samuti kogu seeria kohta. Sinu valik kaalub kõike muud üle."}
+    - {h: "Reeglid, mis näitavad oma mõju", p: "Kirjuta reegel pealkirja, korraldaja, kalendri, kestuse, kellaaja ja veel paljude järgi ning vaata enne salvestamist eelvaadet, mida see muudaks."}
+    - {h: "Soovitab, ei õpi vaikselt", p: "Kui sulged sama seeria kolm korda ilma liitumata, pakub Curtain Call, et selle kohta hoiatamine lõpetada. Otsus on sinu."}
+call:
+  title: "Jääb väikeseks, kui oled kõnes või esitad"
+  lead: "Kui oled kõnes või jagad ekraani, kahaneb hoiatus nurgas väikeseks bänneriks koos nuppudega Liitu, Lükka edasi ja Sulge. Kui oled valmis, täidab see taas ekraani. Curtain Call küsib macOS-ilt ainult, kas mikrofon on kasutuses ja millised aknad on ekraanil. See ei kuula kunagi ega salvesta sinu ekraani."
+features:
+  title: "Väike, kiire ja viisakas"
+  items:
+    - {h: "Kõik sinu kalendrid", p: "Kõik, mis on macOS-i Kalendris (iCloud, Google, Exchange, CalDAV ja tellitud kalendrid), või ühenda Google ja Microsoft 365 otse kiiremaks sünkroonimiseks ja rohkemaks detailiks. Koosolek, mis on kaks korda, hoiatab üks kord."}
+    - {h: "Iga hoiatus ütleb põhjuse", p: "Hoiatusel olev õrn rida ütleb, mis selle esile kutsus, näiteks „Oled kinnitanud ja sündmusel on külalisi või videolink“ või „Sinu reegel ütleb hoiatada“."}
+    - {h: "Hoiatus järjestikuste koosolekute kohta", p: "Kui järgmine koosolek algab kohe pärast selle lõppu, ütleb hoiatus seda ja näitab, kui palju aega sul üleminekuks on."}
+    - {h: "Jääb tagasi, kui esitad", p: "Ekraani jagamisel jääb hoiatus väikese bännerina ootele, kuni lõpetad, et keegi ei näeks su kalendrit üllatuseks."}
+    - {h: "Ühekordsed meeldetuletused", p: "Lisa meeldetuletus menüüst ja see täidab ekraani nagu iga koosolek. Vaata ja kustuta neid seadetes."}
+    - {h: "Loendur menüüribas", p: "Järgmine koosolek ja minutid selleni on alati nähtaval, koos tänase nimekirja ja ühe klikiga pausiga."}
+    - {h: "Privaatsus on disainitud sisse", p: "Kontot, servereid ega jälgimist ei ole. Sinu sündmusi loetakse su Macis ega lahku need sealt kunagi."}
+    - {h: "Peata, kui vajad vaikust", p: "Hoia hoiatused mõneks ajaks menüüribast tagasi ja jätka sealt, kus pooleli jäid."}
+fair:
+  eyebrow: "Õiglane hind"
+  title: "$7.99, üks kord. Ongi kõik."
+  lead: "Curtain Call teeb ühte lihtsat asja ja selle käigus hoidmine ei maksa midagi, sest serverid puuduvad. Seega ei ole tellimust, reklaame ega lisamüüki. Proovi tasuta 14 päeva, prooviaeg ei too kaasa ühtegi arvet. Kui meeldib, maksad $7.99 üks kord ja see on sinu."
+  points:
+    - {h: "Ei mingit tellimust", p: "Tarkvara, millel ei ole jooksvaid kulusid, ei peaks sind igal aastal arvele võtma."}
+    - {h: "Reklaame ega jälgimist ei ole", p: "Ei praegu ega hiljem. Sinu kalender ei lahku kunagi su Macist."}
+    - {h: "Kõik on kaasas", p: "Ei ole lukustatud funktsioone ega „pro“-taset."}
+pricing:
+  title: "Üks hind, makstud üks kord"
+  lead: "Proovi tasuta 14 päeva. Seejärel maksa üks kord ja jää selle omanikuks koos kõigi tulevaste uuendustega."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "üks kord"
+  list:
+    - "14 päeva tasuta proovimiseks"
+    - "Ei mingit tellimust, iialgi"
+    - "Ei reklaame ega jälgimist"
+    - "Kõik funktsioonid on kaasas"
+    - "Perejagamine on kaasas"
+  both: "Muude valuutade hinna määrab App Store."
+faq:
+  title: "Küsimused"
+  items:
+    - q: "Milliste kalendritega Curtain Call töötab?"
+      a: "Iga kalendriga, mis on macOS-i Kalendris. See hõlmab iCloudi, Google'i, Microsoft Exchange'i ja 365, Yahoo, CalDAV-i ja tellitud kalendreid. Saad ühendada ka Google Calendari ning Microsoft 365 või Outlook.comi otse."
+    - q: "Milliste videoteenustega saab liituda?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex ja paljud teised. Kui sündmusel on rohkem kui üks link, avab Curtain Call selle, mis on sinu seatud järjekorras kõige ülemine."
+    - q: "Kas see töötab täisekraanirakenduste kohal ja igal ekraanil?"
+      a: "Jah. Hoiatus katab iga ekraani, ilmub täisekraanirakenduste kohale ja igal tööruumil (Space). Saad seada ka nii, et see ilmub ainult ekraanile, kus on su kursor."
+    - q: "Kas see takistab mul kogemata kõnesse liitumast?"
+      a: "Klahve ignoreeritakse esimese sekundi jooksul pärast hoiatuse ilmumist, nii et juba trükitud Return ei saa sind kõnesse viia."
+    - q: "Kas see näeb või salvestab mu kalendrit?"
+      a: "Curtain Call loeb sinu sündmusi su Macis, et otsustada, mille eest hoiatada. Kontot ega meie serverit ei ole, seega sinu kalender meieni ei jõua. Seaded ja hoiatuste ajalugu on su Macis lihtsad failid. Üksikasjad leiad privaatsuspoliitikast."
+    - q: "Kas see on tellimus?"
+      a: "Ei. Maksad $7.99 üks kord ja jääd selle omanikuks. Serverid, mille eest tasuda, puuduvad, seega pole ka midagi tellida."
+    - q: "Kas on tasuta versioon?"
+      a: "Ei, kuid proovida saab tasuta 14 päeva. Pärast seda on see üks kord makstav $7.99 ilma tellimuseta ja perejagamine on kaasas."
+    - q: "Mida see vajab?"
+      a: "Maci macOS 15 või uuema versiooniga. Esimesel avamisel küsib see luba sinu kalendrite lugemiseks."
+    - q: "Kas see kuulab mu mikrofoni?"
+      a: "Ei. Selleks, et teada, kas oled kõnes, küsib see macOS-ilt ainult, kas mõni rakendus kasutab mikrofoni. See ei salvesta ega kuule kunagi midagi."
+footer:
+  by: "Tegija"
+  more: "Veel William Warbylt"
+  privacy: "Privaatsuspoliitika"
+  support: "Tugi"
+  rights: "Kõik õigused kaitstud."
+  apple: "Mac, macOS ja Mac App Store on Apple Inc.'i kaubamärgid. Zoom, Google Meet, Microsoft Teams ja Webex on nende omanike kaubamärgid, mida kasutatakse ainult selleks, et näidata, millega Curtain Call saab liituda."
+ui:
+  skip: "Hüppa sisu juurde"
+  home_aria: "Curtain Calli avaleht"
+  language: "Keel"
+  soon: "varsti"
+  join: "Liitu"
+  snooze: "Lükka edasi"
+  upcoming: "Tulevad"
+  today: "Täna"
+  week: "Nädal"
+meta:
+  home_title: "Curtain Call: koosolekuteated Macile"
+  home_desc: "Maci menüüriba rakendus, mis katab ekraani enne olulisi koosolekuid, viib kõnesse ühe klahvivajutusega ja jääb vaikseks keskendumisaegadel, pühadel ja üldteadetel."
+  support_title: "Curtain Calli tugi"
+  support_desc: "Abi Curtain Call'iga, Maci koosolekuteadete rakendusega. Vastused levinud küsimustele ning vorm, millega arendajaga ühendust võtta."
+  privacy_title: "Privaatsuspoliitika · Curtain Call"
+  privacy_desc: "Kuidas Curtain Call käsitleb sinu andmeid. Sinu kalendrit loetakse su Macis ega saadeta meile kunagi. Kontot ega jälgimist ei ole."
+  og_alt: "Curtain Calli täisekraanihoiatus eelseisva koosoleku kohta"
+  app_desc: "Maci menüüriba rakendus, mis katab ekraani vahetult enne olulisi koosolekuid ja viib kõnesse ühe klahvivajutusega."
+aria:
+  demo: "Curtain Calli täisekraanihoiatus Maci töölaua kohal: loendur, koosoleku pealkiri, nupp Liitu Zoomiga, Lükka 1 min edasi, Lükka 5 min edasi ja Sulge, koos klahvidega, mis neid käivitavad."
+  menu: "Curtain Calli menüüriba aken: järgmine hoiatus ja nädal sündmusi, kus need, mis ei hoiata, on hallid koos põhjusega."
+  banner: "Curtain Calli väike bänner, mis kuvatakse esitamise ajal, koos nuppudega Liitu, Lükka edasi ja Sulge."
+support:
+  title: "Tugi"
+  lead: "Midagi ei tööta või tahad jagada mõtet? Saada sõnum ja vastan e-kirjaga."
+  name: "Sinu nimi"
+  email: "Sinu e-post"
+  message: "Mis toimub?"
+  files: "Ekraanipildid või logid (valikuline)"
+  send: "Saada sõnum"
+  sending: "Saadan…"
+  ok: "Aitäh, sinu sõnum on teel. Vastan e-kirjaga."
+  fail: "Sõnumit ei saadetud. Palun kontrolli andmeid ja proovi uuesti."
+  quick: "Kiired vastused"
+  items:
+    - q: "Miski ei hoiata üldse"
+      a: "Ava kõigepealt menüü: see ütleb, kas hoiatused on peatatud. Seejärel kontrolli, et sündmuse kalender oleks seadetes sisse lülitatud ja et macOS-i Kalendri ligipääs oleks lubatud süsteemiseadetes: Privaatsus ja turvalisus › Kalendrid. Menüü näitab iga sündmuse põhjust hoiatamiseks või hoiatamata jätmiseks."
+    - q: "Sündmus hoiatas, kuigi ei oleks pidanud"
+      a: "Parema klikiga sellel menüüs vali, et sellest sündmusest või sellest seeriast ei hoiatata enam kunagi. Kui tahad peatada terve sündmuse liigi, lisa seadetes reegel. See näitab enne salvestamist, mida see muudaks."
+    - q: "Minu Google'i või Microsofti kalender nõuab uuesti sisselogimist"
+      a: "Ava seaded, leia konto ja logi uuesti sisse. Sel ajal kasutatakse macOS-i Kalendri koopiat, nii et hoiatused jäävad tööle."
+    - q: "Kuidas taastan oma ostu?"
+      a: "Curtain Calli paywalli juures vali Taasta ostud. See leiab kõik, mis on ostetud sinu Apple'i kontoga, sealhulgas perejagamise kaudu."
+privacy:
+  title: "Privaatsuspoliitika"
+  updated_label: "Viimati uuendatud"
+  updated: "18. detsember 2026"
+  body: |
+    Curtain Call on valmistanud William Warby („mina“). See poliitika katab Curtain Calli Maci-rakendust ja seda veebisaiti. Lühidalt: sinu kalender jääb su Maci, mul ei ole servereid, mis seda vastu võtaksid, ning kontot ega jälgimist ei ole.
+
+    ## Mida rakendus sinu andmetega teeb
+
+    **Sinu kalender.** Et otsustada, millised koosolekud vajavad hoiatust, loeb Curtain Call sinu sündmusi (pealkirjad, ajad, asukohad, märkmed, külaliste nimekirjad, sinu vastus ja videolingid) su Maci kalendritest Apple'i kalendriloa kaudu, mis küsib enne sinult luba. Kui ühendad Google Calendari või Microsoft 365 või Outlook.comi, loeb see samalaadseid ainult lugemiseks mõeldud andmeid otse Google'ilt või Microsoftilt. Kõik see töödeldakse sinu Macis. Midagi sellest ei saadeta mulle ega kellelegi teisele.
+
+    **Sisselogimise tõendid.** Kui ühendad Google'i või Microsofti konto, hoitakse sisselogimise tõendeid su Maci Võtmehoidjas. Curtain Call ei näe kunagi sinu parooli. Konto saad lahti ühendada seadetest, mis kustutab selle tõendid.
+
+    **Seaded ja hoiatuste ajalugu.** Sinu valikud, reeglid ja hiljutiste hoiatuste loend salvestatakse rakenduse kausta su Macis lihtsate failidena. Need ei lahku kunagi su Macist ning rakenduse andmete kustutamine eemaldab need.
+
+    **Mikrofon.** Et teada, kas oled kõnes, küsib Curtain Call macOS-ilt ainult, kas mõni rakendus kasutab mikrofoni. See ei salvesta, ei võta vastu ega kuula kunagi heli ning ei küsi mikrofoniluba.
+
+    **Ostud.** Ostu käsitleb täielikult Apple App Store'i kaudu. Mina ei saa makseandmeid ega ostjate isikuandmeid. Curtain Call küsib App Store'ilt ainult, kas sa oled rakenduse omanik, et teada, kas hoiatada.
+
+    **Analüütika ja jälgimine.** Puudub. Curtain Callil ei ole analüütikat, reklaami- ega veateadete teenust ega kontosüsteemi ning see ei koosta sinust profiili. Kui see kunagi muutub, uuendatakse esmalt seda poliitikat ja muudatus kirjeldatakse rakenduse väljalaskemärkmetes.
+
+    ## Google'i ja Microsofti andmed
+
+    Kui ühendad Google'i konto, küsib Curtain Call ainult lugemise luba su kalendritele (`calendar.readonly` luba) ja sinu e-posti aadressi, et loetleda sinu sündmused ning näidata, millisest kontost need pärinevad. Curtain Calli kasutus ja edastamine teabe puhul, mis on saadud Google API-dest, mis tahes teisele rakendusele, vastab [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy) nõuetele, sealhulgas selle piiratud kasutuse nõuetele: andmeid kasutatakse ainult sulle hoiatuste andmiseks sinu enda Macis, neid ei edastata kellelegi, neid ei kasutata reklaamiks ega loe neid inimesed.
+
+    Kui ühendad Microsofti konto, küsib Curtain Call ainult lugemise luba su kalendrile ja põhilisele profiilile Microsoft Graphi kaudu samade piirangutega.
+
+    Juurdepääsu saad igal ajal tühistada oma [Google'i konto kolmanda osapoole juurdepääsu lehel](https://myaccount.google.com/permissions) või Microsofti konto rakenduste lubade kaudu ning eemaldades konto Curtain Calli seadetest.
+
+    ## See veebisait
+
+    See veebisait ei sea küpsiseid ega kasuta analüütika ega reklaamide jälgijaid. Lehed ja fondid serveeritakse otse saidilt. Nagu iga veebimajutus, võivad selle majutaja (GitHub Pages) ja DNS-teenuse pakkuja (Cloudflare) oma poliitika alusel hoida tavapäraseid serverilogisid, näiteks IP-aadresse.
+
+    **Kontaktvorm.** Kui saadad sõnumi tugilehelt, kasutatakse sinu sisestatud andmeid, lisatud faile ja e-posti aadressi sulle vastamiseks. Rämpsposti eest kaitseb neid Cloudflare Turnstile, need saadetakse e-postiga teenuse Resend kaudu ning neid loeb mu postkast. Tugikirju hoian nii kaua, kui need on kasulikud sulle abi andmiseks ja rakenduse parandamiseks, ning kustutan need soovi korral.
+
+    ## Kellega jagan andmeid
+
+    Mitte kellegagi peale ülal nimetatud teenuste, mis käsitlevad seda, mida nende töö nõuab (Apple ostude jaoks; Google ja Microsoft ühendatud kontode jaoks; kontaktvormi teenused sinu saadetud sõnumite jaoks). Ma ei müü su andmeid ega hakka seda kunagi tegema.
+
+    ## Sinu õigused
+
+    Võid näha, parandada või paluda mul kustutada kõik, mida minu käes sinu kohta on, ja enamiku inimeste puhul on see ainult tugikiri, kasutades [tugivormi](/support/). Kui elad Ühendkuningriigis või Euroopa Liidus, on sul ka õigus esitada kaebus oma andmekaitse järelevalveasutusele.
+
+    ## Lapsed
+
+    Curtain Call on töövahend ja see ei ole suunatud alla 13-aastastele lastele.
+
+    ## Muudatused
+
+    Kui see poliitika muutub, ilmub uus versioon siia uue kuupäevaga üleval.
+notfound:
+  title: "See leht on lavalt lahkunud."
+  lead: "Me ei leidnud seda, mida otsisid."
+  back: "Tagasi lavale"

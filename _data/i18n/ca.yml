@@ -1,0 +1,227 @@
+nav:
+  how: "Com funciona"
+  pricing: "Preu"
+  faq: "Preguntes freqüents"
+  support: "Suport"
+cta:
+  soon: "Ben aviat al Mac App Store"
+  store: "Descarrega-la del Mac App Store"
+  try: "Gratis durant 14 dies, després $7.99 una sola vegada"
+  requires: "Requereix macOS 15 o posterior"
+hero:
+  eyebrow: "Avisos de reunions per al Mac"
+  title: "Mai no perdis la reunió que importa."
+  lead: "Curtain Call ocupa tota la pantalla just abans de les reunions que importen i et posa a la trucada amb una sola tecla. Els blocs de concentració, les difusions a les quals no vas respondre i els festius no et molesten."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex i més. El teu calendari es queda al teu Mac."
+demo:
+  menubar: "d'aquí a 1 min"
+  clock: "dj 9:59"
+  starts: "Comença d'aquí a 42 segons"
+  title: "Planificació setmanal"
+  time: "10:00 – 10:30  ·  Feina"
+  join: "Uneix-te a Zoom"
+  snooze1: "Posposa 1 min"
+  snooze5: "Posposa 5 min"
+  dismiss: "Descarta"
+  hint: "Retorn per unir-te · Esc per descartar · 1 o 2 per posposar"
+  ignore: "No m'avisis d'això una altra vegada…"
+  turnaround: "Després, a les 10:35: Sincronització de disseny, només 5 min de marge"
+  why: "Hi vas confirmar assistència, i té convidats o un enllaç de vídeo"
+banner:
+  starts: "Comença d'aquí a 1 minut"
+  title: "Planificació setmanal"
+  time: "10:00 – 10:30  ·  Feina"
+  note: "Estàs presentant, així que això es manté petit. Ocupa tota la pantalla quan pares."
+menu:
+  next: {title: "Planificació setmanal", detail: "Següent avís, d'aquí a 4 minuts"}
+  synced: "Sincronitzat a les 9:56"
+  days:
+    - day: "Avui"
+      items:
+        - {t: "Planificació setmanal", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Reunió general de l'empresa", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "No has respost"}
+        - {t: "1:1 amb Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Concentració profunda", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Temps de concentració"}
+    - day: "Demà"
+      items:
+        - {t: "Dia sense reunions", time: "Tot el dia", color: "#fb4c2f", off: true, rep: true, why: "Esdeveniment de tot el dia"}
+        - {t: "Reunió diària d'equip", time: "9:30 – 9:45", color: "#4a86e8", join: true, rep: true, place: "Sala 4B"}
+steps:
+  title: "Tres tecles des de qualsevol pantalla"
+  items:
+    - h: "Apareix per sobre de tot"
+      p: "Un avís a pantalla completa cobreix totes les pantalles, per sobre de les aplicacions en pantalla completa i de cada Espai, un minut abans que comenci la reunió. Tu tries amb quina antelació i quantes vegades."
+    - h: "Una tecla per unir-te"
+      p: "Prem Retorn i s'obre l'aplicació adequada amb l'enllaç correcte. Es reconeixen Zoom, Meet, Teams, Webex i més, i tu decideixes quin servei guanya quan un esdeveniment en té dos."
+    - h: "O posa'l en pausa"
+      p: "Posposa'l amb 1 o 2 per un minut o cinc. Descarta'l amb Esc. Les tecles es retenen menys d'un segon, perquè el Retorn que ja estaves escrivint mai no et posi en una trucada per accident."
+why:
+  eyebrow: "La part que importa"
+  title: "Avisos en què pots confiar, perquè pots veure'n el motiu"
+  lead: "La majoria d'avisos de reunions o ho criden tot o es perden justament la que necessitaves. Curtain Call decideix per a cada esdeveniment i en mostra el raonament al menú, perquè mai no et preguntis per què una cosa hi apareix o no."
+  points:
+    - {h: "Funciona des del primer moment", p: "Els filtres integrats salten els esdeveniments de tot el dia i els llargs, els que has refusat o als quals no has respost, el temps lliure, la concentració i l'absència de l'oficina, i els esdeveniments en solitari sense enllaç de vídeo."}
+    - {h: "Canvia qualsevol esdeveniment amb un clic", p: "Fes clic dret a un esdeveniment per avisar-ne o ignorar-lo, o bé tota la sèrie. La teva elecció preval sobre tot l'altre."}
+    - {h: "Regles que mostren el seu efecte", p: "Escriu una regla sobre el títol, l'organitzador, el calendari, la durada, l'hora del dia i més, i previsualitza què canviaria abans de desar-la."}
+    - {h: "Suggereix, mai no aprèn en silenci", p: "Descarta la mateixa sèrie tres vegades sense unir-te i Curtain Call et proposarà deixar d'avisar-ne. Tu decideixes."}
+call:
+  title: "Es manté petit mentre estàs en una trucada o presentant"
+  lead: "Quan estàs en una trucada, o compartint la pantalla, l'avís es redueix a una petita pancarta a la cantonada, amb Uneix-te, Posposa i Descarta. Ocupa tota la pantalla quan has acabat. Curtain Call només pregunta a macOS si hi ha un micròfon en ús i quines finestres són a la pantalla. Mai no escolta i mai no grava la pantalla."
+features:
+  title: "Petit, ràpid i ben educat"
+  items:
+    - {h: "Tots els calendaris que tens", p: "Tot el que hi ha al Calendari de macOS (iCloud, Google, Exchange, CalDAV i calendaris subscrits), o connecta Google i Microsoft 365 directament per a una sincronització més ràpida i més detall. Una reunió que apareix dues vegades avisa només una."}
+    - {h: "Cada avís diu el motiu", p: "Una línia discreta a l'avís indica què l'ha fet aparèixer, com ara «Hi vas confirmar assistència, i té convidats o un enllaç de vídeo» o «La teva regla diu que cal avisar»."}
+    - {h: "Avís de transició ajustada", p: "Si una altra reunió comença just després que acabi aquesta, l'avís t'ho diu, i quant de temps tindràs de marge."}
+    - {h: "Es reté mentre presentes", p: "Compartint la pantalla? L'avís espera com una petita pancarta fins que pares, perquè ningú no vegi el teu calendari per sorpresa."}
+    - {h: "Recordatoris puntuals", p: "Afegeix un recordatori des del menú i ocuparà la pantalla com qualsevol reunió. El pots veure i esborrar a Configuració."}
+    - {h: "Compte enrere a la barra de menú", p: "La propera reunió i els minuts que falten, sempre a la vista, amb la llista d'avui i una pausa d'un clic."}
+    - {h: "Privat per disseny", p: "Sense compte, sense servidors, sense seguiment. Els teus esdeveniments es llegeixen al teu Mac i mai no en surten."}
+    - {h: "Pausa quan necessitis silenci", p: "Atura els avisos una estona des de la barra de menú, i després continua on ho havies deixat."}
+fair:
+  eyebrow: "Un preu just"
+  title: "$7.99, una sola vegada. Això és tot."
+  lead: "Curtain Call fa una cosa senzilla, i no costa res mantenir-lo en marxa, perquè no hi ha servidors. Per tant, no hi ha subscripció, ni anuncis, ni vendes addicionals. Prova'l gratis durant 14 dies, i la prova mai no et cobrarà res. Si t'agrada, pagues $7.99 una sola vegada i és teu."
+  points:
+    - {h: "Sense subscripció", p: "El programari sense costos de funcionament no t'ha de cobrar cada any."}
+    - {h: "Sense anuncis ni seguiment", p: "Ni ara ni més endavant. El teu calendari mai no surt del teu Mac."}
+    - {h: "Tot inclòs", p: "Cap funció bloquejada i cap nivell «pro»."}
+pricing:
+  title: "Un sol preu, pagat una vegada"
+  lead: "Prova'l gratis durant 14 dies. Després paga una vegada i te'l quedes, amb totes les actualitzacions futures."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "una vegada"
+  list:
+    - "14 dies gratis per provar-lo"
+    - "Sense subscripció, mai"
+    - "Sense anuncis ni seguiment"
+    - "Totes les funcions incloses"
+    - "Compartició en família inclosa"
+  both: "El preu en altres monedes el fixa l'App Store."
+faq:
+  title: "Preguntes"
+  items:
+    - q: "Amb quins calendaris funciona Curtain Call?"
+      a: "Amb qualsevol calendari del Calendari de macOS, que inclou iCloud, Google, Microsoft Exchange i 365, Yahoo, CalDAV i els calendaris subscrits. També pots connectar directament Google Calendar i Microsoft 365 o Outlook.com."
+    - q: "A quins serveis de vídeo es pot unir?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex i molts d'altres. Quan un esdeveniment té més d'un enllaç, Curtain Call obre el que és més amunt en l'ordre que has definit."
+    - q: "Funciona sobre aplicacions en pantalla completa i a totes les pantalles?"
+      a: "Sí. L'avís cobreix totes les pantalles, per sobre de les aplicacions en pantalla completa i a cada Espai. També pots fer que aparegui només a la pantalla on tens el punter."
+    - q: "M'impedirà unir-me a una trucada per accident?"
+      a: "Les tecles s'ignoren durant el primer segon després que aparegui un avís, perquè un Retorn que ja estaves escrivint no pugui unir-te a una trucada."
+    - q: "Veu o emmagatzema el meu calendari?"
+      a: "Curtain Call llegeix els teus esdeveniments al teu Mac per decidir de què avisar. No hi ha compte ni servidor nostre, així que el teu calendari mai no ens arriba. La configuració i l'historial d'avisos són fitxers senzills al teu Mac. Consulta la política de privadesa per als detalls."
+    - q: "És una subscripció?"
+      a: "No. Pagues $7.99 una sola vegada i te'l quedes. No hi ha servidors que pagar, així que no hi ha res a què subscriure't."
+    - q: "Hi ha una versió gratuïta?"
+      a: "No, però es pot provar gratis durant 14 dies. Després és una compra única de $7.99 sense subscripció, i la Compartició en família està inclosa."
+    - q: "Què necessita?"
+      a: "Un Mac amb macOS 15 o posterior. La primera vegada que l'obris et demanarà permís per llegir els teus calendaris."
+    - q: "Escolta el meu micròfon?"
+      a: "No. Per saber que estàs en una trucada, només pregunta a macOS si alguna aplicació està usant el micròfon. Mai no grava ni escolta res."
+footer:
+  by: "Creat per"
+  more: "Més de William Warby"
+  privacy: "Política de privadesa"
+  support: "Suport"
+  rights: "Tots els drets reservats."
+  apple: "Mac, macOS i el Mac App Store són marques comercials d'Apple Inc. Zoom, Google Meet, Microsoft Teams i Webex són marques comercials dels seus respectius propietaris, usades només per indicar a què pot unir-se Curtain Call."
+ui:
+  skip: "Vés al contingut"
+  home_aria: "Inici de Curtain Call"
+  language: "Idioma"
+  soon: "aviat"
+  join: "Uneix-te"
+  snooze: "Posposa"
+  upcoming: "Properes"
+  today: "Avui"
+  week: "Setmana"
+meta:
+  home_title: "Curtain Call: avisos de reunions per al Mac"
+  home_desc: "Una aplicació de barra de menú per al Mac que ocupa tota la pantalla abans de les reunions que importen i et posa a la trucada amb una tecla."
+  support_title: "Suport de Curtain Call"
+  support_desc: "Ajuda amb Curtain Call, l'aplicació d'avisos de reunions per al Mac. Respostes a les preguntes habituals i un formulari per contactar amb el desenvolupador."
+  privacy_title: "Política de privadesa · Curtain Call"
+  privacy_desc: "Com gestiona Curtain Call les teves dades. El teu calendari es llegeix al teu Mac i mai no s'envia a ningú. Sense compte ni seguiment."
+  og_alt: "L'avís a pantalla completa de Curtain Call per a la propera reunió"
+  app_desc: "Una aplicació de barra de menú per al Mac que ocupa tota la pantalla just abans de les reunions que importen i et posa a la trucada amb una tecla."
+aria:
+  demo: "L'avís a pantalla completa de Curtain Call sobre l'escriptori d'un Mac: el compte enrere, el títol de la reunió, un botó Uneix-te a Zoom, Posposa 1 min, Posposa 5 min i Descarta, amb les tecles que els activen."
+  menu: "La finestra de la barra de menú de Curtain Call: el proper avís i després una setmana d'esdeveniments, on els que no avisaran surten en gris amb el motiu."
+  banner: "La petita pancarta de Curtain Call que es mostra mentre presentes, amb Uneix-te, Posposa i Descarta."
+support:
+  title: "Suport"
+  lead: "Alguna cosa no funciona, o tens una idea per compartir? Envia'm un missatge i et respondré per correu electrònic."
+  name: "El teu nom"
+  email: "El teu correu electrònic"
+  message: "Què passa?"
+  files: "Captures de pantalla o registres (opcional)"
+  send: "Envia el missatge"
+  sending: "Enviant…"
+  ok: "Gràcies, el teu missatge ja és en camí. Et respondré per correu electrònic."
+  fail: "No s'ha pogut enviar. Revisa les dades i torna-ho a provar."
+  quick: "Respostes ràpides"
+  items:
+    - q: "No avisa de res"
+      a: "Obre primer el menú: diu si els avisos estan en pausa. Després comprova que el calendari de l'esdeveniment estigui activat a Configuració, i que l'accés al Calendari de macOS estigui permès a Configuració del Sistema › Privadesa i seguretat › Calendaris. El menú mostra el motiu de cada esdeveniment per avisar o no."
+    - q: "Un esdeveniment ha avisat quan no hauria d'haver-ho fet"
+      a: "Fes clic dret a l'esdeveniment al menú i tria no avisar mai per a aquest esdeveniment o per a aquesta sèrie. Per filtrar tot un tipus d'esdeveniments, afegeix una regla a Configuració. Mostra què canviaria abans que la desis."
+    - q: "El meu calendari de Google o de Microsoft ha de tornar a iniciar sessió"
+      a: "Obre Configuració, troba el compte i torna a iniciar-hi sessió. Mentrestant s'usa la còpia del Calendari de macOS, així que els avisos continuen funcionant."
+    - q: "Com restaure la meva compra?"
+      a: "A la pantalla de compra de Curtain Call, tria Restaura les compres. Troba tot el que hagis comprat amb el teu compte d'Apple, inclosa la Compartició en família."
+privacy:
+  title: "Política de privadesa"
+  updated_label: "Última actualització"
+  updated: "18 de desembre de 2026"
+  body: |
+    Curtain Call la fa William Warby («jo», «em»). Aquesta política cobreix l'aplicació de Mac Curtain Call i aquest lloc web. La versió curta: el teu calendari es queda al teu Mac, no tinc servidors que el rebin i no hi ha compte ni seguiment.
+
+    ## Què fa l'aplicació amb les teves dades
+
+    **El teu calendari.** Per decidir quines reunions necessiten un avís, Curtain Call llegeix els teus esdeveniments (títols, hores, ubicacions, notes, llistes de convidats i la teva resposta, i qualsevol enllaç de vídeo) dels calendaris del teu Mac, a través de l'accés al calendari d'Apple, que primer et demana permís. Si connectes Google Calendar o Microsoft 365 o Outlook.com, llegeix el mateix tipus de dades de només lectura directament de Google o Microsoft. Tot això es processa al teu Mac. Res no s'envia a mi ni a ningú més.
+
+    **Testimonis d'inici de sessió.** Quan connectes un compte de Google o Microsoft, els testimonis d'inici de sessió es guarden al Clauer del teu Mac. Curtain Call mai no veu la teva contrasenya. Pots desconnectar un compte a Configuració, i això n'esborra els testimonis.
+
+    **Configuració i historial d'avisos.** Les teves eleccions, regles i un registre dels avisos recents es desen com a fitxers senzills a la carpeta de l'aplicació del teu Mac. Mai no surten del teu Mac, i esborrar les dades de l'aplicació els elimina.
+
+    **Micròfon.** Per saber quan estàs en una trucada, Curtain Call només pregunta a macOS si alguna aplicació està usant un micròfon. Mai no grava, no rep ni escolta àudio, i no demana permís de micròfon.
+
+    **Compres.** La compra la gestiona íntegrament Apple a través de l'App Store. Jo no rebo dades de pagament ni informació personal dels compradors. Curtain Call només pregunta a l'App Store si el tens, perquè sàpiga si ha d'avisar.
+
+    **Analítica i seguiment.** Cap. Curtain Call no té serveis d'analítica, publicitat ni informes de fallades, ni sistema de comptes, i no elabora cap perfil teu. Si això canvia mai, aquesta política s'actualitzarà primer i el canvi es descriurà a les notes de la versió de l'aplicació.
+
+    ## Dades de Google i Microsoft
+
+    Si connectes un compte de Google, Curtain Call demana accés de només lectura als teus calendaris (el permís `calendar.readonly`) i a la teva adreça de correu electrònic, per llistar els teus esdeveniments i mostrar de quin compte procedeixen. L'ús i la transferència que fa Curtain Call de la informació rebuda de les API de Google a qualsevol altra aplicació s'ajusta a la [Política de dades d'usuari de les API de serveis de Google](https://developers.google.com/terms/api-services-user-data-policy), inclosos els seus requisits d'ús limitat: les dades només s'usen per oferir-te avisos al teu propi Mac, no es transfereixen a ningú, no s'usen per a publicitat i no les llegeixen persones.
+
+    Si connectes un compte de Microsoft, Curtain Call demana accés de només lectura al teu calendari i al perfil bàsic a través de Microsoft Graph, amb els mateixos límits.
+
+    Pots revocar l'accés en qualsevol moment a la [pàgina d'accés de tercers del teu compte de Google](https://myaccount.google.com/permissions) o als permisos d'aplicacions del teu compte de Microsoft, i eliminant el compte a la Configuració de Curtain Call.
+
+    ## Aquest lloc web
+
+    Aquest lloc web no defineix cookies i no usa analítica ni rastrejadors publicitaris. Les pàgines i les tipografies es serveixen des del propi lloc. Com qualsevol allotjament web, el seu allotjador (GitHub Pages) i el seu proveïdor de DNS (Cloudflare) poden conservar registres de servidor habituals, com ara adreces IP, segons les seves pròpies polítiques.
+
+    **Formulari de contacte.** Si envies un missatge des de la pàgina de suport, els detalls que escriguis, els fitxers que adjuntis i la teva adreça de correu electrònic s'usen per respondre't. Els protegeix del correu brossa Cloudflare Turnstile, s'envien per correu electrònic amb Resend i els llegeix el meu correu. Guardo els correus de suport mentre siguin útils per ajudar-te i millorar l'aplicació, i els elimino si m'ho demanes.
+
+    ## Amb qui comparteixo les dades
+
+    Amb ningú, més enllà dels serveis anteriors que gestionen el que necessiten per a la seva feina (Apple per a les compres; Google i Microsoft pels comptes que connectes; els serveis del formulari de contacte pels missatges que envies). No venc les teves dades i mai no ho faré.
+
+    ## Els teus drets
+
+    Pots veure, corregir o demanar-me que elimini qualsevol cosa que tingui sobre tu, que per a la majoria de persones només és un correu de suport, usant el [formulari de suport](/support/). Si ets al Regne Unit o a la UE, també tens dret a presentar una queixa davant la teva autoritat de protecció de dades.
+
+    ## Infants
+
+    Curtain Call és una eina de treball i no està dirigida a infants menors de 13 anys.
+
+    ## Canvis
+
+    Si aquesta política canvia, la nova versió apareixerà aquí amb una data nova a dalt.
+notfound:
+  title: "Aquesta pàgina ha fet una reverència."
+  lead: "No hem trobat el que cercaves."
+  back: "Torna a l'escenari"

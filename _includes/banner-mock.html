@@ -1,14 +1,14 @@
-{%- assign b = site.data.i18n.en.banner -%}
-<div class="callwin" role="img" aria-label="Curtain Call's small banner shown during a call, with Join, Snooze and Dismiss.">
+{%- include t.html -%}{%- assign b = t.banner -%}
+<div class="callwin" role="img" aria-label="{{ t.aria.banner | escape }}">
   <div class="callbg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <div class="ban" aria-hidden="true">
     <p class="ban-count">{{ b.starts }}</p>
     <h3>{{ b.title }}</h3>
     <p class="ban-when">{{ b.time }}</p>
     <div class="ban-btns">
-      <span class="mac-btn prominent sm"><svg class="ic"><use href="#i-video"/></svg>Join</span>
-      <span class="mac-btn sm">Snooze <svg class="ic chev"><use href="#i-chev"/></svg></span>
-      <span class="mac-btn sm">Dismiss</span>
+      <span class="mac-btn prominent sm"><svg class="ic"><use href="#i-video"/></svg>{{ t.ui.join }}</span>
+      <span class="mac-btn sm">{{ t.ui.snooze }} <svg class="ic chev"><use href="#i-chev"/></svg></span>
+      <span class="mac-btn sm">{{ t.demo.dismiss }}</span>
     </div>
     <p class="ban-note"><svg class="ic"><use href="#i-phone"/></svg>{{ b.note }}</p>
   </div>

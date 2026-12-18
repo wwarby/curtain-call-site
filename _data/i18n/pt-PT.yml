@@ -1,0 +1,227 @@
+nav:
+  how: "Como funciona"
+  pricing: "Preço"
+  faq: "Perguntas"
+  support: "Suporte"
+cta:
+  soon: "Em breve na Mac App Store"
+  store: "Transferir na Mac App Store"
+  try: "Grátis durante 14 dias, depois $7.99 uma só vez"
+  requires: "Requer macOS 15 ou posterior"
+hero:
+  eyebrow: "Alertas de reuniões para Mac"
+  title: "Nunca perca a reunião que importa."
+  lead: "O Curtain Call ocupa todos os ecrãs pouco antes das reuniões que importam e leva-o para a chamada com uma tecla. Os blocos de concentração, as transmissões a que nunca respondeu e os feriados ficam fora do seu caminho."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex e mais. O seu calendário fica no seu Mac."
+demo:
+  menubar: "daqui a 1 min"
+  clock: "qui 09:59"
+  starts: "Começa em 42 segundos"
+  title: "Planeamento semanal"
+  time: "10:00 – 10:30  ·  Trabalho"
+  join: "Juntar-se ao Zoom"
+  snooze1: "Adiar 1 min"
+  snooze5: "Adiar 5 min"
+  dismiss: "Dispensar"
+  hint: "Return para juntar-se · Esc para dispensar · 1 ou 2 para adiar"
+  ignore: "Não me avisar sobre isto outra vez…"
+  turnaround: "Depois, às 10:35: Sincronização de design, só 5 min até à seguinte"
+  why: "Aceitou, e tem convidados ou uma ligação de vídeo"
+banner:
+  starts: "Começa em 1 minuto"
+  title: "Planeamento semanal"
+  time: "10:00 – 10:30  ·  Trabalho"
+  note: "Está a apresentar, por isso isto fica pequeno. Ocupa o ecrã quando parar."
+menu:
+  next: {title: "Planeamento semanal", detail: "Próximo alerta, em 4 minutos"}
+  synced: "Sincronizado às 09:56"
+  days:
+    - day: "Hoje"
+      items:
+        - {t: "Planeamento semanal", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Reunião geral da empresa", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Não respondeu"}
+        - {t: "Reunião 1:1 com Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Foco intenso", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Tempo de concentração"}
+    - day: "Amanhã"
+      items:
+        - {t: "Dia sem reuniões", time: "Dia inteiro", color: "#fb4c2f", off: true, rep: true, why: "Evento de dia inteiro"}
+        - {t: "Reunião diária da equipa", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Sala 4B"}
+steps:
+  title: "Três teclas a partir de qualquer ecrã"
+  items:
+    - h: "Aparece sobre tudo"
+      p: "Um alerta de ecrã inteiro cobre todos os ecrãs, por cima das apps em ecrã inteiro e em todos os Espaços, um minuto antes de a reunião começar. Escolha com quanta antecedência e quantas vezes."
+    - h: "Uma tecla para entrar"
+      p: "Prima Return e abre-se a app certa com a ligação certa. Zoom, Meet, Teams, Webex e mais são reconhecidos, e defina qual tem prioridade quando um evento tem duas."
+    - h: "Ou adie-a"
+      p: "Adie com 1 ou 2 durante um minuto ou cinco. Dispense com Esc. As teclas ficam retidas durante menos de um segundo, para que o Return que já estava a escrever nunca entre numa chamada por acidente."
+why:
+  eyebrow: "A parte que importa"
+  title: "Alertas em que pode confiar, porque pode ver porquê"
+  lead: "A maioria dos alertas de reuniões ou grita por tudo ou falha justamente aquele de que precisava. O Curtain Call decide para cada evento e mostra o raciocínio no menu, para que nunca se pergunte porque é que algo apareceu ou não apareceu."
+  points:
+    - {h: "Logo de início, filtros incorporados", p: "Os filtros incorporados ignoram eventos de dia inteiro e longos, eventos que recusou ou a que ainda não respondeu, tempo livre, concentração e fora do escritório, e eventos a solo sem ligação de vídeo."}
+    - {h: "Mude qualquer evento com um clique", p: "Clique com o botão direito num evento para o alertar ou ignorar, ou toda a série. A sua escolha prevalece sobre tudo o resto."}
+    - {h: "Regras que mostram o efeito", p: "Escreva uma regra com base no título, organizador, calendário, duração, hora do dia e mais, e veja uma pré-visualização do que mudaria antes de guardar."}
+    - {h: "Sugere, nunca aprende sem avisar", p: "Se dispensar a mesma série três vezes sem entrar, o Curtain Call propõe deixar de a alertar. A decisão é sua."}
+call:
+  title: "Fica discreto enquanto está numa chamada ou a apresentar"
+  lead: "Quando está numa chamada, ou a partilhar o ecrã, o alerta reduz-se a um pequeno banner no canto, com Juntar-se, Adiar e Dispensar. Ocupa o ecrã quando tiver terminado. O Curtain Call apenas pergunta ao macOS se algum microfone está em uso e quais as janelas visíveis no ecrã. Nunca ouve nem grava o seu ecrã."
+features:
+  title: "Pequeno, rápido e bem-educado"
+  items:
+    - {h: "Todos os calendários que tem", p: "Tudo o que está no Calendário do macOS (iCloud, Google, Exchange, CalDAV e calendários subscritos), ou ligue a Google e a Microsoft 365 diretamente, para uma sincronização mais rápida e mais detalhes. Uma reunião que aparece duas vezes alerta apenas uma vez."}
+    - {h: "Cada alerta explica porquê", p: "Uma linha discreta no alerta indica o que o fez aparecer, como «Aceitou, e tem convidados ou uma ligação de vídeo» ou «A sua regra diz para alertar»."}
+    - {h: "Aviso de encadeamento", p: "Se outra reunião começar logo a seguir ao fim desta, o alerta avisa e indica quanto tempo de transição terá."}
+    - {h: "Espera enquanto apresenta", p: "A partilhar o ecrã? O alerta espera como um pequeno banner até parar, para que ninguém veja o seu calendário por surpresa."}
+    - {h: "Lembretes pontuais", p: "Adicione um lembrete a partir do menu e ele ocupa o ecrã como qualquer reunião. Veja-os e apague-os nas Definições."}
+    - {h: "Contagem decrescente na barra de menus", p: "A próxima reunião e os minutos que faltam, sempre visíveis, com a lista de hoje e uma pausa com um clique."}
+    - {h: "Privado por conceção", p: "Sem conta, sem servidores, sem rastreio. Os seus eventos são lidos no seu Mac e nunca saem dele."}
+    - {h: "Pausa quando precisar de silêncio", p: "Retenha os alertas durante algum tempo a partir da barra de menus e retome onde ficou."}
+fair:
+  eyebrow: "Um preço justo"
+  title: "$7.99, uma vez. Só isso."
+  lead: "O Curtain Call faz uma coisa simples, e mantê-lo a funcionar não custa nada, porque não há servidores. Por isso não há subscrição, nem anúncios, nem vendas adicionais. Experimente grátis durante 14 dias, e a avaliação nunca lhe cobra nada. Se gostar, paga $7.99 uma vez e fica com a app."
+  points:
+    - {h: "Sem subscrição", p: "Um software sem custos de funcionamento não deve cobrar-lhe todos os anos."}
+    - {h: "Sem anúncios, sem rastreio", p: "Nem agora, nem mais tarde. O seu calendário nunca sai do seu Mac."}
+    - {h: "Tudo incluído", p: "Sem funcionalidades bloqueadas e sem nível «pro»."}
+pricing:
+  title: "Um preço, pago uma vez"
+  lead: "Experimente grátis durante 14 dias. Depois pague uma vez e fique com a app, com todas as atualizações futuras."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "uma vez"
+  list:
+    - "14 dias grátis para experimentar"
+    - "Sem subscrição, nunca"
+    - "Sem anúncios nem rastreio"
+    - "Todas as funcionalidades incluídas"
+    - "Partilha Familiar incluída"
+  both: "O preço noutras moedas é definido pela App Store."
+faq:
+  title: "Perguntas"
+  items:
+    - q: "Com que calendários funciona o Curtain Call?"
+      a: "Com qualquer calendário do Calendário do macOS, que inclui iCloud, Google, Microsoft Exchange e 365, Yahoo, CalDAV e calendários subscritos. Também pode ligar diretamente o Google Calendar e o Microsoft 365 ou o Outlook.com."
+    - q: "Que serviços de vídeo consegue abrir?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex e muitos outros. Quando um evento tem mais do que uma ligação, o Curtain Call abre a que estiver mais acima na ordem que definiu."
+    - q: "Funciona sobre apps em ecrã inteiro e em todos os ecrãs?"
+      a: "Sim. O alerta cobre todos os ecrãs, por cima das apps em ecrã inteiro e em todos os Espaços. Também pode configurá-lo para aparecer apenas no ecrã onde está o cursor."
+    - q: "Vai impedir-me de entrar numa chamada por engano?"
+      a: "As teclas são ignoradas durante o primeiro segundo depois de aparecer um alerta, por isso um Return que já estava a escrever não pode entrar numa chamada."
+    - q: "Vê ou guarda o meu calendário?"
+      a: "O Curtain Call lê os seus eventos no seu Mac para decidir para que alertar. Não há conta nem servidor nosso, por isso o seu calendário nunca chega até nós. As definições e o histórico de alertas são ficheiros simples no seu Mac. Consulte a política de privacidade para os detalhes."
+    - q: "É uma subscrição?"
+      a: "Não. Paga $7.99 uma vez e fica com a app. Não há servidores a pagar, por isso não há nada para subscrever."
+    - q: "Há uma versão gratuita?"
+      a: "Não, mas pode experimentá-la grátis durante 14 dias. Depois disso é uma compra única de $7.99, sem subscrição, e a Partilha Familiar está incluída."
+    - q: "O que precisa?"
+      a: "Um Mac com macOS 15 ou posterior. Vai pedir permissão para ler os seus calendários da primeira vez que a abrir."
+    - q: "Ouve o meu microfone?"
+      a: "Não. Para saber se está numa chamada, pergunta ao macOS apenas se alguma app está a usar o microfone. Nunca grava nem ouve nada."
+footer:
+  by: "Feito por"
+  more: "Mais de William Warby"
+  privacy: "Política de privacidade"
+  support: "Suporte"
+  rights: "Todos os direitos reservados."
+  apple: "Mac, macOS e Mac App Store são marcas registadas da Apple Inc. Zoom, Google Meet, Microsoft Teams e Webex são marcas registadas dos respetivos proprietários, usadas apenas para indicar a que ligações o Curtain Call pode aceder."
+ui:
+  skip: "Ir para o conteúdo"
+  home_aria: "Página inicial do Curtain Call"
+  language: "Idioma"
+  soon: "em breve"
+  join: "Juntar-se"
+  snooze: "Adiar"
+  upcoming: "Próximas"
+  today: "Hoje"
+  week: "Semana"
+meta:
+  home_title: "Curtain Call: alertas de reuniões para Mac"
+  home_desc: "App de barra de menus para Mac que ocupa todos os ecrãs antes das reuniões importantes e entra na chamada com uma tecla. Silêncio nos blocos de foco e feriados."
+  support_title: "Suporte do Curtain Call"
+  support_desc: "Obtenha ajuda com o Curtain Call, a app de alertas de reuniões para Mac. Respostas às perguntas mais comuns e um formulário para contactar o programador."
+  privacy_title: "Política de privacidade · Curtain Call"
+  privacy_desc: "Como o Curtain Call trata os seus dados. O seu calendário é lido no seu Mac e nunca nos é enviado. Sem conta e sem rastreio."
+  og_alt: "O alerta de ecrã inteiro do Curtain Call para a próxima reunião"
+  app_desc: "App de barra de menus para Mac que ocupa todos os ecrãs pouco antes das reuniões importantes e entra na chamada com uma tecla."
+aria:
+  demo: "Alerta de ecrã inteiro do Curtain Call sobre o ambiente de trabalho do Mac: a contagem decrescente, o título da reunião, um botão Juntar-se ao Zoom, Adiar 1 min, Adiar 5 min e Dispensar, com as teclas que os acionam."
+  menu: "Janela do Curtain Call na barra de menus: o próximo alerta e, depois, uma semana de eventos em que os que não alertam aparecem a cinzento, com o motivo."
+  banner: "Pequeno banner do Curtain Call mostrado enquanto apresenta, com Juntar-se, Adiar e Dispensar."
+support:
+  title: "Suporte"
+  lead: "Algo não funciona, ou tem uma ideia para partilhar? Envie uma mensagem e eu respondo por email."
+  name: "O seu nome"
+  email: "O seu e-mail"
+  message: "O que está a acontecer?"
+  files: "Capturas de ecrã ou registos (opcional)"
+  send: "Enviar mensagem"
+  sending: "A enviar…"
+  ok: "Obrigado, a sua mensagem está a caminho. Respondo por email."
+  fail: "Não foi possível enviar. Verifique os dados e tente novamente."
+  quick: "Respostas rápidas"
+  items:
+    - q: "Nada alerta"
+      a: "Abra primeiro o menu: ele indica se os alertas estão em pausa. Depois verifique se o calendário do evento está ativado nas Definições e se o acesso ao Calendário do macOS está permitido em Definições do Sistema › Privacidade e Segurança › Calendários. O menu mostra o motivo de cada evento alertar ou não."
+    - q: "Um evento alertou quando não devia"
+      a: "Clique com o botão direito nele no menu e escolha nunca alertar para este evento ou esta série. Para apanhar um tipo inteiro de evento, adicione uma regra nas Definições. Ela mostra o que mudaria antes de a guardar."
+    - q: "A minha conta Google ou Microsoft precisa de voltar a iniciar sessão"
+      a: "Abra as Definições, encontre a conta e volte a iniciar sessão. Entretanto usa-se a cópia do Calendário do macOS, por isso os alertas continuam a funcionar."
+    - q: "Como restauro a minha compra?"
+      a: "No ecrã de compra do Curtain Call escolha Restaurar Compras. Encontra tudo o que foi comprado com a sua Conta Apple, incluindo através da Partilha Familiar."
+privacy:
+  title: "Política de privacidade"
+  updated_label: "Última atualização"
+  updated: "18 de dezembro de 2026"
+  body: |
+    O Curtain Call é feito por William Warby («eu», «me»). Esta política abrange a app Curtain Call para Mac e este site. Em resumo: o seu calendário fica no seu Mac, não tenho servidores que o recebam, e não há conta nem rastreio.
+
+    ## O que a app faz com os seus dados
+
+    **O seu calendário.** Para decidir que reuniões precisam de um alerta, o Curtain Call lê os seus eventos (títulos, horas, locais, notas, listas de convidados, a sua resposta e qualquer ligação de vídeo) dos calendários no seu Mac, através do acesso a calendários da Apple, que lhe pede autorização primeiro. Se ligar o Google Calendar ou o Microsoft 365 ou o Outlook.com, lê o mesmo tipo de detalhes, apenas de leitura, diretamente da Google ou da Microsoft. Tudo isto é processado no seu Mac. Nada disto é enviado para mim nem para mais ninguém.
+
+    **Tokens de início de sessão.** Quando liga uma conta Google ou Microsoft, os tokens de início de sessão ficam guardados no Porta-chaves do seu Mac. O Curtain Call nunca vê a sua palavra-passe. Pode desligar uma conta nas Definições, e isso apaga os respetivos tokens.
+
+    **Definições e histórico de alertas.** As suas escolhas, regras e um registo dos alertas recentes são guardados como ficheiros simples na pasta da app no seu Mac. Nunca saem do seu Mac, e apagar os dados da app remove-os.
+
+    **Microfone.** Para saber quando está numa chamada, o Curtain Call pergunta ao macOS apenas se alguma app está a usar um microfone. Nunca grava, recebe nem ouve áudio, e não pede permissão para o microfone.
+
+    **Compras.** A compra é tratada inteiramente pela Apple através da App Store. Eu não recebo dados de pagamento nem informações pessoais sobre os compradores. O Curtain Call apenas pergunta à App Store se é o proprietário, para saber se deve alertar.
+
+    **Análises e rastreio.** Nenhum. O Curtain Call não tem serviços de análise, publicidade nem de relatórios de falhas, nem sistema de contas, e não cria um perfil seu. Se isso alguma vez mudar, esta política será atualizada primeiro e a alteração será descrita nas notas de lançamento da app.
+
+    ## Dados da Google e da Microsoft
+
+    Se ligar uma conta Google, o Curtain Call pede acesso apenas de leitura aos seus calendários (a permissão `calendar.readonly`) e ao seu endereço de email, para listar os seus eventos e mostrar de que conta vieram. A utilização e a transferência de informações recebidas das APIs da Google pelo Curtain Call para qualquer outra app cumprem a [Política de Dados do Utilizador dos Serviços de API da Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os seus requisitos de Utilização Limitada: os dados são usados apenas para lhe dar alertas no seu próprio Mac, não são transferidos para ninguém, não são usados para publicidade e não são lidos por pessoas.
+
+    Se ligar uma conta Microsoft, o Curtain Call pede acesso apenas de leitura ao seu calendário e ao perfil básico através do Microsoft Graph, com os mesmos limites.
+
+    Pode revogar o acesso a qualquer momento na [página de acesso de terceiros da sua Conta Google](https://myaccount.google.com/permissions) ou nas permissões de apps da sua conta Microsoft, e ao remover a conta nas Definições do Curtain Call.
+
+    ## Este site
+
+    Este site não define cookies e não usa análises nem rastreadores publicitários. As páginas e os tipos de letra são servidos a partir do próprio site. Como qualquer serviço de alojamento web, o respetivo alojamento (GitHub Pages) e o fornecedor de DNS (Cloudflare) podem guardar registos comuns de servidor, como endereços IP, ao abrigo das respetivas políticas.
+
+    **Formulário de contacto.** Se enviar uma mensagem a partir da página de suporte, os dados que escrever, os ficheiros que anexar e o seu endereço de email são usados para lhe responder. São protegidos contra spam pelo Cloudflare Turnstile, enviados por email através do Resend e lidos na minha caixa de correio. Guardo os emails de suporte enquanto forem úteis para o ajudar e para melhorar a app, e apago-os a seu pedido.
+
+    ## Com quem partilho dados
+
+    Com ninguém, para além dos serviços acima que tratam o que precisam para o seu próprio trabalho (a Apple para as compras; a Google e a Microsoft para as contas que liga; os serviços do formulário de contacto para as mensagens que envia). Não vendo os seus dados e nunca o farei.
+
+    ## Os seus direitos
+
+    Pode ver, corrigir ou pedir-me que apague tudo o que eu tenha sobre si, que para a maioria das pessoas é apenas um email de suporte, usando o [formulário de suporte](/support/). Se estiver no Reino Unido ou na UE, tem também o direito de apresentar queixa à sua autoridade de proteção de dados.
+
+    ## Crianças
+
+    O Curtain Call é uma ferramenta de trabalho e não se destina a crianças com menos de 13 anos.
+
+    ## Alterações
+
+    Se esta política mudar, a nova versão aparecerá aqui com uma nova data no topo.
+notfound:
+  title: "Esta página fez uma vénia."
+  lead: "Não encontrámos o que procurava."
+  back: "De volta ao palco"

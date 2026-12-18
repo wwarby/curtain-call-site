@@ -1,0 +1,4 @@
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign L = site.data.languages | where: "code", lang | first -%}
+{%- assign prefix = "" -%}{%- if L.slug != "" -%}{%- capture prefix %}/{{ L.slug }}{% endcapture -%}{%- endif -%}

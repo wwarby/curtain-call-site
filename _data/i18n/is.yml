@@ -1,0 +1,227 @@
+nav:
+  how: "Hvernig það virkar"
+  pricing: "Verð"
+  faq: "Spurningar"
+  support: "Aðstoð"
+cta:
+  soon: "Væntanlegt í Mac App Store"
+  store: "Sækja í Mac App Store"
+  try: "Ókeypis í 14 daga, síðan $7.99 einu sinni"
+  requires: "Krefst macOS 15 eða nýrra"
+hero:
+  eyebrow: "Fundartilkynningar fyrir Mac"
+  title: "Misstu aldrei fundinn sem skiptir máli."
+  lead: "Curtain Call tekur yfir hvern skjá rétt áður en fundirnir sem skipta máli byrja og kemur þér inn í símtalið með einum takkaslætti. Einbeitingartímar, fjöldafundir sem þú svaraðir aldrei og frídagar trufla þig ekki."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex og fleiri. Dagatalið þitt er áfram á Mac-tölvunni þinni."
+demo:
+  menubar: "eftir 1 mín"
+  clock: "Fim 9:59"
+  starts: "Hefst eftir 42 sekúndur"
+  title: "Vikuleg áætlanagerð"
+  time: "10:00 – 10:30  ·  Vinna"
+  join: "Taka þátt í Zoom"
+  snooze1: "Fresta í 1 mín"
+  snooze5: "Fresta í 5 mín"
+  dismiss: "Loka"
+  hint: "Return til að taka þátt · Esc til að loka · 1 eða 2 til að fresta"
+  ignore: "Ekki tilkynna mér um þetta aftur…"
+  turnaround: "Síðan kl. 10:35: Design sync, aðeins 5 mín. hlé"
+  why: "Þú samþykktir boðið og það eru gestir eða myndbandstengill"
+banner:
+  starts: "Hefst eftir 1 mínútu"
+  title: "Vikuleg áætlanagerð"
+  time: "10:00 – 10:30  ·  Vinna"
+  note: "Þú ert í kynningu, svo þetta er haft smátt. Það fyllir skjáinn þegar þú hættir."
+menu:
+  next: {title: "Vikuleg áætlanagerð", detail: "Næsta tilkynning eftir 4 mínútur"}
+  synced: "Samstillt kl. 9:56"
+  days:
+    - day: "Í dag"
+      items:
+        - {t: "Vikuleg áætlanagerð", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Allsherjarfundur fyrirtækisins", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Þú hefur ekki svarað"}
+        - {t: "1:1 með Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Djúp einbeiting", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Einbeitingartími"}
+    - day: "Á morgun"
+      items:
+        - {t: "Enginn fundadagur", time: "Allan daginn", color: "#fb4c2f", off: true, rep: true, why: "Heilsdagsviðburður"}
+        - {t: "Stand-up hjá teyminu", time: "9:30 – 9:45", color: "#4a86e8", join: true, rep: true, place: "Stofa 4B"}
+steps:
+  title: "Þrír takkaslættir frá hvaða skjá sem er"
+  items:
+    - h: "Hann birtist yfir öllu"
+      p: "Skjáviðvörun þekur alla skjái, yfir forritum á öllum skjánum og í öllum Spaces, einni mínútu áður en fundurinn hefst. Þú velur hversu snemma og hversu oft."
+    - h: "Einn takki tekur þátt"
+      p: "Ýttu á Return og rétta forritið opnast með réttum tengli. Zoom, Meet, Teams, Webex og fleiri þekkjast, og þú velur hvaða þjónusta gengur fyrir þegar viðburður hefur tvo."
+    - h: "Eða frestaðu honum"
+      p: "Frestaðu með 1 eða 2 í eina mínútu eða fimm. Lokaðu með Esc. Takkar eru hafðir til hliðar í innan við sekúndu, svo Return sem þú varst þegar að slá inn tengist aldrei fundi óvart."
+why:
+  eyebrow: "Hluturinn sem skiptir máli"
+  title: "Tilkynningar sem þú getur treyst, því þú sérð af hverju"
+  lead: "Flestar fundartilkynningar annaðhvort öskra á allt eða missa af þeim sem þú þurftir. Curtain Call ákveður fyrir hvern viðburð og sýnir rökin í valmyndinni, svo þú veltir aldrei fyrir þér af hverju eitthvað birtist eða birtist ekki."
+  points:
+    - {h: "Tilbúið strax", p: "Innbyggðar síur sleppa heilsdags- og löngum viðburðum, viðburðum sem þú hafnaðir eða hefur ekki svarað, lausum tíma, einbeitingu og fjarveru, og einmennisviðburðum án myndbandstengils."}
+    - {h: "Breyttu hvaða viðburði sem er með einum smelli", p: "Hægrismelltu á viðburð til að fá tilkynningu um hann eða hunsa hann, eða alla röðina. Val þitt gengur fyrir öllu öðru."}
+    - {h: "Reglur sem sýna áhrif sín", p: "Skrifaðu reglu út frá titli, skipuleggjanda, dagatali, lengd, tíma dags og fleiru, og skoðaðu hvað hún myndi breyta áður en þú vistar."}
+    - {h: "Stingur upp á, lærir aldrei í laumi", p: "Hafni þú sömu röð þrisvar án þess að taka þátt býður Curtain Call að hætta tilkynningum fyrir hana. Þú ræður."}
+call:
+  title: "Verður smár á meðan þú ert í símtali eða í kynningu"
+  lead: "Þegar þú ert í símtali eða deilir skjánum þínum minnkar tilkynningin í litla borða í horninu, með Taka þátt, Fresta og Loka. Hún fyllir skjáinn þegar þú hættir. Curtain Call spyr macOS aðeins hvort hljóðnemi sé í notkun og hvaða gluggar eru á skjánum. Það hlustar aldrei og tekur aldrei upp skjáinn þinn."
+features:
+  title: "Lítið, fljótlegt og prúðmannlegt"
+  items:
+    - {h: "Öll dagatölin þín", p: "Allt í dagatali macOS (iCloud, Google, Exchange, CalDAV og áskrifadagatöl), eða tengdu Google og Microsoft 365 beint fyrir hraðari samstillingu og meiri upplýsingar. Fundur sem birtist tvisvar tilkynnir einu sinni."}
+    - {h: "Hver tilkynning segir af hverju", p: "Daufur texti á tilkynningunni segir þér hvað olli því að hún birtist, til dæmis \"Þú samþykktir boðið og það eru gestir eða myndbandstengill\" eða \"Reglan þín segir að tilkynna\"."}
+    - {h: "Viðvörun um fund strax á eftir", p: "Ef annar fundur hefst strax eftir þennan segir tilkynningin þér það og hversu langt hlé þú hefur."}
+    - {h: "Heldur aftur af sér meðan þú kynnir", p: "Deilir þú skjánum? Tilkynningin bíður sem lítill borði þar til þú hættir, svo enginn sér dagatalið þitt óvænt."}
+    - {h: "Stakar áminningar", p: "Bættu við áminningu úr valmyndinni og hún tekur yfir skjáinn eins og hver annar fundur. Sjáðu þær og eyddu þeim í Stillingum."}
+    - {h: "Niðurtalning í valmyndarstikunni", p: "Næsti fundur og mínúturnar í hann, alltaf sýnilegt, með lista dagsins og hléi með einum smelli."}
+    - {h: "Einkamál frá hönnun", p: "Enginn aðgangur, engir netþjónar, engin rakning. Viðburðir þínir eru lesnir á Mac-tölvunni þinni og fara aldrei þaðan."}
+    - {h: "Hlé þegar þú þarft ró", p: "Haltu tilkynningum í smá stund úr valmyndarstikunni og haltu svo áfram þar sem frá var horfið."}
+fair:
+  eyebrow: "Sanngjarnt verð"
+  title: "$7.99 einu sinni. Og það er allt."
+  lead: "Curtain Call gerir einn einfaldan hlut og kostar ekkert að halda úti, því það eru engir netþjónar. Engin áskrift, engar auglýsingar og engin sölutilboð. Prófaðu ókeypis í 14 daga, og prufutímabilið rukkar þig aldrei. Ef þér líkar það borgar þú $7.99 einu sinni og það er þitt."
+  points:
+    - {h: "Engin áskrift", p: "Hugbúnaður án rekstrarkostnaðar á ekki að rukka þig á hverju ári."}
+    - {h: "Engar auglýsingar, engin rakning", p: "Hvorki núna né síðar. Dagatalið þitt fer aldrei af Mac-tölvunni þinni."}
+    - {h: "Allt innifalið", p: "Engir læstir eiginleikar og enginn \"pro\" flokkur."}
+pricing:
+  title: "Eitt verð, greitt einu sinni"
+  lead: "Prófaðu ókeypis í 14 daga. Greiddu síðan einu sinni og haltu forritinu með öllum framtíðaruppfærslum."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "einu sinni"
+  list:
+    - "14 dagar ókeypis"
+    - "Engin áskrift, nokkurn tímann"
+    - "Engar auglýsingar og engin rakning"
+    - "Allir eiginleikar innifaldir"
+    - "Fjölskyldudeiling innifalin"
+  both: "Verð í öðrum gjaldmiðlum ákveður App Store."
+faq:
+  title: "Spurningar"
+  items:
+    - q: "Hvaða dagatöl virkar Curtain Call með?"
+      a: "Hvaða dagatal sem er í dagatali macOS, þar á meðal iCloud, Google, Microsoft Exchange og 365, Yahoo, CalDAV og áskrifadagatöl. Þú getur líka tengt Google Calendar og Microsoft 365 eða Outlook.com beint."
+    - q: "Hvaða myndbandsþjónustur getur það tekið þátt í?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex og mörgum öðrum. Þegar viðburður hefur fleiri en einn tengil opnar Curtain Call þann sem er efstur í þeirri röð sem þú valdir."
+    - q: "Virkar það yfir forritum á öllum skjánum og á hverjum skjá?"
+      a: "Já. Tilkynningin þekur alla skjái, birtist yfir forritum á öllum skjánum og í öllum Spaces. Þú getur líka látið hana birtast aðeins á þeim skjá sem bendillinn er á."
+    - q: "Kemur í veg fyrir að ég taki þátt í símtali óvart?"
+      a: "Takkar eru hunsaðir fyrstu sekúndu eftir að tilkynning birtist, svo Return sem þú varst þegar að slá inn getur ekki tekið þátt í símtali."
+    - q: "Sér það eða geymir dagatalið mitt?"
+      a: "Curtain Call les viðburðina þína á Mac-tölvunni til að ákveða hverju skuli tilkynna. Það er enginn aðgangur og enginn netþjónn frá okkur, þannig að dagatalið þitt berst aldrei til okkar. Stillingar og saga tilkynninga eru venjulegar skrár á Mac-tölvunni þinni. Sjáðu persónuverndarstefnuna fyrir nánari upplýsingar."
+    - q: "Er þetta áskrift?"
+      a: "Nei. Þú borgar $7.99 einu sinni og átt það. Það eru engir netþjónar sem þarf að borga fyrir, þannig að ekkert er í áskrift."
+    - q: "Er til ókeypis útgáfa?"
+      a: "Nei, en þú getur prófað það ókeypis í 14 daga. Eftir það er það einskiptiskaup upp á $7.99 án áskriftar, og Fjölskyldudeiling er innifalin."
+    - q: "Hvað þarf það?"
+      a: "Mac með macOS 15 eða nýrra. Það biður um leyfi til að lesa dagatölin þín þegar þú opnar það í fyrsta sinn."
+    - q: "Hlustar það á hljóðnemann minn?"
+      a: "Nei. Til að vita að þú sért í símtali spyr það macOS aðeins hvort eitthvert forrit sé að nota hljóðnemann. Það tekur aldrei upp og heyrir ekkert."
+footer:
+  by: "Búið til af"
+  more: "Meira frá William Warby"
+  privacy: "Persónuverndarstefna"
+  support: "Aðstoð"
+  rights: "Allur réttur áskilinn."
+  apple: "Mac, macOS og Mac App Store eru vörumerki Apple Inc. Zoom, Google Meet, Microsoft Teams og Webex eru vörumerki viðkomandi eigenda og notuð aðeins til að segja hvað Curtain Call getur tekið þátt í."
+ui:
+  skip: "Hoppa yfir á efni"
+  home_aria: "Heimasíða Curtain Call"
+  language: "Tungumál"
+  soon: "væntanlegt"
+  join: "Taka þátt"
+  snooze: "Fresta"
+  upcoming: "Framundan"
+  today: "Í dag"
+  week: "Vika"
+meta:
+  home_title: "Curtain Call: fundartilkynningar fyrir Mac"
+  home_desc: "Fundartilkynningar fyrir Mac sem taka yfir skjáinn rétt fyrir fundina sem skipta máli og koma þér í símtalið með einum takka. Þagnar á einbeitingartímum."
+  support_title: "Aðstoð við Curtain Call"
+  support_desc: "Fáðu hjálp með Curtain Call, Mac-forritið fyrir fundartilkynningar. Svör við algengum spurningum og form til að ná í þróunaraðilann."
+  privacy_title: "Persónuverndarstefna · Curtain Call"
+  privacy_desc: "Hvernig Curtain Call meðhöndlar gögnin þín. Dagatalið þitt er lesið á Mac-tölvunni og aldrei sent til okkar. Enginn aðgangur, engin rakning."
+  og_alt: "Skjáviðvörun Curtain Call fyrir næsta fund"
+  app_desc: "Mac-forrit í valmyndarstikunni sem tekur yfir skjáinn rétt fyrir fundina sem skipta máli og kemur þér í símtalið með einum takka."
+aria:
+  demo: "Skjáviðvörun Curtain Call yfir Mac-skjáborði: niðurtalningin, titill fundarins, hnappur Taka þátt í Zoom, Fresta í 1 mín, Fresta í 5 mín og Loka, með tökkunum sem kalla fram þá."
+  menu: "Gluggi Curtain Call í valmyndarstikunni: næsta tilkynning, síðan vika af viðburðum þar sem þeir sem tilkynna ekki eru grámerktir með ástæðunni."
+  banner: "Lítill borði Curtain Call sem birtist meðan þú kynnir, með Taka þátt, Fresta og Loka."
+support:
+  title: "Aðstoð"
+  lead: "Virkar eitthvað ekki, eða viltu deila hugmynd? Sendu skilaboð og ég svara með tölvupósti."
+  name: "Nafnið þitt"
+  email: "Netfangið þitt"
+  message: "Hvað er í gangi?"
+  files: "Skjáskot eða skrár (valfrjálst)"
+  send: "Senda skilaboð"
+  sending: "Sendi…"
+  ok: "Takk, skilaboðin þín eru á leiðinni. Ég svara með tölvupósti."
+  fail: "Það sendist ekki. Athugaðu upplýsingarnar þínar og reyndu aftur."
+  quick: "Skjót svör"
+  items:
+    - q: "Ekkert tilkynnir yfirhöfuð"
+      a: "Opnaðu valmyndina fyrst: hún segir þér hvort tilkynningum sé í hléi. Athugaðu síðan að dagatalið sem viðburðurinn er í sé kveikt í Stillingum, og að aðgangur Dagatals macOS sé leyfður í Kerfisstillingar › Persónuvernd og öryggi › Dagatöl. Valmyndin sýnir ástæðu hvers viðburðar fyrir að tilkynna eða ekki."
+    - q: "Viðburður tilkynnti sem hann átti ekki að gera"
+      a: "Hægrismelltu á hann í valmyndinni og veldu aldrei tilkynna um þennan viðburð eða þessa röð. Til að ná öllum svona viðburðum skaltu bæta við reglu í Stillingum. Hún sýnir hvað hún myndi breyta áður en þú vistar hana."
+    - q: "Dagatalið mitt hjá Google eða Microsoft þarf að skrá sig inn aftur"
+      a: "Opnaðu Stillingar, finndu reikninginn og skráðu þig inn aftur. Afrit í dagatali macOS er notað á meðan, svo tilkynningar halda áfram að virka."
+    - q: "Hvernig endurheimti ég kaupin mín?"
+      a: "Á greiðsluveggnum í Curtain Call veldu Endurheimta kaup. Það finnur allt sem var keypt með Apple-aðganginum þínum, þar á meðal með Fjölskyldudeilingu."
+privacy:
+  title: "Persónuverndarstefna"
+  updated_label: "Síðast uppfært"
+  updated: "18. desember 2026"
+  body: |
+    Curtain Call er búið til af William Warby („ég“). Þessi stefna nær yfir Curtain Call-forritið fyrir Mac og þessa vefsíðu. Stutta útgáfan: dagatalið þitt er áfram á Mac-tölvunni þinni, ég á enga netþjóna sem taka við því, og það er enginn aðgangur og engin rakning.
+
+    ## Hvað forritið gerir við gögnin þín
+
+    **Dagatalið þitt.** Til að ákveða hvaða fundir þurfa tilkynningu les Curtain Call viðburðina þína (titla, tíma, staði, minnispunkta, gestalista og svörin þín, og myndbandstengil) úr dagatölunum á Mac-tölvunni þinni, í gegnum aðgang Apple að dagatölum, sem biður fyrst um leyfi þitt. Ef þú tengir Google Calendar eða Microsoft 365 eða Outlook.com les það sams konar upplýsingar, aðeins til lestrar, beint frá Google eða Microsoft. Allt þetta er unnið á Mac-tölvunni þinni. Ekkert af því er sent til mín eða neins annars.
+
+    **Innskráningarlyklar.** Þegar þú tengir Google- eða Microsoft-reikning eru innskráningarlyklarnir geymdir í Lyklakippu Mac-tölvunnar. Curtain Call sér aldrei lykilorðið þitt. Þú getur aftengt reikning í Stillingum og það eyðir lyklunum hans.
+
+    **Stillingar og saga tilkynninga.** Valkostir þínir, reglur og skrá yfir nýlegar tilkynningar eru vistuð sem venjulegar skrár í möppu forritsins á Mac-tölvunni þinni. Þær fara aldrei af Mac-tölvunni þinni, og ef þú eyðir gögnum forritsins eyðast þær líka.
+
+    **Hljóðnemi.** Til að vita hvenær þú ert í símtali spyr Curtain Call macOS aðeins hvort eitthvert forrit sé að nota hljóðnema. Það tekur aldrei upp, tekur ekki við né hlustar á hljóð, og biður ekki um leyfi fyrir hljóðnema.
+
+    **Kaup.** Kaupin fara alfarið fram hjá Apple í gegnum App Store. Ég fæ engar greiðsluupplýsingar né persónuupplýsingar um kaupendur. Curtain Call spyr App Store aðeins hvort þú eigir forritið, svo það viti hvort það eigi að tilkynna.
+
+    **Greining og rakning.** Engin. Curtain Call er án greiningar-, auglýsinga- og hrunskýrsluþjónustu og án reikningskerfis, og byggir enga persónusnið af þér. Ef það breytist verður þessi stefna uppfærð fyrst og breytingin lýst í útgáfuskýringum forritsins.
+
+    ## Gögn frá Google og Microsoft
+
+    Ef þú tengir Google-reikning biður Curtain Call um aðgang til lestrar að dagatölunum þínum (heimildina `calendar.readonly`) og netfangið þitt, til að lista viðburðina þína og sýna hvaða reikningur þeir eru frá. Notkun og flutningur upplýsinga sem Curtain Call fær frá Google API til annarra forrita er í samræmi við [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), þar á meðal takmörkunarkröfur þess: gögnin eru aðeins notuð til að veita þér tilkynningar á þinni eigin Mac-tölvu, eru ekki flutt til neins, eru ekki notuð í auglýsingar og fólk les þau ekki.
+
+    Ef þú tengir Microsoft-reikning biður Curtain Call um aðgang til lestrar að dagatalinu þínu og grunnupplýsingum um prófílinn í gegnum Microsoft Graph, með sömu takmörkunum.
+
+    Þú getur afturkallað aðgang hvenær sem er á [síðu fyrir aðgang þriðja aðila í Google-reikningnum þínum](https://myaccount.google.com/permissions) eða í forritaheimildum Microsoft-reikningsins þíns, og með því að fjarlægja reikninginn í Stillingum Curtain Call.
+
+    ## Þessi vefsíða
+
+    Þessi vefsíða setur engar vafrakökur og notar hvorki greiningar né auglýsingarakningu. Síðurnar og leturgerðirnar eru þjónaðar frá síðunni sjálfri. Eins og hver annar vefhýsir geta hýsingaraðilinn hennar (GitHub Pages) og DNS-þjónustan (Cloudflare) geymt venjulegar þjónustuskrár, svo sem IP-tölur, samkvæmt eigin stefnum.
+
+    **Snertieyðublað.** Ef þú sendir skilaboð af stuðningssíðunni eru upplýsingarnar sem þú skrifar, skrárnar sem þú festir og netfangið þitt notuð til að svara þér. Þær eru varðar gegn ruslpósti með Cloudflare Turnstile, sendar með tölvupósti í gegnum Resend, og lesnar í pósthólfinu mínu. Ég geymi stuðningspóst svo lengi sem hann nýtist til að hjálpa þér og bæta forritið, og eyði honum ef þú biður um það.
+
+    ## Með hverjum ég deili gögnum
+
+    Engum, nema þjónustunum hér að ofan sem sinna því sem þær þurfa fyrir sitt starf (Apple fyrir kaup; Google og Microsoft fyrir reikningana sem þú tengir; þjónusturnar fyrir snertieyðublaðið fyrir skilaboð sem þú sendir). Ég sel ekki gögnin þín og mun aldrei gera það.
+
+    ## Réttindi þín
+
+    Þú getur séð, leiðrétt eða beðið mig um að eyða öllu sem ég geymi um þig, sem fyrir flesta er aðeins stuðningspóstur, með því að nota [stuðningseyðublaðið](/support/). Ef þú býrð í Bretlandi eða ESB hefurðu einnig rétt til að kvarta til persónuverndaryfirvalda þinna.
+
+    ## Börn
+
+    Curtain Call er vinnutól og er ekki ætlað börnum yngri en 13 ára.
+
+    ## Breytingar
+
+    Ef þessi stefna breytist birtist nýja útgáfan hér með nýrri dagsetningu efst.
+notfound:
+  title: "Þessi síða hneigði sig."
+  lead: "Við fundum ekki það sem þú leitaðir að."
+  back: "Til baka á sviðið"

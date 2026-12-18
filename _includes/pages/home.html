@@ -1,0 +1,104 @@
+{%- include t.html -%}
+{%- assign s = site.data.site -%}
+<section class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ t.hero.eyebrow }}</p>
+      <h1>{{ t.hero.title }}</h1>
+      <p class="lead">{{ t.hero.lead }}</p>
+      {% include store-cta.html %}
+      <p class="fine">{{ t.hero.note }}</p>
+    </div>
+    <div class="demo">{% include takeover-mock.html %}</div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2 class="section-title">{{ t.steps.title }}</h2>
+    <ol class="steps">
+      {%- for i in t.steps.items %}
+      <li><span class="step-n">{{ forloop.index }}</span><h3>{{ i.h }}</h3><p>{{ i.p }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <div class="wrap why-grid">
+    <div class="why-head">
+      <p class="eyebrow">{{ t.why.eyebrow }}</p>
+      <h2 class="section-title left">{{ t.why.title }}</h2>
+      <p class="lead">{{ t.why.lead }}</p>
+    </div>
+    <div class="why-shot pop-wrap">{% include menu-popover.html %}</div>
+    <ul class="points">
+      {%- for p in t.why.points %}
+      <li><h3>{{ p.h }}</h3><p>{{ p.p }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="calls">
+  <div class="wrap why-grid call-grid">
+    <div class="shot-wrap">{% include banner-mock.html %}</div>
+    <div>
+      <h2 class="section-title left">{{ t.call.title }}</h2>
+      <p class="lead">{{ t.call.lead }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2 class="section-title">{{ t.features.title }}</h2>
+    <div class="features">
+      {%- for f in t.features.items %}
+      <article><h3>{{ f.h }}</h3><p>{{ f.p }}</p></article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band fair" id="fair">
+  <div class="wrap narrow center">
+    <p class="eyebrow">{{ t.fair.eyebrow }}</p>
+    <h2 class="fair-title">{{ t.fair.title }}</h2>
+    <p class="lead center">{{ t.fair.lead }}</p>
+    <ul class="fair-points">
+      {%- for p in t.fair.points %}
+      <li><h3>{{ p.h }}</h3><p>{{ p.p }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band pricing" id="pricing">
+  <div class="wrap narrow center">
+    <h2 class="section-title">{{ t.pricing.title }}</h2>
+    <p class="lead center">{{ t.pricing.lead }}</p>
+    <article class="plan plan-year">
+      <h3>{{ t.pricing.name }}</h3>
+      <p class="price">{{ t.pricing.price }}<span>{{ t.pricing.per }}</span></p>
+      <ul class="tick">
+        {%- for i in t.pricing.list %}<li>{{ i }}</li>{% endfor %}
+      </ul>
+    </article>
+    <p class="fine center">{{ t.pricing.both }}</p>
+    {% include store-cta.html %}
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap narrow">
+    <h2 class="section-title">{{ t.faq.title }}</h2>
+    {%- for i in t.faq.items %}
+    <details><summary>{{ i.q }}</summary><p>{{ i.a }}</p></details>
+    {%- endfor %}
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for i in t.faq.items %}{"@type":"Question","name":{{ i.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ i.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

@@ -1,0 +1,227 @@
+nav:
+  how: "Kā tas darbojas"
+  pricing: "Cena"
+  faq: "BUJ"
+  support: "Atbalsts"
+cta:
+  soon: "Drīzumā Mac App Store"
+  store: "Lejupielādēt no Mac App Store"
+  try: "Bez maksas 14 dienas, pēc tam $7.99 vienreiz"
+  requires: "Nepieciešams macOS 15 vai jaunāka versija"
+hero:
+  eyebrow: "Sapulču brīdinājumi Mac datoram"
+  title: "Nekad nepalaidiet garām sapulci, kas ir svarīga."
+  lead: "Curtain Call pārņem visu ekrānu tieši pirms svarīgām sapulcēm un ar vienu taustiņu ieved jūs sapulcē. Koncentrēšanās bloki, apraides, uz kurām neatbildējāt, un svētku dienas netraucē."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex un citi. Jūsu kalendārs paliek jūsu Mac datorā."
+demo:
+  menubar: "pēc 1 min"
+  clock: "Ce 09:59"
+  starts: "Sākas pēc 42 sekundēm"
+  title: "Nedēļas plānošana"
+  time: "10:00 – 10:30  ·  Darbs"
+  join: "Pievienoties Zoom"
+  snooze1: "Atlikt uz 1 min"
+  snooze5: "Atlikt uz 5 min"
+  dismiss: "Aizvērt"
+  hint: "Return – pievienoties · Esc – aizvērt · 1 vai 2 – atlikt"
+  ignore: "Vairs nebrīdināt par šo…"
+  turnaround: "Pēc tam plkst. 10:35: Dizaina sinhronizācija, starp sapulcēm tikai 5 min"
+  why: "Pieņēmāt, un tajā ir dalībnieki vai video saite"
+banner:
+  starts: "Sākas pēc 1 minūtes"
+  title: "Nedēļas plānošana"
+  time: "10:00 – 10:30  ·  Darbs"
+  note: "Jūs prezentējat, tāpēc šis logs paliek mazs. Kad pārtraucat, tas aizpilda ekrānu."
+menu:
+  next: {title: "Nedēļas plānošana", detail: "Nākamais brīdinājums pēc 4 minūtēm"}
+  synced: "Sinhronizēts plkst. 09:56"
+  days:
+    - day: "Šodien"
+      items:
+        - {t: "Nedēļas plānošana", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Uzņēmuma kopsapulce", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Neesat atbildējis"}
+        - {t: "1:1 ar Sāmu", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Dziļa koncentrēšanās", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Koncentrēšanās laiks"}
+    - day: "Rīt"
+      items:
+        - {t: "Nav sapulču diena", time: "Visu dienu", color: "#fb4c2f", off: true, rep: true, why: "Visas dienas notikums"}
+        - {t: "Komandas īsā sapulce", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "4B telpa"}
+steps:
+  title: "Trīs taustiņi no jebkura ekrāna"
+  items:
+    - h: "Tas parādās pāri visam"
+      p: "Pilnekrāna brīdinājums pārklāj katru displeju, pāri lietotnēm pilnekrāna režīmā un visām darbvietām, minūti pirms sapulces sākuma. Jūs izvēlaties, cik agri un cik reizes."
+    - h: "Viens taustiņš pievieno"
+      p: "Nospiediet Return, un atveras pareizā lietotne ar pareizo saiti. Zoom, Meet, Teams, Webex un citi tiek atpazīti, un, ja pasākumam ir divas saites, jūs izvēlaties, kura no tām uzvar."
+    - h: "Vai atlieciet"
+      p: "Atlieciet to ar 1 vai 2 uz minūti vai piecām. Aizveriet ar Esc. Taustiņi tiek aizturēti mazāk nekā sekundi, tāpēc Return, ko jūs jau rakstījāt, nekad nepievieno sapulci nejauši."
+why:
+  eyebrow: "Svarīgākā daļa"
+  title: "Brīdinājumi, kam var uzticēties, jo redzat, kāpēc"
+  lead: "Lielākā daļa sapulču brīdinājumu vai nemitīgi kliedz par visu, vai palaiž garām to, kas bija vajadzīgs. Curtain Call lemj par katru pasākumu un izvēlnē parāda savu pamatojumu, tāpēc jūs nekad nebrīnāties, kāpēc kaut kas parādījās vai neparādījās."
+  points:
+    - {h: "Gatavi uzreiz pēc instalēšanas", p: "Iebūvētie filtri izlaiž visu dienu un garus pasākumus, pasākumus, uz kuriem noraidījāt vai neesat atbildējis, brīvo laiku, koncentrēšanos un prombūtni, kā arī vientuļus pasākumus bez video saites."}
+    - {h: "Pārslēdziet jebkuru pasākumu vienā klikšķī", p: "Ar peles labo pogu noklikšķiniet uz pasākuma, lai par to brīdinātu vai to ignorētu, vai uz visu sēriju. Jūsu izvēle ir pāri visam citam."}
+    - {h: "Noteikumi, kas parāda savu iedarbību", p: "Uzrakstiet noteikumu pēc nosaukuma, organizatora, kalendāra, ilguma, dienas laika un vēl daudz ko, un pirms saglabāšanas apskatiet, ko tas mainītu."}
+    - {h: "Iesaka, bet nekad slepeni nemācās", p: "Ja vienu un to pašu sēriju trīs reizes aizverat, nepievienojoties, Curtain Call piedāvā pārtraukt par to brīdināt. Lēmums ir jūsu."}
+call:
+  title: "Paliek mazs, kamēr esat sapulcē vai prezentējat"
+  lead: "Kad esat sapulcē vai koplietojat ekrānu, brīdinājums sarūk līdz mazam baneri stūrī ar pogām Pievienoties, Atlikt un Aizvērt. Kad esat pabeidzis, tas aizpilda ekrānu. Curtain Call macOS jautā tikai, vai kāds mikrofons tiek izmantots un kādi logi ir redzami ekrānā. Tas nekad neklausās un nekad neieraksta jūsu ekrānu."
+features:
+  title: "Mazs, ātrs un pieklājīgs"
+  items:
+    - {h: "Visi jūsu kalendāri", p: "Viss, kas ir macOS lietotnē Kalendārs (iCloud, Exchange, CalDAV un abonētie kalendāri), vai savienojiet Google un Microsoft 365 tieši, lai sinhronizācija būtu ātrāka un informācija pilnīgāka. Sapulce, kas parādās divreiz, brīdina vienu reizi."}
+    - {h: "Katrs brīdinājums pasaka, kāpēc", p: "Gandrīz neredzama rindiņa brīdinājumā norāda, kas to izraisīja, piemēram, „Pieņēmāt, un tajā ir dalībnieki vai video saite” vai „Jūsu noteikums liek brīdināt”."}
+    - {h: "Brīdinājums par nākamo sapulci uzreiz pēc šīs", p: "Ja cita sapulce sākas tieši pēc šīs beigām, brīdinājums to pasaka un norāda, cik ilgs būs starplaiks."}
+    - {h: "Gaida, kamēr prezentējat", p: "Koplietojat ekrānu? Brīdinājums gaida kā mazs baneris, līdz pārtraucat, lai neviens negaidot neredzētu jūsu kalendāru."}
+    - {h: "Vienreizēji atgādinājumi", p: "Pievienojiet atgādinājumu no izvēlnes, un tas aizpilda ekrānu kā jebkura sapulce. Skatiet un dzēsiet tos iestatījumos."}
+    - {h: "Atskaite izvēlnes joslā", p: "Nākamā sapulce un minūtes līdz tai vienmēr ir redzamas, kopā ar šodienas sarakstu un pauzi vienā klikšķī."}
+    - {h: "Privātums pēc dizaina", p: "Nav konta, nav serveru, nav izsekošanas. Jūsu pasākumi tiek nolasīti jūsu Mac datorā un nekad no tā neiziet."}
+    - {h: "Pauze, kad vajag klusumu", p: "Izvēlnes joslā uz laiku apturiet brīdinājumus, pēc tam turpiniet tur, kur apstājāties."}
+fair:
+  eyebrow: "Godīga cena"
+  title: "$7.99 vienreiz. Viss."
+  lead: "Curtain Call dara vienu vienkāršu lietu, un tā uzturēšana nemaksā neko, jo serveru nav. Tāpēc nav abonementa, reklāmu un piedāvājumu uzlabot. Izmēģiniet bez maksas 14 dienas, un izmēģinājuma laikā nekas netiek nomaksāts. Ja jums patīk, samaksājiet $7.99 vienreiz, un tā ir jūsu."
+  points:
+    - {h: "Bez abonēšanas", p: "Programmatūrai bez izmaksām par uzturēšanu nevajadzētu katru gadu rēķināt maksu."}
+    - {h: "Bez reklāmām un izsekošanas", p: "Ne tagad, ne vēlāk. Jūsu kalendārs nekad neiziet no jūsu Mac datora."}
+    - {h: "Viss iekļauts", p: "Nav slēgtu funkciju un nav „pro” līmeņa."}
+pricing:
+  title: "Viena cena, samaksāta vienreiz"
+  lead: "Izmēģiniet bez maksas 14 dienas. Pēc tam samaksājiet vienreiz un paturiet to ar visiem turpmākajiem atjauninājumiem."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "vienreiz"
+  list:
+    - "14 dienas bez maksas, lai izmēģinātu"
+    - "Nekad nav abonementa"
+    - "Bez reklāmām un izsekošanas"
+    - "Visas funkcijas iekļautas"
+    - "Ģimenes koplietošana iekļauta"
+  both: "Cenu citās valūtās nosaka App Store."
+faq:
+  title: "Jautājumi"
+  items:
+    - q: "Ar kuriem kalendāriem Curtain Call darbojas?"
+      a: "Ar jebkuru kalendāru macOS lietotnē Kalendārs, tostarp iCloud, Google, Microsoft Exchange un 365, Yahoo, CalDAV un abonētajiem kalendāriem. Varat arī tieši savienot Google Calendar un Microsoft 365 vai Outlook.com."
+    - q: "Uz kuriem video pakalpojumiem tas var pievienoties?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex un daudziem citiem. Ja pasākumam ir vairāk par vienu saiti, Curtain Call atver to, kura ir augstākā jūsu iestatītajā kārtībā."
+    - q: "Vai tas darbojas pāri lietotnēm pilnekrāna režīmā un visos displejos?"
+      a: "Jā. Brīdinājums pārklāj visus displejus, parādās virs lietotnēm pilnekrāna režīmā un visās darbvietās. Varat arī iestatīt, lai tas parādās tikai tajā displejā, kurā atrodas kursors."
+    - q: "Vai tas var nejauši likt man pievienoties sapulcei?"
+      a: "Taustiņi tiek ignorēti pirmo sekundi pēc brīdinājuma parādīšanās, tāpēc Return, ko jūs jau rakstījāt, nevar pievienot sapulci."
+    - q: "Vai tas redz vai glabā manu kalendāru?"
+      a: "Curtain Call nolasa jūsu pasākumus jūsu Mac datorā, lai izlemtu, par ko brīdināt. Nav konta un mūsu servera, tāpēc jūsu kalendārs nekad nenonāk pie mums. Iestatījumi un brīdinājumu vēsture ir vienkārši faili jūsu Mac datorā. Sīkāku informāciju skatiet privātuma politikā."
+    - q: "Vai tas ir abonements?"
+      a: "Nē. Jūs samaksājat $7.99 vienreiz un to paturat. Serveru nav, par ko maksāt, tāpēc nav, ko abonēt."
+    - q: "Vai ir bezmaksas versija?"
+      a: "Nē, bet to var izmēģināt bez maksas 14 dienas. Pēc tam tā maksā $7.99 vienreiz bez abonementa, un ģimenes koplietošana ir iekļauta."
+    - q: "Kas nepieciešams?"
+      a: "Mac ar macOS 15 vai jaunāku versiju. Pirmo reizi to atverot, tā lūgs atļauju lasīt jūsu kalendārus."
+    - q: "Vai tas klausās manu mikrofonu?"
+      a: "Nē. Lai zinātu, ka esat sapulcē, tas macOS jautā tikai, vai kāda lietotne izmanto mikrofonu. Tas nekad neko neieraksta un nedzird."
+footer:
+  by: "Izveidojis"
+  more: "Vēl no Williama Warby"
+  privacy: "Privātuma politika"
+  support: "Atbalsts"
+  rights: "Visas tiesības aizsargātas."
+  apple: "Mac, macOS un Mac App Store ir Apple Inc. preču zīmes. Zoom, Google Meet, Microsoft Teams un Webex ir to attiecīgo īpašnieku preču zīmes, un tās izmantotas tikai, lai norādītu, kam Curtain Call var pievienoties."
+ui:
+  skip: "Pāriet uz saturu"
+  home_aria: "Curtain Call sākumlapa"
+  language: "Valoda"
+  soon: "drīzumā"
+  join: "Pievienoties"
+  snooze: "Atlikt"
+  upcoming: "Gaidāmie"
+  today: "Šodien"
+  week: "Nedēļa"
+meta:
+  home_title: "Curtain Call: sapulču brīdinājumi Mac datoram"
+  home_desc: "Mac izvēlnes joslas lietotne pārņem visu ekrānu pirms svarīgām sapulcēm, pievieno sapulcei ar vienu taustiņu un klusē koncentrēšanās laikā un svētkos."
+  support_title: "Curtain Call atbalsts"
+  support_desc: "Palīdzība ar Curtain Call, Mac sapulču brīdinājumu lietotni. Atbildes uz biežākajiem jautājumiem un veidlapa, lai sazinātos ar izstrādātāju."
+  privacy_title: "Privātuma politika · Curtain Call"
+  privacy_desc: "Kā Curtain Call apstrādā jūsu datus. Jūsu kalendārs tiek nolasīts jūsu Mac datorā un nekad netiek nosūtīts mums. Nav konta, nav izsekošanas."
+  og_alt: "Curtain Call pilnekrāna brīdinājums nākamajai sapulcei"
+  app_desc: "Mac izvēlnes joslas lietotne, kas pirms svarīgām sapulcēm pārņem visu ekrānu un ar vienu taustiņu pievienojas sapulcei."
+aria:
+  demo: "Curtain Call pilnekrāna brīdinājums virs Mac darbvirsmas: atpakaļskaitīšana, sapulces nosaukums, poga Pievienoties Zoom, Atlikt uz 1 min, Atlikt uz 5 min un Aizvērt, kā arī taustiņi, kas tos aktivizē."
+  menu: "Curtain Call izvēlnes joslas logs: nākamais brīdinājums, tad nedēļas pasākumi, kuriem brīdinājumi nav ieslēgti, ir pelēkoti ar iemeslu."
+  banner: "Curtain Call mazais baneris, kas redzams prezentēšanas laikā, ar pogām Pievienoties, Atlikt un Aizvērt."
+support:
+  title: "Atbalsts"
+  lead: "Kaut kas nedarbojas vai jums ir ideja, ar ko dalīties? Nosūtiet ziņu, un es atbildēšu pa e-pastu."
+  name: "Jūsu vārds"
+  email: "Jūsu e-pasts"
+  message: "Kas notiek?"
+  files: "Ekrānuzņēmumi vai žurnāli (neobligāti)"
+  send: "Nosūtīt ziņu"
+  sending: "Notiek sūtīšana…"
+  ok: "Paldies, jūsu ziņa ir ceļā. Es atbildēšu pa e-pastu."
+  fail: "Nosūtīt neizdevās. Lūdzu, pārbaudiet savus datus un mēģiniet vēlreiz."
+  quick: "Ātrās atbildes"
+  items:
+    - q: "Nekas nebrīdina"
+      a: "Vispirms atveriet izvēlni: tajā ir redzams, vai brīdinājumi ir pauzēti. Pēc tam pārbaudiet, vai iestatījumos ir ieslēgts kalendārs, kurā atrodas pasākums, un vai sistēmas iestatījumos ir atļauta piekļuve macOS lietotnei Kalendārs: Sistēmas iestatījumi › Konfidencialitāte un drošība › Kalendāri. Izvēlnē katram pasākumam ir redzams iemesls, kādēļ tas brīdina vai nebrīdina."
+    - q: "Brīdinājums parādījās par pasākumu, par kuru tam nebija jāparādās"
+      a: "Ar peles labo pogu noklikšķiniet uz tā izvēlnē un izvēlieties nekad nebrīdināt par šo pasākumu vai šo sēriju. Lai pārtvertu visa veida pasākumus, pievienojiet noteikumu iestatījumos. Pirms saglabāšanas tas parāda, ko mainītu."
+    - q: "Manam Google vai Microsoft kalendāram jāpiesakās vēlreiz"
+      a: "Atveriet iestatījumus, atrodiet kontu un piesakieties vēlreiz. Tikmēr tiek izmantota kopija macOS lietotnē Kalendārs, tāpēc brīdinājumi turpina darboties."
+    - q: "Kā atjaunot manu pirkumu?"
+      a: "Curtain Call maksas ekrānā izvēlieties Atjaunot pirkumus. Tiek atrasts viss, kas nopirkts ar jūsu Apple kontu, tostarp ģimenes koplietošanā."
+privacy:
+  title: "Privātuma politika"
+  updated_label: "Pēdējo reizi atjaunināts"
+  updated: "2026. gada 18. decembrī"
+  body: |
+    Curtain Call veido William Warby („Es”, „mani”). Šī politika attiecas uz Curtain Call Mac lietotni un šo vietni. Īsumā: jūsu kalendārs paliek jūsu Mac datorā, man nav serveru, kas to saņemtu, un nav ne konta, ne izsekošanas.
+
+    ## Ko lietotne dara ar jūsu datiem
+
+    **Jūsu kalendārs.** Lai izlemtu, par kurām sapulcēm brīdināt, Curtain Call nolasa jūsu pasākumus (nosaukumus, laikus, atrašanās vietas, piezīmes, dalībnieku sarakstus un jūsu atbildi, kā arī video saiti) no kalendāriem jūsu Mac datorā, izmantojot Apple kalendāra piekļuvi, kas vispirms prasa jūsu atļauju. Ja savienojat Google Calendar vai Microsoft 365 vai Outlook.com, tas nolasa tāda paša veida tikai lasāmu informāciju tieši no Google vai Microsoft. Visa šī informācija tiek apstrādāta jūsu Mac datorā. Nekas no tā netiek nosūtīts man vai kādam citam.
+
+    **Pieteikšanās marķieri.** Kad savienojat Google vai Microsoft kontu, pieteikšanās marķieri tiek glabāti jūsu Mac datora Atslēgu piekariņā. Curtain Call nekad neredz jūsu paroli. Konta savienojumu var atcelt iestatījumos, un tas dzēš tā marķierus.
+
+    **Iestatījumi un brīdinājumu vēsture.** Jūsu izvēles, noteikumi un nesenu brīdinājumu ieraksts tiek saglabāti kā vienkārši faili lietotnes mapē jūsu Mac datorā. Tie nekad neiziet no jūsu Mac datora, un, dzēšot lietotnes datus, tie tiek noņemti.
+
+    **Mikrofons.** Lai noteiktu, kad esat sapulcē, Curtain Call macOS jautā tikai, vai kāda lietotne izmanto mikrofonu. Tas nekad neieraksta, nesaņem un neklausās audio, un tas nelūdz mikrofona atļauju.
+
+    **Pirkumi.** Pirkumu pilnībā apstrādā Apple, izmantojot App Store. Es nesaņemu maksājumu datus vai personisku informāciju par pircējiem. Curtain Call App Store jautā tikai, vai jums tā pieder, lai zinātu, vai brīdināt.
+
+    **Analītika un izsekošana.** Nekādas. Curtain Call nav analītikas, reklāmu vai avāriju ziņošanas pakalpojumu un konta sistēmas, un tas neveido jūsu profilu. Ja tas kādreiz mainīsies, vispirms tiks atjaunināta šī politika un izmaiņas tiks aprakstītas lietotnes laidiena piezīmēs.
+
+    ## Google un Microsoft dati
+
+    Ja savienojat Google kontu, Curtain Call lūdz tikai lasāmu piekļuvi jūsu kalendāriem (atļauja `calendar.readonly`) un jūsu e-pasta adresei, lai nolasītu jūsu pasākumus un parādītu, no kura konta tie nākuši. Curtain Call informācijas izmantošana un nodošana citām lietotnēm, kas saņemta no Google API, atbilst [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), tostarp tā Limited Use prasībām: dati tiek izmantoti tikai, lai sniegtu brīdinājumus jums pašam jūsu Mac datorā, netiek nodoti nevienam, netiek izmantoti reklāmām un netiek lasīti cilvēkiem.
+
+    Ja savienojat Microsoft kontu, Curtain Call lūdz tikai lasāmu piekļuvi jūsu kalendāram un pamata profilam, izmantojot Microsoft Graph, ar tādiem pašiem ierobežojumiem.
+
+    Piekļuvi jebkurā brīdī varat atsaukt [jūsu Google konta trešo pušu piekļuves lapā](https://myaccount.google.com/permissions) vai jūsu Microsoft konta lietotņu atļaujās, kā arī, noņemot kontu Curtain Call iestatījumos.
+
+    ## Šī vietne
+
+    Šī vietne neievieto sīkdatnes un neizmanto analītikas vai reklāmu izsekotājus. Lapas un fonti tiek piegādāti no pašas vietnes. Kā jebkurš tīmekļa resursdatoris arī tās resursdatoris (GitHub Pages) un DNS nodrošinātājs (Cloudflare) var glabāt parastus servera žurnālus, piemēram, IP adreses, saskaņā ar savu politiku.
+
+    **Kontaktforma.** Ja nosūtāt ziņu no atbalsta lapas, jūsu ierakstītā informācija, pievienotie faili un e-pasta adrese tiek izmantoti, lai jums atbildētu. Pret surogātpastu tos aizsargā Cloudflare Turnstile, tie tiek piegādāti pa e-pastu, izmantojot Resend, un tos lasa mans e-pasts. Atbalsta e-pastus glabāju tik ilgi, kamēr tie ir noderīgi palīdzībai jums un lietotnes uzlabošanai, un pēc pieprasījuma tos dzēšu.
+
+    ## Ar ko dalos ar datiem
+
+    Ne ar vienu, izņemot iepriekš minētos pakalpojumus, kas apstrādā tikai to, kas nepieciešams to pašu darbam (Apple pirkumiem; Google un Microsoft kontiem, ko savienojat; kontaktformas pakalpojumi ziņām, ko nosūtāt). Es nepārdodu jūsu datus un nekad nepārdošu.
+
+    ## Jūsu tiesības
+
+    Varat apskatīt, labot vai lūgt man dzēst jebko, ko es par jums glabāju, kas lielākajai daļai cilvēku ir tikai atbalsta e-pasts, izmantojot [atbalsta veidlapu](/support/). Ja dzīvojat Lielbritānijā vai ES, jums ir tiesības sūdzēties savai datu aizsardzības iestādei.
+
+    ## Bērni
+
+    Curtain Call ir darba rīks, un tas nav paredzēts bērniem līdz 13 gadu vecumam.
+
+    ## Izmaiņas
+
+    Ja šī politika mainās, jaunā versija tiks publicēta šeit ar jaunu datumu augšā.
+notfound:
+  title: "Šī lapa noklanījās."
+  lead: "Mēs nevarējām atrast to, ko meklējat."
+  back: "Atpakaļ uz skatuvi"

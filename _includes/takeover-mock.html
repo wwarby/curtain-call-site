@@ -1,5 +1,5 @@
-{%- assign d = site.data.i18n.en.demo -%}
-<div class="screen" role="img" aria-label="Curtain Call's full-screen alert over a Mac desktop: the countdown, the meeting title, a Join Zoom button, Snooze 1 min, Snooze 5 min and Dismiss, with the keys that trigger them.">
+{%- include t.html -%}{%- assign d = t.demo -%}
+<div class="screen" role="img" aria-label="{{ t.aria.demo | escape }}">
   <div class="desk" aria-hidden="true">
     <div class="win"><i></i><i></i><i></i><b></b><b></b><b class="s"></b><b></b><b class="s"></b></div>
   </div>
@@ -8,7 +8,7 @@
   </div>
   <div class="dim" aria-hidden="true">
     <div class="tk">
-      <p class="tk-count" data-countdown="42">{{ d.starts }}</p>
+      <p class="tk-count" data-countdown="42" data-tpl="{{ d.starts | replace: '42', '@n@' | escape }}">{{ d.starts }}</p>
       <h2 class="tk-title">{{ d.title }}</h2>
       <p class="tk-when">{{ d.time }}</p>
       <p class="tk-turn"><svg class="ic"><use href="#i-turn"/></svg>{{ d.turnaround }}</p>

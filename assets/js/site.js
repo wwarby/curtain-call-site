@@ -6,7 +6,7 @@
     let n = start;
     setInterval(() => {
       n = n <= 6 ? start : n - 1;
-      el.textContent = `Starts in ${n} seconds`;
+      el.textContent = el.dataset.tpl.replace('@n@', n);
     }, 1000);
   }
 
@@ -31,16 +31,16 @@
     e.preventDefault();
     const btn = form.querySelector('button');
     btn.disabled = true;
-    status.textContent = 'Sending…';
+    status.textContent = form.dataset.sending;
     try {
       const data = new FormData(form);
       data.set('cf-turnstile-response', token);
       const res = await fetch(form.action, { method: 'POST', body: data });
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
-      status.textContent = 'Thanks, your message is on its way. I’ll reply by email.';
+      status.textContent = form.dataset.ok;
     } catch {
-      status.textContent = 'That didn’t send. Please check your details and try again.';
+      status.textContent = form.dataset.fail;
       if (window.turnstile) { window.turnstile.reset(); token = ''; }
     } finally {
       btn.disabled = false;
@@ -48,16 +48,39 @@
   });
 })();
 
-// Language picker: go to the same page in the chosen language (only enabled languages are selectable).
+// Language picker: each option's value is the same page in that language. Choosing one is remembered.
 (() => {
   const picker = document.getElementById('lang-picker');
   if (!picker) return;
   picker.addEventListener('change', () => {
-    const slug = picker.value;
-    try { localStorage.lang = slug || 'en'; } catch {}
-    const path = location.pathname.replace(/^\/[a-zA-Z-]+(?=\/)/, m => (m === '/support' || m === '/privacy' ? m : ''));
-    location.href = (slug ? `/${slug}` : '') + (path === '/' ? '/' : path);
+    const opt = picker.selectedOptions[0];
+    try { localStorage.lang = opt.dataset.slug || 'en'; } catch {}
+    location.href = picker.value;
   });
+})();
+
+// First visit to an English page: send people to the best matching language, unless they chose one already.
+// Never for crawlers or automated audits, so every language is indexed at its own URL.
+(() => {
+  const root = document.documentElement;
+  if (root.dataset.slug !== '' || navigator.webdriver || /bot|crawl|spider|lighthouse|pagespeed|headless/i.test(navigator.userAgent)) return;
+  try { if (localStorage.lang) return; } catch { return; }
+  const aliases = { 'zh-tw': 'zh-hant', 'zh-cn': 'zh-hans', 'zh-sg': 'zh-hans', 'zh-mo': 'zh-hant', nb: 'no', nn: 'no', pt: 'pt-br', iw: 'he', in: 'id' };
+  const spanishLatam = r => r && r !== 'es' && !['es-es'].includes(r);
+  const byCode = new Map(window.LANGS.map(l => [l.code.toLowerCase(), l]));
+  for (const raw of navigator.languages || [navigator.language]) {
+    let tag = raw.toLowerCase();
+    const primary = tag.split('-')[0];
+    if (primary === 'en') return;
+    if (aliases[tag]) tag = aliases[tag];
+    else if (aliases[primary] && !byCode.has(tag)) tag = aliases[primary];
+    else if (primary === 'es' && spanishLatam(tag)) tag = 'es-419';
+    let hit = byCode.get(tag) || byCode.get(tag.split('-')[0]);
+    if (hit && hit.slug) {
+      location.replace('/' + hit.slug + '/' + root.dataset.base);
+      return;
+    }
+  }
 })();
 
 // Local price: the page says "$7.99" (USD); swap it for the App Store price in the visitor's country when known.

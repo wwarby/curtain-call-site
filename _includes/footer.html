@@ -1,11 +1,11 @@
-{%- assign t = site.data.i18n.en -%}
+{%- include t.html -%}
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-top">
-      <a class="brand" href="/"><img src="/assets/img/icon-96.png" width="32" height="32" alt=""><span>Curtain Call</span></a>
+      <a class="brand" href="{{ prefix }}/"><img src="/assets/img/icon-96.png" width="32" height="32" alt=""><span>Curtain Call</span></a>
       <nav aria-label="Footer">
-        <a href="/support/">{{ t.footer.support }}</a>
-        <a href="/privacy/">{{ t.footer.privacy }}</a>
+        <a href="{{ prefix }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ prefix }}/privacy/">{{ t.footer.privacy }}</a>
         <a href="https://wwarby.com">{{ t.footer.more }}</a>
       </nav>
     </div>

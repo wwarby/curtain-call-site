@@ -1,18 +1,19 @@
+{%- include t.html -%}
 <!doctype html>
-<html lang="en">
+<html lang="{{ L.hreflang }}" dir="{{ L.dir }}" data-base="{{ page.base }}" data-slug="{{ L.slug }}">
 <head>
 {% include head.html %}
-{%- if page.url == '/' %}{% include ld-app.html %}{% endif %}
-{%- if page.ld %}{{ page.ld }}{% endif %}
+{%- if page.page_kind == 'home' %}{% include ld-app.html %}{% endif %}
 </head>
 <body class="{{ page.body_class }}">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ t.ui.skip }}</a>
 {% include icons.html %}
 {% include header.html %}
 <main id="main">
 {{ content }}
 </main>
 {% include footer.html %}
+<script>window.LANGS={{ site.data.languages | where: "enabled", true | jsonify }};</script>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

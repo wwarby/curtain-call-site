@@ -63,7 +63,7 @@ why:
     - {h: Right out of the box, p: "Built-in filters skip all-day and long events, events you declined or haven't answered, free time, focus and out of office, and solo events with no video link."}
     - {h: Flip any event in a click, p: "Right-click an event to alert or ignore it, or the whole series. Your choice wins over everything else."}
     - {h: Rules that show their effect, p: "Write a rule on title, organiser, calendar, duration, time of day and more, and preview what it would change before you save."}
-    - {h: It suggests, never silently learns, p: "Dismiss the same series three times without joining and Curtain Call offers to stop alerting for it. Your call."}
+    - {h: "It suggests, never silently learns", p: "Dismiss the same series three times without joining and Curtain Call offers to stop alerting for it. Your call."}
 call:
   title: Stays small while you're on a call or presenting
   lead: When you're on a call, or sharing your screen, the alert shrinks to a small banner in the corner, with Join, Snooze and Dismiss. It fills the screen when you're done. Curtain Call only asks macOS whether a microphone is in use and which windows are on screen. It never listens and never records your screen.
@@ -84,7 +84,7 @@ fair:
   lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no ads and no upsell. Try it free for 14 days, and the trial never bills you. If you like it, you pay $7.99 once and it's yours.
   points:
     - {h: No subscription, p: "Software with no running costs shouldn't bill you every year."}
-    - {h: No ads, no tracking, p: "Not now, not later. Your calendar never leaves your Mac."}
+    - {h: "No ads, no tracking", p: "Not now, not later. Your calendar never leaves your Mac."}
     - {h: Everything included, p: "No locked features and no \"pro\" tier."}
 pricing:
   title: One price, paid once
@@ -127,3 +127,101 @@ footer:
   support: Support
   rights: All rights reserved.
   apple: "Mac, macOS and the Mac App Store are trademarks of Apple Inc. Zoom, Google Meet, Microsoft Teams and Webex are trademarks of their respective owners, used only to say what Curtain Call can join."
+ui:
+  skip: Skip to content
+  home_aria: Curtain Call home
+  language: Language
+  soon: soon
+  join: Join
+  snooze: Snooze
+  upcoming: Upcoming
+  today: Today
+  week: Week
+meta:
+  home_title: "Curtain Call: Meeting Alerts for Mac"
+  home_desc: A Mac menu bar app that takes over every screen just before the meetings that matter, joins the call with one keystroke, and stays quiet for focus blocks, holidays and broadcasts.
+  support_title: Curtain Call support
+  support_desc: Get help with Curtain Call, the Mac meeting alert app. Answers to common questions and a form to contact the developer.
+  privacy_title: Privacy policy · Curtain Call
+  privacy_desc: How Curtain Call handles your data. Your calendar is read on your Mac and never sent to us. No account, no tracking.
+  og_alt: Curtain Call's full-screen alert for the next meeting
+  app_desc: A Mac menu bar app that takes over every screen just before the meetings that matter and joins the call with one keystroke.
+aria:
+  demo: "Curtain Call's full-screen alert over a Mac desktop: the countdown, the meeting title, a Join Zoom button, Snooze 1 min, Snooze 5 min and Dismiss, with the keys that trigger them."
+  menu: "Curtain Call's menu bar window: the next alert, then a week of events where those that won't alert are greyed out with the reason."
+  banner: "Curtain Call's small banner shown while you present, with Join, Snooze and Dismiss."
+support:
+  title: Support
+  lead: Something not working, or an idea to share? Send a message and I'll reply by email.
+  name: Your name
+  email: Your email
+  message: What's happening?
+  files: Screenshots or logs (optional)
+  send: Send message
+  sending: Sending…
+  ok: Thanks, your message is on its way. I'll reply by email.
+  fail: That didn't send. Please check your details and try again.
+  quick: Quick answers
+  items:
+    - q: "Nothing alerts at all"
+      a: "Open the menu first: it says if alerts are paused. Then check that the calendar the event is on is switched on in Settings, and that macOS Calendar access is allowed in System Settings › Privacy & Security › Calendars. The menu shows each event's reason for alerting or not."
+    - q: "An event alerted that shouldn't have"
+      a: "Right-click it in the menu and choose never alert for this event or this series. To catch a whole kind of event, add a rule in Settings. It shows what it would change before you save it."
+    - q: "My Google or Microsoft calendar needs signing in again"
+      a: "Open Settings, find the account, and sign in again. The macOS Calendar copy is used meanwhile, so alerts keep working."
+    - q: "How do I restore my purchase?"
+      a: "On the Curtain Call paywall choose Restore Purchases. It finds anything bought with your Apple Account, including Family Sharing."
+privacy:
+  title: Privacy policy
+  updated_label: Last updated
+  updated: 18 December 2026
+  body: |
+    Curtain Call is made by William Warby ("I", "me"). This policy covers the Curtain Call Mac app and this website. The short version: your calendar stays on your Mac, I have no servers that receive it, and there is no account and no tracking.
+
+    ## What the app does with your data
+
+    **Your calendar.** To decide which meetings need an alert, Curtain Call reads your events (titles, times, locations, notes, guest lists and your response, and any video link) from the calendars on your Mac, through Apple's calendar access, which asks for your permission first. If you connect Google Calendar or Microsoft 365 or Outlook.com, it reads the same kind of read-only details directly from Google or Microsoft. All of this is processed on your Mac. None of it is sent to me or to anyone else.
+
+    **Sign-in tokens.** When you connect a Google or Microsoft account, the sign-in tokens are kept in your Mac's Keychain. Curtain Call never sees your password. You can disconnect an account in Settings, and that deletes its tokens.
+
+    **Settings and alert history.** Your choices, rules and a record of recent alerts are saved as plain files in the app's folder on your Mac. They never leave your Mac, and deleting the app's data removes them.
+
+    **Microphone.** To tell when you're on a call, Curtain Call asks macOS only whether any app is using a microphone. It never records, receives or listens to audio, and it doesn't ask for microphone permission.
+
+    **Purchases.** The purchase is handled entirely by Apple through the App Store. I receive no payment details or personal information about buyers. Curtain Call asks the App Store only whether you own it, so it knows whether to alert.
+
+    **Analytics and tracking.** None. Curtain Call has no analytics, advertising or crash-reporting service and no account system, and it doesn't build a profile of you. If that ever changes, this policy will be updated first and the change will be described in the app's release notes.
+
+    ## Google and Microsoft data
+
+    If you connect a Google account, Curtain Call asks for read-only access to your calendars (the `calendar.readonly` permission) and your email address, to list your events and show which account they came from. Curtain Call's use and transfer of information received from Google APIs to any other app adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements: the data is used only to provide alerts to you on your own Mac, is not transferred to anyone, is not used for advertising, and is not read by people.
+
+    If you connect a Microsoft account, Curtain Call asks for read-only access to your calendar and basic profile through Microsoft Graph, with the same limits.
+
+    You can revoke access at any time in your [Google account's third-party access page](https://myaccount.google.com/permissions) or your Microsoft account's app permissions, and by removing the account in Curtain Call's Settings.
+
+    ## This website
+
+    This website sets no cookies and uses no analytics or advertising trackers. The pages and fonts are served from the site itself. Like any web host, its host (GitHub Pages) and DNS provider (Cloudflare) may keep ordinary server logs such as IP addresses, under their own policies.
+
+    **Contact form.** If you send a message from the support page, the details you type, any files you attach, and your email address are used to reply to you. They are protected from spam by Cloudflare Turnstile, delivered by email using Resend, and read in my mailbox. I keep support emails for as long as they're useful for helping you and improving the app, and delete them on request.
+
+    ## Who I share data with
+
+    Nobody, beyond the services above that handle what they need to for their own job (Apple for purchases; Google and Microsoft for the accounts you connect; the contact form services for messages you send). I don't sell your data and never will.
+
+    ## Your rights
+
+    You can see, correct or ask me to delete anything I hold about you, which for most people is only a support email, by using the [support form](/support/). If you're in the UK or EU you also have the right to complain to your data protection authority.
+
+    ## Children
+
+    Curtain Call is a work tool and is not directed at children under 13.
+
+    ## Changes
+
+    If this policy changes, the new version will appear here with a new date at the top.
+notfound:
+  title: This page took a bow.
+  lead: We couldn't find what you were looking for.
+  back: Back to the stage

@@ -1,0 +1,227 @@
+nav:
+  how: "Så fungerar det"
+  pricing: "Pris"
+  faq: "Vanliga frågor"
+  support: "Support"
+cta:
+  soon: "Kommer snart till Mac App Store"
+  store: "Hämta i Mac App Store"
+  try: "14 dagar gratis, sedan $7.99 en gång"
+  requires: "Kräver macOS 15 eller senare"
+hero:
+  eyebrow: "Mötesnotiser för Mac"
+  title: "Missa aldrig mötet som betyder något."
+  lead: "Curtain Call tar över varje skärm precis innan de möten som betyder något och för dig in i samtalet med en tangenttryckning. Fokuspass, utskick du aldrig svarade på och helgdagar håller sig borta."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex och fler. Din kalender stannar på din Mac."
+demo:
+  menubar: "om 1 min"
+  clock: "Tor 09:59"
+  starts: "Börjar om 42 sekunder"
+  title: "Veckoplanering"
+  time: "10:00 – 10:30  ·  Arbete"
+  join: "Gå med i Zoom"
+  snooze1: "Skjut upp 1 min"
+  snooze5: "Skjut upp 5 min"
+  dismiss: "Stäng"
+  hint: "Retur för att gå med · esc för att stänga · 1 eller 2 för att skjuta upp"
+  ignore: "Larma inte om det här igen…"
+  turnaround: "Sedan kl. 10:35: Designsynk, bara 5 min omställning"
+  why: "Du tackade ja, och mötet har gäster eller en videolänk"
+banner:
+  starts: "Börjar om 1 minut"
+  title: "Veckoplanering"
+  time: "10:00 – 10:30  ·  Arbete"
+  note: "Du presenterar, så den här visas i liten storlek. Den fyller skärmen när du slutar."
+menu:
+  next: {title: "Veckoplanering", detail: "Nästa larm, om 4 minuter"}
+  synced: "Synkad 09:56"
+  days:
+    - day: "Idag"
+      items:
+        - {t: "Veckoplanering", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Företagsmöte", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Du har inte svarat"}
+        - {t: "1:1 med Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Djupt fokus", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Fokustid"}
+    - day: "Imorgon"
+      items:
+        - {t: "Ingen mötesdag", time: "Heldag", color: "#fb4c2f", off: true, rep: true, why: "Heldagshändelse"}
+        - {t: "Daglig avstämning", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Rum 4B"}
+steps:
+  title: "Tre tangenttryckningar från vilken skärm som helst"
+  items:
+    - h: "Den dyker upp över allt"
+      p: "En helskärmsnotis täcker varje bildskärm, ovanpå helskärmsappar och varje skrivbord, en minut innan mötet börjar. Du väljer hur tidigt och hur många gånger."
+    - h: "En tangent ansluter"
+      p: "Tryck på Retur så öppnas rätt app med rätt länk. Zoom, Meet, Teams, Webex och fler känns igen, och du väljer vilken tjänst som går först när en händelse har två."
+    - h: "Eller skjut upp"
+      p: "Skjut upp med 1 eller 2 i en minut eller fem. Stäng med esc. Tangenterna hålls tillbaka i under en sekund, så en Retur du redan skrev ansluter aldrig till ett samtal av misstag."
+why:
+  eyebrow: "Den del som betyder något"
+  title: "Notiser du kan lita på, eftersom du ser varför"
+  lead: "De flesta mötesnotiser skriker om allt eller missar just det du behövde. Curtain Call avgör för varje händelse och visar sitt resonemang i menyn, så du aldrig undrar varför något dök upp eller inte gjorde det."
+  points:
+    - {h: "Klart från start", p: "Inbyggda filter hoppar över heldags- och långa händelser, händelser du tackat nej till eller inte svarat på, ledig tid, fokus och frånvaro, samt ensamma händelser utan videolänk."}
+    - {h: "Vänd på vilken händelse som helst med ett klick", p: "Högerklicka på en händelse för att larma eller ignorera den, eller hela serien. Ditt val går före allt annat."}
+    - {h: "Regler som visar sin verkan", p: "Skriv en regel utifrån titel, arrangör, kalender, längd, klockslag och mer, och förhandsgranska vad den skulle ändra innan du sparar."}
+    - {h: "Den föreslår, lär sig aldrig i tysthet", p: "Stäng av larm för samma serie tre gånger utan att gå med, så föreslår Curtain Call att sluta larma för den. Du bestämmer."}
+call:
+  title: "Förblir liten när du är i ett samtal eller presenterar"
+  lead: "När du är i ett samtal eller delar skärmen krymper notisen till ett litet banner i hörnet, med Anslut, Skjut upp och Stäng. Den fyller skärmen när du är klar. Curtain Call frågar bara macOS om en mikrofon används och vilka fönster som syns på skärmen. Den lyssnar aldrig och spelar aldrig in din skärm."
+features:
+  title: "Liten, snabb och väluppfostrad"
+  items:
+    - {h: "Varje kalender du har", p: "Allt i macOS Kalender (iCloud, Google, Exchange, CalDAV och prenumererade kalendrar), eller anslut Google och Microsoft 365 direkt för snabbare synk och mer detaljer. Ett möte som syns två gånger larmar en gång."}
+    - {h: "Varje notis säger varför", p: "En svag rad på notisen berättar vad som gjorde att den dök upp, till exempel ”Du tackade ja, och mötet har gäster eller en videolänk” eller ”Din regel säger att den ska larma”."}
+    - {h: "Varning för mötet direkt efteråt", p: "Om ett annat möte börjar direkt efter det här slutar, säger notisen till och hur lång omställningstiden blir."}
+    - {h: "Håller tillbaka när du presenterar", p: "Delar du skärmen? Notisen väntar som ett litet banner tills du slutar, så ingen ser din kalender av misstag."}
+    - {h: "Engångspåminnelser", p: "Lägg till en påminnelse från menyn så tar den över skärmen som vilket möte som helst. Se och ta bort dem i Inställningar."}
+    - {h: "Nedräkning i menyraden", p: "Nästa möte och minuterna dit, alltid synligt, med dagens lista och en paus med ett klick."}
+    - {h: "Integritet i grunden", p: "Inget konto, inga servrar, ingen spårning. Dina händelser läses på din Mac och lämnar den aldrig."}
+    - {h: "Pausa när du behöver lugn", p: "Håll tillbaka notiser en stund från menyraden och fortsätt sedan där du slutade."}
+fair:
+  eyebrow: "Ett rättvist pris"
+  title: "$7.99, en gång. Det är allt."
+  lead: "Curtain Call gör en enkel sak, och det kostar inget att hålla igång, eftersom det inte finns några servrar. Så det finns ingen prenumeration, inga annonser och inga uppsäljningar. Prova gratis i 14 dagar, och provperioden debiterar dig aldrig. Gillar du appen betalar du $7.99 en gång, och då är den din."
+  points:
+    - {h: "Ingen prenumeration", p: "Programvara utan löpande kostnader ska inte ta betalt varje år."}
+    - {h: "Inga annonser, ingen spårning", p: "Varken nu eller senare. Din kalender lämnar aldrig din Mac."}
+    - {h: "Allt ingår", p: "Inga låsta funktioner och ingen ”pro”-nivå."}
+pricing:
+  title: "Ett pris, betalas en gång"
+  lead: "Prova gratis i 14 dagar. Betala sedan en gång och behåll appen, med alla kommande uppdateringar."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "en gång"
+  list:
+    - "14 dagar gratis att prova"
+    - "Ingen prenumeration, någonsin"
+    - "Inga annonser och ingen spårning"
+    - "Alla funktioner ingår"
+    - "Familjedelning ingår"
+  both: "Priset i andra valutor sätts av App Store."
+faq:
+  title: "Frågor"
+  items:
+    - q: "Vilka kalendrar fungerar Curtain Call med?"
+      a: "Alla kalendrar i macOS Kalender, vilket täcker iCloud, Google, Microsoft Exchange och 365, Yahoo, CalDAV och prenumererade kalendrar. Du kan också ansluta Google Kalender och Microsoft 365 eller Outlook.com direkt."
+    - q: "Vilka videotjänster kan den ansluta till?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex och många andra. När en händelse har fler än en länk öppnar Curtain Call den som ligger högst i ordningen du har valt."
+    - q: "Fungerar den över helskärmsappar och på alla bildskärmar?"
+      a: "Ja. Notisen täcker varje bildskärm, ovanpå helskärmsappar och på varje skrivbord. Du kan också låta den bara visas på bildskärmen där pekaren är."
+    - q: "Kommer den att få mig att ansluta till ett samtal av misstag?"
+      a: "Tangenter ignoreras den första sekunden efter att en notis visas, så en Retur du redan skrev kan inte ansluta dig till ett samtal."
+    - q: "Ser eller sparar den min kalender?"
+      a: "Curtain Call läser dina händelser på din Mac för att avgöra vad som ska larmas. Det finns inget konto och ingen server från oss, så din kalender når aldrig oss. Inställningar och larmhistorik är vanliga filer på din Mac. Se integritetspolicyn för detaljerna."
+    - q: "Är det en prenumeration?"
+      a: "Nej. Du betalar $7.99 en gång och behåller appen. Det finns inga servrar att betala för, så det finns inget att prenumerera på."
+    - q: "Finns det en gratisversion?"
+      a: "Nej, men du kan prova gratis i 14 dagar. Därefter är det ett engångsköp för $7.99 utan prenumeration, och Familjedelning ingår."
+    - q: "Vad krävs?"
+      a: "En Mac med macOS 15 eller senare. Appen frågar om tillstånd att läsa dina kalendrar första gången du öppnar den."
+    - q: "Lyssnar den på min mikrofon?"
+      a: "Nej. För att veta att du är i ett samtal frågar den bara macOS om någon app använder mikrofonen. Den spelar aldrig in och hör aldrig något."
+footer:
+  by: "Gjord av"
+  more: "Mer från William Warby"
+  privacy: "Integritetspolicy"
+  support: "Support"
+  rights: "Alla rättigheter förbehållna."
+  apple: "Mac, macOS och Mac App Store är varumärken som tillhör Apple Inc. Zoom, Google Meet, Microsoft Teams och Webex är varumärken som tillhör respektive ägare och används endast för att visa vad Curtain Call kan ansluta till."
+ui:
+  skip: "Hoppa till innehållet"
+  home_aria: "Curtain Calls startsida"
+  language: "Språk"
+  soon: "snart"
+  join: "Anslut"
+  snooze: "Skjut upp"
+  upcoming: "Kommande"
+  today: "Idag"
+  week: "Vecka"
+meta:
+  home_title: "Curtain Call: mötesnotiser för Mac"
+  home_desc: "Mac-app i menyraden som tar över skärmen precis innan viktiga möten, ansluter dig till samtalet med en tangent och håller sig tyst under fokuspass och helgdagar."
+  support_title: "Support för Curtain Call"
+  support_desc: "Få hjälp med Curtain Call, mötesnotisappen för Mac. Svar på vanliga frågor och ett formulär för att kontakta utvecklaren."
+  privacy_title: "Integritetspolicy · Curtain Call"
+  privacy_desc: "Så hanterar Curtain Call dina uppgifter. Din kalender läses på din Mac och skickas aldrig till oss. Inget konto och ingen spårning."
+  og_alt: "Curtain Calls helskärmsnotis för nästa möte"
+  app_desc: "En Mac-app i menyraden som tar över varje skärm precis innan de möten som betyder något och ansluter dig till samtalet med en tangenttryckning."
+aria:
+  demo: "Curtain Calls helskärmsnotis över Mac-skrivbordet: nedräkningen, mötets titel, en knapp för Gå med i Zoom, Skjut upp 1 min, Skjut upp 5 min och Stäng, med tangenterna som utlöser dem."
+  menu: "Curtain Calls fönster i menyraden: nästa notis, sedan en vecka med händelser där de som inte larmar är nedtonade med skälet."
+  banner: "Curtain Calls lilla banner som visas när du presenterar, med Anslut, Skjut upp och Stäng."
+support:
+  title: "Support"
+  lead: "Något fungerar inte, eller har du en idé att dela? Skicka ett meddelande så svarar jag via e-post."
+  name: "Ditt namn"
+  email: "Din e-post"
+  message: "Vad händer?"
+  files: "Skärmbilder eller loggar (valfritt)"
+  send: "Skicka meddelande"
+  sending: "Skickar…"
+  ok: "Tack, ditt meddelande är på väg. Jag svarar via e-post."
+  fail: "Det gick inte att skicka. Kontrollera dina uppgifter och försök igen."
+  quick: "Snabba svar"
+  items:
+    - q: "Inget larmar alls"
+      a: "Öppna menyn först: där står det om notiserna är pausade. Kontrollera sedan att kalendern som händelsen ligger i är påslagen i Inställningar, och att macOS får åtkomst till kalendern under Systeminställningar › Integritet och säkerhet › Kalender. Menyn visar varje händelses skäl att larma eller inte."
+    - q: "En händelse larmade trots att den inte borde"
+      a: "Högerklicka på den i menyn och välj att aldrig larma för den här händelsen eller den här serien. För att fånga en hel typ av händelser lägger du till en regel i Inställningar. Den visar vad den skulle ändra innan du sparar den."
+    - q: "Mina Google- eller Microsoft-kalendrar måste logga in igen"
+      a: "Öppna Inställningar, hitta kontot och logga in igen. Under tiden används kopian i macOS Kalender, så notiserna fortsätter att fungera."
+    - q: "Hur återställer jag mitt köp?"
+      a: "Välj Återställ köp i betalningsfönstret i Curtain Call. Det hittar allt som köpts med ditt Apple-konto, inklusive via Familjedelning."
+privacy:
+  title: "Integritetspolicy"
+  updated_label: "Senast uppdaterad"
+  updated: "18 december 2026"
+  body: |
+    Curtain Call är gjord av William Warby (”jag”, ”mig”). Den här policyn gäller Curtain Call-appen för Mac och den här webbplatsen. Kort sagt: din kalender stannar på din Mac, jag har inga servrar som tar emot den, och det finns varken konto eller spårning.
+
+    ## Vad appen gör med dina uppgifter
+
+    **Din kalender.** För att avgöra vilka möten som behöver en notis läser Curtain Call dina händelser (titlar, tider, platser, anteckningar, gästlistor och ditt svar, samt eventuell videolänk) från kalendrarna på din Mac, via Apples åtkomst till kalendern, som först frågar efter ditt tillstånd. Om du ansluter Google Kalender eller Microsoft 365 eller Outlook.com läser den samma slags skrivskyddade uppgifter direkt från Google eller Microsoft. All denna information behandlas på din Mac. Ingenting av det skickas till mig eller någon annan.
+
+    **Inloggningstoken.** När du ansluter ett Google- eller Microsoft-konto sparas inloggningstokenerna i din Macs Nyckelring. Curtain Call ser aldrig ditt lösenord. Du kan koppla bort ett konto i Inställningar, och det tar bort dess token.
+
+    **Inställningar och larmhistorik.** Dina val, regler och en logg över nyliga notiser sparas som vanliga filer i appens mapp på din Mac. De lämnar aldrig din Mac, och om du tar bort appens data tas de bort.
+
+    **Mikrofon.** För att märka när du är i ett samtal frågar Curtain Call bara macOS om någon app använder en mikrofon. Den spelar aldrig in, tar emot eller lyssnar på ljud, och den begär inte mikrofonbehörighet.
+
+    **Köp.** Köpet hanteras helt av Apple via App Store. Jag får inga betalningsuppgifter eller personuppgifter om köpare. Curtain Call frågar App Store bara om du äger appen, så att den vet om den ska larma.
+
+    **Analys och spårning.** Ingen. Curtain Call har ingen analys-, reklam- eller kraschrapporteringstjänst och inget kontosystem, och den bygger ingen profil av dig. Skulle det någon gång ändras uppdateras den här policyn först, och ändringen beskrivs i appens versionsanteckningar.
+
+    ## Google- och Microsoft-data
+
+    Om du ansluter ett Google-konto ber Curtain Call om skrivskyddad åtkomst till dina kalendrar (behörigheten `calendar.readonly`) och till din e-postadress, för att lista dina händelser och visa vilket konto de kommer från. Curtain Calls användning och överföring av information som tas emot från Google API:er till någon annan app följer [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), inklusive dess krav om begränsad användning: uppgifterna används bara för att ge dig notiser på din egen Mac, överförs inte till någon, används inte för reklam och läses inte av människor.
+
+    Om du ansluter ett Microsoft-konto ber Curtain Call om skrivskyddad åtkomst till din kalender och grundläggande profil via Microsoft Graph, med samma begränsningar.
+
+    Du kan när som helst återkalla åtkomsten på [sidan för tredjepartsåtkomst i ditt Google-konto](https://myaccount.google.com/permissions) eller under appbehörigheterna för ditt Microsoft-konto, och genom att ta bort kontot i Curtain Calls Inställningar.
+
+    ## Den här webbplatsen
+
+    Den här webbplatsen sätter inga cookies och använder inga analys- eller reklamspårare. Sidorna och teckensnitten levereras från webbplatsen själv. Liksom alla webbhotell kan dess värd (GitHub Pages) och DNS-leverantör (Cloudflare) föra vanliga serverloggar, till exempel IP-adresser, enligt sina egna policyer.
+
+    **Kontaktformulär.** Om du skickar ett meddelande från supportsidan används uppgifterna du skriver, eventuella bifogade filer och din e-postadress för att svara dig. De skyddas mot skräppost av Cloudflare Turnstile, levereras via e-post med Resend och läses i min brevlåda. Jag sparar supportmejl så länge de är användbara för att hjälpa dig och förbättra appen, och tar bort dem på begäran.
+
+    ## Vem jag delar uppgifter med
+
+    Ingen, utöver de tjänster ovan som hanterar det de behöver för sitt eget arbete (Apple för köp, Google och Microsoft för de konton du ansluter, och tjänsterna bakom kontaktformuläret för meddelanden du skickar). Jag säljer inte dina uppgifter och kommer aldrig att göra det.
+
+    ## Dina rättigheter
+
+    Du kan se, rätta eller be mig ta bort allt jag har om dig, vilket för de flesta bara är ett supportmejl, genom att använda [supportformuläret](/support/). Om du bor i Storbritannien eller EU har du också rätt att klaga till din dataskyddsmyndighet.
+
+    ## Barn
+
+    Curtain Call är ett arbetsverktyg och riktar sig inte till barn under 13 år.
+
+    ## Ändringar
+
+    Om den här policyn ändras visas den nya versionen här, med ett nytt datum överst.
+notfound:
+  title: "Den här sidan har lämnat scenen."
+  lead: "Vi kunde inte hitta det du letade efter."
+  back: "Tillbaka till scenen"

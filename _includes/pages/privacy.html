@@ -1,0 +1,6 @@
+{%- include t.html -%}
+<div class="page wrap narrow prose">
+  <h1>{{ t.privacy.title }}</h1>
+  <p>{{ t.privacy.updated_label }} {{ t.privacy.updated }}</p>
+  {{ t.privacy.body | markdownify }}
+</div>

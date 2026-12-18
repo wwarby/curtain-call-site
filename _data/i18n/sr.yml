@@ -1,0 +1,227 @@
+nav:
+  how: "Kako funkcioniše"
+  pricing: "Cena"
+  faq: "Česta pitanja"
+  support: "Podrška"
+cta:
+  soon: "Uskoro na Mac App Store-u"
+  store: "Preuzmite sa Mac App Store-a"
+  try: "Besplatno 14 dana, zatim $7.99 jednokratno"
+  requires: "Potreban je macOS 15 ili noviji"
+hero:
+  eyebrow: "Upozorenja o sastancima za Mac"
+  title: "Nikada ne propustite sastanak koji je važan."
+  lead: "Curtain Call preuzima ceo ekran neposredno pre važnih sastanaka i jednim tasterom vas uvodi u poziv. Blokovi za fokus, emitovanja na koja niste odgovorili i praznici ne smetaju vam."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex i još mnogi. Vaš kalendar ostaje na vašem Mac-u."
+demo:
+  menubar: "za 1 min"
+  clock: "čet 09:59"
+  starts: "Počinje za 42 sekunde"
+  title: "Nedeljno planiranje"
+  time: "10:00 – 10:30  ·  Posao"
+  join: "Pridruži se Zoom-u"
+  snooze1: "Odloži 1 min"
+  snooze5: "Odloži 5 min"
+  dismiss: "Odbaci"
+  hint: "Return za pridruživanje · Esc za odbacivanje · 1 ili 2 za odlaganje"
+  ignore: "Ne obaveštavaj me više o ovome…"
+  turnaround: "Zatim u 10:35: Usklađivanje dizajna, samo 5 min pauze"
+  why: "Prihvatili ste, a ima goste ili video vezu"
+banner:
+  starts: "Počinje za 1 minut"
+  title: "Nedeljno planiranje"
+  time: "10:00 – 10:30  ·  Posao"
+  note: "Prikazujete sadržaj, pa ostaje malo. Preuzima ceo ekran kada prestanete."
+menu:
+  next: {title: "Nedeljno planiranje", detail: "Sledeće upozorenje, za 4 minuta"}
+  synced: "Sinhronizovano 09:56"
+  days:
+    - day: "Danas"
+      items:
+        - {t: "Nedeljno planiranje", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Sastanak cele kompanije", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Niste odgovorili"}
+        - {t: "1:1 sa Samom", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Duboka koncentracija", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Vreme za fokus"}
+    - day: "Sutra"
+      items:
+        - {t: "Dan bez sastanaka", time: "Ceo dan", color: "#fb4c2f", off: true, rep: true, why: "Događaj za ceo dan"}
+        - {t: "Dnevni sastanak tima", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Sala 4B"}
+steps:
+  title: "Tri tastera sa svakog ekrana"
+  items:
+    - h: "Pojavljuje se iznad svega"
+      p: "Upozorenje preko celog ekrana prekriva svaki ekran, iznad aplikacija na celom ekranu i u svakom radnom prostoru, minut pre početka sastanka. Vi birate koliko unapred i koliko puta."
+    - h: "Jedan taster za pridruživanje"
+      p: "Pritisnite Return i otvoriće se prava aplikacija sa pravom vezom. Zoom, Meet, Teams, Webex i drugi se prepoznaju, a vi birate koja usluga ima prednost kada događaj ima dve veze."
+    - h: "Ili ga odložite"
+      p: "Odložite ga tasterom 1 ili 2 na minut ili pet. Odbacite ga tasterom Escape. Tasteri se zadržavaju manje od sekunde, pa Return koji ste već kucali nikada slučajno ne vodi na sastanak."
+why:
+  eyebrow: "Ono što je važno"
+  title: "Upozorenjima možete verovati jer vidite zašto"
+  lead: "Većina upozorenja o sastancima ili viče zbog svega ili promaši onaj koji vam je trebao. Curtain Call odlučuje za svaki događaj i prikazuje razloge u meniju, pa nikada ne morate da se pitate zašto se nešto pojavilo ili nije."
+  points:
+    - {h: "Odmah po instaliranju", p: "Ugrađeni filteri preskaču događaje za ceo dan i duge događaje, događaje koje ste odbili ili na koje niste odgovorili, slobodno vreme, fokus i odsustvo, kao i događaje na kojima ste sami bez video veze."}
+    - {h: "Promenite bilo koji događaj jednim klikom", p: "Desnim klikom na događaj birate da li da vas obavesti ili da ga ignoriše, ili cela serija. Vaš izbor važi iznad svega."}
+    - {h: "Pravila koja pokazuju svoje dejstvo", p: "Napišite pravilo prema naslovu, organizatoru, kalendaru, trajanju, dobu dana i drugom, i pre čuvanja pregledajte šta bi promenilo."}
+    - {h: "Predlaže, nikada ne uči tajno", p: "Ako tri puta odbacite istu seriju bez pridruživanja, Curtain Call nudi da prestane da vas obaveštava o njoj. Odluka je vaša."}
+call:
+  title: "Ostaje malo dok ste na pozivu ili prikazujete sadržaj"
+  lead: "Kada ste na pozivu ili delite ekran, upozorenje se smanjuje u mali baner u uglu, sa dugmadima Pridruži se, Odloži i Odbaci. Kada završite, ponovo preuzima ceo ekran. Curtain Call od macOS-a traži samo da li se koristi mikrofon i koji su prozori na ekranu. Nikada ne sluša i nikada ne snima vaš ekran."
+features:
+  title: "Malo, brzo i uljudno"
+  items:
+    - {h: "Svaki kalendar koji imate", p: "Sve iz aplikacije Kalendar na macOS-u (iCloud, Google, Exchange, CalDAV i pretplaćeni kalendari), ili direktno povežite Google i Microsoft 365 za brže usklađivanje i više detalja. Sastanak koji se pojavi dva puta bude prijavljen jednom."}
+    - {h: "Svako upozorenje kaže zašto", p: "Blag red na upozorenju kaže šta ga je izazvalo, na primer „Prihvatili ste, a ima goste ili video vezu“ ili „Vaše pravilo kaže da se obavesti“."}
+    - {h: "Upozorenje za uzastopne sastanke", p: "Ako drugi sastanak počinje odmah kada se ovaj završi, upozorenje vam kaže i koliko ćete imati vremena između."}
+    - {h: "Čeka dok prikazujete", p: "Delite ekran? Upozorenje čeka kao mali baner dok ne prestanete, pa niko ne vidi vaš kalendar iznenada."}
+    - {h: "Jednokratni podsetnici", p: "Dodajte podsetnik iz menija i on preuzima ekran kao svaki sastanak. Pregledajte ih i brišite u Podešavanjima."}
+    - {h: "Odbrojavanje u traci menija", p: "Sledeći sastanak i minuti do njega, uvek na vidiku, sa listom za danas i pauzom jednim klikom."}
+    - {h: "Privatnost je ugrađena", p: "Bez naloga, bez servera, bez praćenja. Događaje čita vaš Mac i nikada ih ne napuštaju."}
+    - {h: "Pauzirajte kada treba mir", p: "Zadržite upozorenja neko vreme iz trake menija, pa nastavite tamo gde ste stali."}
+fair:
+  eyebrow: "Pošteno cena"
+  title: "$7.99, jednokratno. To je sve."
+  lead: "Curtain Call radi jednu jednostavnu stvar, a održavanje ga ne košta ništa, jer nema servera. Zato nema pretplate, oglasa ni nagovaranja na skuplje. Isprobajte besplatno 14 dana, a proba vas nikada ne naplaćuje. Ako vam se svidi, platite $7.99 jednom i vaše je."
+  points:
+    - {h: "Bez pretplate", p: "Softver bez tekućih troškova ne bi trebalo da vas naplaćuje svake godine."}
+    - {h: "Bez oglasa, bez praćenja", p: "Ni sada, ni kasnije. Vaš kalendar nikada ne napušta vaš Mac."}
+    - {h: "Sve je uključeno", p: "Nema zaključanih funkcija ni „pro“ verzije."}
+pricing:
+  title: "Jedna cena, plaća se jednom"
+  lead: "Isprobajte besplatno 14 dana. Zatim platite jednom i zadržite, uz sva buduća ažuriranja."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "jednom"
+  list:
+    - "14 dana besplatne probe"
+    - "Bez pretplate, nikada"
+    - "Bez oglasa i praćenja"
+    - "Sve funkcije uključene"
+    - "Deljenje u porodici uključeno"
+  both: "Cenu u drugim valutama određuje App Store."
+faq:
+  title: "Pitanja"
+  items:
+    - q: "Sa kojim kalendarima radi Curtain Call?"
+      a: "Sa svakim kalendarom u aplikaciji Kalendar na macOS-u, što obuhvata iCloud, Google, Microsoft Exchange i 365, Yahoo, CalDAV i pretplaćene kalendare. Možete i direktno povezati Google Kalendar i Microsoft 365 ili Outlook.com."
+    - q: "Kojim video servisima može da se pridruži?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex i mnogi drugi. Kada događaj ima više veza, Curtain Call otvara onu koja je najviša u redosledu koji ste podesili."
+    - q: "Da li radi preko aplikacija na celom ekranu i na svakom ekranu?"
+      a: "Da. Upozorenje prekriva svaki ekran, iznad aplikacija na celom ekranu i u svakom radnom prostoru. Možete i da se pojavljuje samo na ekranu na kojem je pokazivač."
+    - q: "Da li će me sprečiti da se slučajno pridružim pozivu?"
+      a: "Tasteri se ignorišu prve sekunde nakon što se upozorenje pojavi, pa Return koji ste već kucali ne može da vas uvede u poziv."
+    - q: "Da li vidi ili čuva moj kalendar?"
+      a: "Curtain Call čita vaše događaje na vašem Mac-u da bi odlučio o čemu da vas obavesti. Nema naloga i nema našeg servera, pa vaš kalendar nikada ne stiže do nas. Podešavanja i istorija upozorenja su obični fajlovi na vašem Mac-u. Detalje pronađite u politici privatnosti."
+    - q: "Da li je to pretplata?"
+      a: "Ne. Platite $7.99 jednom i zadržite. Nema servera za koje treba plaćati, pa nema čemu da se pretplatite."
+    - q: "Da li postoji besplatna verzija?"
+      a: "Ne, ali možete besplatno probati 14 dana. Posle toga je jednokratna kupovina za $7.99, bez pretplate, a Deljenje u porodici je uključeno."
+    - q: "Šta mu treba?"
+      a: "Mac sa macOS-om 15 ili novijim. Pri prvom otvaranju će tražiti dozvolu da čita vaše kalendare."
+    - q: "Da li sluša moj mikrofon?"
+      a: "Ne. Da bi znao da ste na pozivu, od macOS-a traži samo da li neka aplikacija koristi mikrofon. Nikada ništa ne snima niti čuje."
+footer:
+  by: "Napravio"
+  more: "Još od Williama Warbyja"
+  privacy: "Politika privatnosti"
+  support: "Podrška"
+  rights: "Sva prava zadržana."
+  apple: "Mac, macOS i Mac App Store su žigovi kompanije Apple Inc. Zoom, Google Meet, Microsoft Teams i Webex su žigovi njihovih vlasnika, koriste se samo da se kaže čemu se Curtain Call može pridružiti."
+ui:
+  skip: "Preskoči na sadržaj"
+  home_aria: "Početna stranica Curtain Call"
+  language: "Jezik"
+  soon: "uskoro"
+  join: "Pridruži se"
+  snooze: "Odloži"
+  upcoming: "Predstojeći"
+  today: "Danas"
+  week: "Nedelja"
+meta:
+  home_title: "Curtain Call: upozorenja o sastancima za Mac"
+  home_desc: "Aplikacija u traci menija za Mac koja preuzima ceo ekran pred važne sastanke, pridružuje vas pozivu jednim tasterom i ostaje tiha za fokus, praznike i emitovanja."
+  support_title: "Podrška za Curtain Call"
+  support_desc: "Potražite pomoć za Curtain Call, aplikaciju za upozorenja o sastancima na Mac-u. Odgovori na česta pitanja i obrazac za kontakt sa programerom."
+  privacy_title: "Politika privatnosti · Curtain Call"
+  privacy_desc: "Kako Curtain Call postupa sa vašim podacima. Kalendar čita vaš Mac i nikada ga ne šalje nama. Bez naloga i bez praćenja."
+  og_alt: "Curtain Call preko celog ekrana prikazuje upozorenje za sledeći sastanak"
+  app_desc: "Aplikacija u traci menija za Mac koja preuzima ceo ekran pred važne sastanke i jednim tasterom vas pridružuje pozivu."
+aria:
+  demo: "Upozorenje Curtain Call preko celog ekrana na radnoj površini Mac-a: odbrojavanje, naslov sastanka, dugme Pridruži se Zoom-u, Odloži 1 min, Odloži 5 min i Odbaci, sa tasterima koji ih aktiviraju."
+  menu: "Prozor Curtain Call u traci menija: sledeće upozorenje, zatim nedelja događaja, gde su oni koji neće izazvati upozorenje sivi, uz razlog."
+  banner: "Mali baner Curtain Call koji se prikazuje dok prikazujete sadržaj, sa dugmadima Pridruži se, Odloži i Odbaci."
+support:
+  title: "Podrška"
+  lead: "Nešto ne radi, ili imate ideju za deljenje? Pošaljite poruku i odgovoriću imejlom."
+  name: "Vaše ime"
+  email: "Vaš imejl"
+  message: "Šta se dešava?"
+  files: "Snimci ekrana ili dnevnici (opciono)"
+  send: "Pošalji poruku"
+  sending: "Šalje se…"
+  ok: "Hvala, poruka je na putu. Odgovoriću imejlom."
+  fail: "Slanje nije uspelo. Proverite podatke i pokušajte ponovo."
+  quick: "Brzi odgovori"
+  items:
+    - q: "Ništa uopšte ne prikazuje upozorenje"
+      a: "Prvo otvorite meni: piše da li su upozorenja pauzirana. Zatim proverite da je kalendar na kojem je događaj uključen u Podešavanjima, i da je pristup aplikaciji Kalendar u macOS-u dozvoljen u Podešavanja sistema › Privatnost i bezbednost › Kalendari. Meni prikazuje razlog za svaki događaj zašto se obaveštava ili ne."
+    - q: "Događaj je prikazao upozorenje, a nije trebalo"
+      a: "Desnim klikom na njega u meniju izaberite da nikada ne obaveštava za ovaj događaj ili ovu seriju. Da obuhvatite celu vrstu događaja, dodajte pravilo u Podešavanjima. Pre čuvanja prikazuje šta bi promenilo."
+    - q: "Moj Google ili Microsoft kalendar traži ponovnu prijavu"
+      a: "Otvorite Podešavanja, pronađite nalog i ponovo se prijavite. U međuvremenu se koristi primerak iz aplikacije Kalendar na macOS-u, pa upozorenja i dalje rade."
+    - q: "Kako da vratim kupovinu?"
+      a: "Na ekranu Curtain Call-a sa ponudom izaberite Vrati kupovine. Pronalazi sve što je kupljeno vašim Apple nalogom, uključujući Deljenje u porodici."
+privacy:
+  title: "Politika privatnosti"
+  updated_label: "Poslednji put ažurirano"
+  updated: "18. decembra 2026."
+  body: |
+    Curtain Call je napravio William Warby („ja“, „mene“). Ova politika obuhvata aplikaciju Curtain Call za Mac i ovaj sajt. Ukratko: vaš kalendar ostaje na vašem Mac-u, nemam servere koji ga primaju, i nema naloga ni praćenja.
+
+    ## Šta aplikacija radi sa vašim podacima
+
+    **Vaš kalendar.** Da bi odlučio koji sastanci zahtevaju upozorenje, Curtain Call čita vaše događaje (naslove, vreme, lokacije, beleške, spiskove gostiju i vaš odgovor, kao i svaku video vezu) iz kalendara na vašem Mac-u, preko Apple-ovog pristupa kalendarima, koji najpre traži vašu dozvolu. Ako povežete Google Kalendar ili Microsoft 365 ili Outlook.com, isti takvi detalji samo za čitanje stižu direktno od Google-a ili Microsoft-a. Sve se obrađuje na vašem Mac-u. Ništa se ne šalje meni niti bilo kome drugom.
+
+    **Tokeni za prijavu.** Kada povežete Google ili Microsoft nalog, tokeni za prijavu čuvaju se u Privezku za ključeve vašeg Mac-a. Curtain Call nikada ne vidi vašu lozinku. Nalog možete odvojiti u Podešavanjima, a to briše njegove tokene.
+
+    **Podešavanja i istorija upozorenja.** Vaši izbori, pravila i zapis o nedavnim upozorenjima čuvaju se kao obični fajlovi u fascikli aplikacije na vašem Mac-u. Nikada ne napuštaju vaš Mac, a brisanje podataka aplikacije ih uklanja.
+
+    **Mikrofon.** Da bi prepoznao kada ste na pozivu, Curtain Call od macOS-a traži samo da li neka aplikacija koristi mikrofon. Nikada ne snima, ne prima niti sluša zvuk, i ne traži dozvolu za mikrofon.
+
+    **Kupovine.** Kupovinu u potpunosti obrađuje Apple preko App Store-a. Ja ne primam podatke o plaćanju niti lične podatke kupaca. Curtain Call od App Store-a traži samo da li ga posedujete, da bi znao da li da vas obaveštava.
+
+    **Analitika i praćenje.** Nema. Curtain Call nema analitiku, oglašavanje ni servis za izveštavanje o padovima, nema sistem naloga i ne pravi vaš profil. Ako se to ikada promeni, ova politika će se najpre ažurirati, a promena će biti opisana u beleškama o izdanju aplikacije.
+
+    ## Podaci Google-a i Microsoft-a
+
+    Ako povežete Google nalog, Curtain Call traži pristup kalendarima samo za čitanje (dozvola `calendar.readonly`) i vašu imejl adresu, da bi prikazao vaše događaje i pokazao sa kog naloga dolaze. Upotreba i prenos informacija koje Curtain Call dobija preko Google API-ja u bilo koju drugu aplikaciju usklađeni su sa [Pravilima o korisničkim podacima za Google API servise](https://developers.google.com/terms/api-services-user-data-policy), uključujući njegove zahteve ograničene upotrebe: podaci se koriste samo da bi vam pružili upozorenja na vašem Mac-u, ne prenose se nikome, ne koriste se za oglašavanje i ne čitaju ih ljudi.
+
+    Ako povežete Microsoft nalog, Curtain Call traži pristup kalendaru samo za čitanje i osnovnom profilu preko Microsoft Graph-a, uz ista ograničenja.
+
+    Pristup možete opozvati u bilo kom trenutku na [stranici za pristup trećih strana u vašem Google nalogu](https://myaccount.google.com/permissions) ili u dozvolama aplikacija vašeg Microsoft naloga, kao i uklanjanjem naloga u Podešavanjima Curtain Call-a.
+
+    ## Ovaj sajt
+
+    Ovaj sajt ne postavlja kolačiće i ne koristi analitiku niti oglasne pratioce. Stranice i fontovi služe se sa samog sajta. Kao i svaki veb hosting, njegov host (GitHub Pages) i DNS provajder (Cloudflare) mogu čuvati uobičajene zapise servera, kao što su IP adrese, prema sopstvenim pravilima.
+
+    **Kontakt forma.** Ako pošaljete poruku sa stranice za podršku, podaci koje unesete, svi fajlovi koje priložite i vaša imejl adresa koriste se da bi vam odgovorio. Štiti ih od neželjene pošte Cloudflare Turnstile, isporučuju se imejlom preko Resend-a i čitaju u mom poštanskom sandučetu. Imejlove za podršku čuvam dok su korisni za pomoć vama i za poboljšanje aplikacije, a brišem ih na zahtev.
+
+    ## Sa kim delim podatke
+
+    Ni sa kim, osim usluga navedenih iznad koje obrađuju ono što im je potrebno za njihov posao (Apple za kupovine; Google i Microsoft za naloge koje povežete; usluge kontakt forme za poruke koje pošaljete). Ne prodajem vaše podatke i nikada neću.
+
+    ## Vaša prava
+
+    Možete videti, ispraviti ili zatražiti da obrišem sve što čuvam o vama, što je za većinu ljudi samo imejl za podršku, koristeći [obrazac za podršku](/support/). Ako ste u Velikoj Britaniji ili EU, imate i pravo da se žalite nadležnom organu za zaštitu podataka.
+
+    ## Deca
+
+    Curtain Call je alat za rad i nije namenjen deci mlađoj od 13 godina.
+
+    ## Izmene
+
+    Ako se ova politika promeni, nova verzija će se pojaviti ovde, sa novim datumom na vrhu.
+notfound:
+  title: "Ova stranica je otišla sa scene."
+  lead: "Nismo mogli da pronađemo ono što ste tražili."
+  back: "Nazad na scenu"

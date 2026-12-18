@@ -1,4 +1,4 @@
-{%- assign s = site.data.site -%}
+{%- include t.html -%}{%- assign s = site.data.site -%}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"{{ s.store_name }}","applicationCategory":"BusinessApplication","operatingSystem":"macOS 15 or later","inLanguage":"en","description":"A Mac menu bar app that takes over every screen just before the meetings that matter and joins the call with one keystroke.","url":"{{ '/' | absolute_url }}","image":"{{ '/assets/img/icon-512.png' | absolute_url }}","author":{"@type":"Person","name":"William Warby","url":"https://wwarby.com"},"offers":{"@type":"Offer","price":"8.00","priceCurrency":"USD","description":"Free 14-day trial, then a one-time purchase"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"{{ s.store_name }}","applicationCategory":"BusinessApplication","operatingSystem":"macOS 15 or later","inLanguage":"{{ L.hreflang }}","description":{{ t.meta.app_desc | jsonify }},"url":"{{ prefix | append: '/' | absolute_url }}","image":"{{ '/assets/img/icon-512.png' | absolute_url }}","author":{"@type":"Person","name":"William Warby","url":"https://wwarby.com"},"offers":{"@type":"Offer","price":"8.00","priceCurrency":"USD","description":"14-day free trial, then a one-time purchase"}}
 </script>

@@ -1,9 +1,9 @@
-{%- assign m = site.data.i18n.en.menu -%}
-<div class="pop" role="img" aria-label="Curtain Call's menu bar window: the next alert, then a week of events where those that won't alert are greyed out with the reason.">
+{%- include t.html -%}{%- assign m = t.menu -%}
+<div class="pop" role="img" aria-label="{{ t.aria.menu | escape }}">
   <div class="pop-in" aria-hidden="true">
     <div class="pop-bar"><span class="pop-name"><svg class="ic"><use href="#i-masks"/></svg>Curtain Call</span><span class="pop-tools"><svg class="ic"><use href="#i-plus"/></svg><svg class="ic"><use href="#i-pause"/></svg><svg class="ic"><use href="#i-gear"/></svg><svg class="ic"><use href="#i-power"/></svg></span></div>
-    <div class="pop-banner"><svg class="ic blue"><use href="#i-bell"/></svg><div><strong>{{ m.next.title }}</strong><span>{{ m.next.detail }}</span></div><span class="pop-btn">Join</span></div>
-    <div class="pop-head"><strong>Upcoming</strong><span class="seg"><i>Today</i><i class="on">Week</i></span></div>
+    <div class="pop-banner"><svg class="ic blue"><use href="#i-bell"/></svg><div><strong>{{ m.next.title }}</strong><span>{{ m.next.detail }}</span></div><span class="pop-btn">{{ t.ui.join }}</span></div>
+    <div class="pop-head"><strong>{{ t.ui.upcoming }}</strong><span class="seg"><i>{{ t.ui.today }}</i><i class="on">{{ t.ui.week }}</i></span></div>
     {%- for g in m.days %}
     <div class="pop-day"><span>{{ g.day }}</span><hr></div>
     {%- for e in g.items %}

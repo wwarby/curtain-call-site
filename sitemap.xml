@@ -3,8 +3,12 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-{%- for p in site.pages %}{% if p.sitemap == false or p.noindex or p.name == 'sitemap.xml' or p.name == 'robots.txt' or p.name == '404.html' or p.layout == nil %}{% continue %}{% endif %}
-{%- assign u = p.url | replace: 'index.html', '' | absolute_url %}
-  <url><loc>{{ u }}</loc><xhtml:link rel="alternate" hreflang="en" href="{{ u }}"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ u }}"/><lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod></url>
+{%- for p in site.pages %}{% if p.base == nil or p.noindex %}{% continue %}{% endif %}
+{%- assign pl = site.data.languages | where: "code", p.lang | first %}
+{%- if pl.enabled != true %}{% continue %}{% endif %}
+{%- capture u %}{% if pl.slug != '' %}/{{ pl.slug }}{% endif %}/{{ p.base }}{% endcapture %}
+  <url><loc>{{ u | absolute_url }}</loc>
+{%- for l in site.data.languages %}{% if l.enabled %}{% capture a %}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ p.base }}{% endcapture %}<xhtml:link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ a | absolute_url }}"/>{% endif %}{% endfor %}
+{%- capture x %}/{{ p.base }}{% endcapture %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ x | absolute_url }}"/><lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod></url>
 {%- endfor %}
 </urlset>

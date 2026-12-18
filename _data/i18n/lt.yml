@@ -1,0 +1,227 @@
+nav:
+  how: "Kaip tai veikia"
+  pricing: "Kaina"
+  faq: "DUK"
+  support: "Pagalba"
+cta:
+  soon: "Netrukus Mac App Store parduotuvėje"
+  store: "Atsisiųsti Mac App Store parduotuvėje"
+  try: "Nemokamai 14 dienų, tada $7.99 vienkartinai"
+  requires: "Reikia macOS 15 ar naujesnės versijos"
+hero:
+  eyebrow: "Susitikimų pranešimai Mac kompiuteriui"
+  title: "Niekada nepraleiskite svarbaus susitikimo."
+  lead: "Curtain Call užpildo visą ekraną prieš svarbiausius susitikimus ir vienu klavišo paspaudimu įtraukia jus į skambutį. Fokusavimo laikas, visuotiniai susirinkimai, į kuriuos neatsakėte, ir šventės netrukdo."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex ir kiti. Jūsų kalendorius lieka jūsų Mac kompiuteryje."
+demo:
+  menubar: "po 1 min"
+  clock: "Kt. 9:59"
+  starts: "Prasidės po 42 sekundžių"
+  title: "Savaitės planavimas"
+  time: "10:00 – 10:30  ·  Darbas"
+  join: "Prisijungti prie Zoom"
+  snooze1: "Atidėti 1 min"
+  snooze5: "Atidėti 5 min"
+  dismiss: "Atmesti"
+  hint: "Return – prisijungti · Esc – atmesti · 1 arba 2 – atidėti"
+  ignore: "Daugiau nebepranešti apie tai…"
+  turnaround: "Tada 10:35: Dizaino sinchronizacija, tik 5 min. tarpas"
+  why: "Jūs patvirtinote, o jame yra dalyvių ar vaizdo nuoroda"
+banner:
+  starts: "Prasidės po 1 minutės"
+  title: "Savaitės planavimas"
+  time: "10:00 – 10:30  ·  Darbas"
+  note: "Jūs demonstruojate ekraną, todėl pranešimas lieka mažas. Jam sustojus, jis vėl užpildo visą ekraną."
+menu:
+  next: {title: "Savaitės planavimas", detail: "Kitas pranešimas po 4 minučių"}
+  synced: "Sinchronizuota 9:56"
+  days:
+    - day: "Šiandien"
+      items:
+        - {t: "Savaitės planavimas", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Visos įmonės susirinkimas", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Neatsakėte"}
+        - {t: "1:1 su Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Giluminis darbas", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Fokusavimo laikas"}
+    - day: "Rytoj"
+      items:
+        - {t: "Be susitikimų diena", time: "Visa diena", color: "#fb4c2f", off: true, rep: true, why: "Visadienis įvykis"}
+        - {t: "Komandos sinchronizacija", time: "9:30 – 9:45", color: "#4a86e8", join: true, rep: true, place: "Kambarys 4B"}
+steps:
+  title: "Trys klavišų paspaudimai iš bet kurio ekrano"
+  items:
+    - h: "Pasirodo virš visko"
+      p: "Likus minutei iki susitikimo pradžios, visą ekraną uždengiantis pranešimas užpildo visus ekranus, rodomas virš programų pilnu ekranu ir visose darbalaukio erdvėse. Jūs pasirenkate, kiek anksti ir kelis kartus."
+    - h: "Vienas klavišas prisijungia"
+      p: "Paspauskite Return, ir atsidarys tinkama programa su tinkama nuoroda. Zoom, Meet, Teams, Webex ir kiti atpažįstami, o jei renginys turi dvi nuorodas, nustatote, kuri paslauga laimi."
+    - h: "Arba atidėkite"
+      p: "Atidėkite paspausdami 1 arba 2 minutei ar penkioms. Atmeskite paspausdami Esc. Klavišai sulaikomi mažiau nei sekundę, todėl Return, kurį jau spaudėte, niekada netyčia neprijungs prie skambučio."
+why:
+  eyebrow: "Svarbiausia dalis"
+  title: "Pranešimais galite pasitikėti, nes matote kodėl"
+  lead: "Dauguma susitikimų pranešimų arba rėkia apie viską, arba praleidžia tą vieną, kurio reikėjo. Curtain Call sprendžia kiekvienam renginiui atskirai ir meniu parodo savo priežastis, todėl niekada nesistebėsite, kodėl kažkas pasirodė arba nepasirodė."
+  points:
+    - {h: "Veikia iš karto be nustatymų", p: "Numatytieji filtrai praleidžia visadienius ir ilgus renginius, renginius, kuriuos atsisakėte ar į kuriuos neatsakėte, laisvą laiką, fokusavimą ir nebuvimą darbe, taip pat renginius, kuriuose esate vienas ir nėra vaizdo nuorodos."}
+    - {h: "Bet kurį renginį pakeiskite vienu spustelėjimu", p: "Dešiniuoju pelės klavišu spustelėkite renginį, kad apie jį būtų pranešama arba jis būtų ignoruojamas, arba visą seriją. Jūsų pasirinkimas nugali viską kita."}
+    - {h: "Taisyklės, kurių poveikį matote", p: "Parašykite taisyklę pagal pavadinimą, organizatorių, kalendorių, trukmę, dienos laiką ir kt., ir prieš išsaugodami peržiūrėkite, ką ji pakeistų."}
+    - {h: "Siūlo, bet niekada tyliai nesimoko", p: "Jei tą pačią seriją tris kartus atmesite neprisijungę, Curtain Call pasiūlys nebepranešinėti apie ją. Sprendimas lieka jums."}
+call:
+  title: "Lieka mažas, kol esate skambutyje ar demonstruojate ekraną"
+  lead: "Kai esate skambutyje ar demonstruojate ekraną, pranešimas susitraukia į mažą juostelę kampe su mygtukais Prisijungti, Atidėti ir Atmesti. Baigę jis vėl užpildo ekraną. Curtain Call tik klausia macOS, ar kuris nors mikrofonas naudojamas, ir kurie langai rodomi ekrane. Ji niekada neklausosi ir neįrašo jūsų ekrano."
+features:
+  title: "Mažas, greitas ir tvarkingas"
+  items:
+    - {h: "Visi jūsų kalendoriai", p: "Viskas, kas yra macOS Kalendoriuje (iCloud, Google, Exchange, CalDAV ir prenumeruojami kalendoriai), arba prijunkite Google ir Microsoft 365 tiesiogiai, kad sinchronizacija būtų greitesnė ir detalesnė. Susitikimas, kuris rodomas du kartus, praneša tik vieną kartą."}
+    - {h: "Kiekvienas pranešimas paaiškina priežastį", p: "Silpna eilutė pranešime nurodo, kas jį sukėlė, pavyzdžiui: „Patvirtinote, ir jame yra dalyvių ar vaizdo nuoroda“ arba „Jūsų taisyklė nurodo pranešti“."}
+    - {h: "Įspėjimas apie kitą susitikimą", p: "Jei kitas susitikimas prasideda iš karto po šio pabaigos, pranešime nurodoma, kiek laiko turėsite pertraukai."}
+    - {h: "Sulaiko, kol demonstruojate", p: "Demonstruojate ekraną? Pranešimas lieka mažos juostelės pavidalu, kol nustosite, todėl niekas netikėtai nepamatys jūsų kalendoriaus."}
+    - {h: "Vienkartiniai priminimai", p: "Pridėkite priminimą iš meniu, ir jis užpildys ekraną kaip bet kuris susitikimas. Peržiūrėkite ir ištrinkite juos Nustatymuose."}
+    - {h: "Atgalinė skaičiuoklė meniu juostoje", p: "Artimiausias susitikimas ir likusios minutės visada matomi, kartu su šiandienos sąrašu ir vienu spustelėjimu įjungiama pauze."}
+    - {h: "Privatumas kuriant", p: "Jokios paskyros, jokių serverių, jokio sekimo. Jūsų renginiai nuskaitomi jūsų Mac kompiuteryje ir niekada jo nepalieka."}
+    - {h: "Pauzė, kai reikia tylos", p: "Sustabdykite pranešimus meniu juostoje kuriam laikui, o tada tęskite ten, kur baigėte."}
+fair:
+  eyebrow: "Sąžininga kaina"
+  title: "$7.99 vienkartinai. Ir viskas."
+  lead: "Curtain Call atlieka vieną paprastą dalyką, o jo išlaikymas nieko nekainuoja, nes serverių nėra. Todėl nėra prenumeratos, skelbimų ar papildomų pasiūlymų. Išbandykite nemokamai 14 dienų, o bandymo laikotarpis niekada nenuskaito pinigų. Jei jums patinka, sumokėkite $7.99 vienkartinai, ir ji taps jūsų."
+  points:
+    - {h: "Jokios prenumeratos", p: "Programinė įranga be išlaikymo išlaidų neturėtų kasmet imti mokesčio."}
+    - {h: "Jokių skelbimų, jokio sekimo", p: "Nei dabar, nei vėliau. Jūsų kalendorius niekada nepalieka jūsų Mac kompiuterio."}
+    - {h: "Viskas įtraukta", p: "Jokių užrakintų funkcijų ir jokio „pro“ lygio."}
+pricing:
+  title: "Viena kaina, mokama vieną kartą"
+  lead: "Išbandykite nemokamai 14 dienų. Tada sumokėkite vieną kartą ir pasilikite su visais būsimais atnaujinimais."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "vienkartinai"
+  list:
+    - "14 dienų nemokamai išbandyti"
+    - "Jokios prenumeratos, niekada"
+    - "Jokių skelbimų ir jokio sekimo"
+    - "Visos funkcijos įtrauktos"
+    - "Šeimos bendrinimas įtrauktas"
+  both: "Kainą kitomis valiutomis nustato App Store."
+faq:
+  title: "Klausimai"
+  items:
+    - q: "Su kokiais kalendoriais veikia Curtain Call?"
+      a: "Su bet kuriuo macOS Kalendoriaus kalendoriumi: iCloud, Google, Microsoft Exchange ir 365, Yahoo, CalDAV ir prenumeruojamais kalendoriais. Taip pat galite prijungti Google Calendar ir Microsoft 365 arba Outlook.com tiesiogiai."
+    - q: "Į kokias vaizdo paslaugas ji gali prisijungti?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex ir daugelį kitų. Kai renginys turi daugiau nei vieną nuorodą, Curtain Call atidaro aukščiausiai jūsų nustatytoje eilėje esančią."
+    - q: "Ar veikia virš programų pilnu ekranu ir visuose ekranuose?"
+      a: "Taip. Pranešimas uždengia visus ekranus, rodomas virš programų pilnu ekranu ir visose darbalaukio erdvėse. Galite nustatyti, kad jis rodytųsi tik ekrane, kuriame yra pelės žymeklis."
+    - q: "Ar ji neleis man netyčia prisijungti prie skambučio?"
+      a: "Klavišai ignoruojami pirmą sekundę po pranešimo pasirodymo, todėl Return, kurį jau spaudėte, negali prijungti prie skambučio."
+    - q: "Ar ji mato arba saugo mano kalendorių?"
+      a: "Curtain Call nuskaito jūsų renginius jūsų Mac kompiuteryje, kad nuspręstų, dėl ko pranešti. Paskyros ir mūsų serverio nėra, todėl jūsų kalendorius niekada nepasiekia mūsų. Nustatymai ir pranešimų istorija yra paprasti failai jūsų Mac kompiuteryje. Išsamiau žr. privatumo politiką."
+    - q: "Ar tai prenumerata?"
+      a: "Ne. Sumokate $7.99 vienkartinai ir ji lieka jūsų. Serverių nėra, todėl nėra ir ko prenumeruoti."
+    - q: "Ar yra nemokama versija?"
+      a: "Ne, bet ją galima išbandyti nemokamai 14 dienų. Po to tai vienkartinis $7.99 pirkinys be prenumeratos, o Šeimos bendrinimas įtrauktas."
+    - q: "Ko reikia?"
+      a: "Mac kompiuterio su macOS 15 ar naujesne versija. Pirmą kartą atidarius, programa paprašys leidimo skaityti jūsų kalendorius."
+    - q: "Ar ji klausosi mano mikrofono?"
+      a: "Ne. Kad žinotų, jog esate skambutyje, ji klausia macOS tik, ar kuri nors programa naudoja mikrofoną. Ji niekada nieko neįrašo ir negirdi."
+footer:
+  by: "Sukūrė"
+  more: "Daugiau nuo William Warby"
+  privacy: "Privatumo politika"
+  support: "Pagalba"
+  rights: "Visos teisės saugomos."
+  apple: "Mac, macOS ir Mac App Store yra Apple Inc. prekių ženklai. Zoom, Google Meet, Microsoft Teams ir Webex yra jų atitinkamų savininkų prekių ženklai, naudojami tik nurodyti, prie ko Curtain Call gali prisijungti."
+ui:
+  skip: "Pereiti prie turinio"
+  home_aria: "Curtain Call pagrindinis puslapis"
+  language: "Kalba"
+  soon: "netrukus"
+  join: "Prisijungti"
+  snooze: "Atidėti"
+  upcoming: "Artimiausi"
+  today: "Šiandien"
+  week: "Savaitė"
+meta:
+  home_title: "Curtain Call: susitikimų pranešimai Mac"
+  home_desc: "Mac meniu juostos programa, kuri prieš svarbius susitikimus užpildo visą ekraną, vienu klavišu prisijungia prie skambučio ir tyli per fokusavimo laiką bei šventes."
+  support_title: "Curtain Call pagalba"
+  support_desc: "Gaukite pagalbos su Curtain Call, Mac susitikimų pranešimų programa. Atsakymai į dažniausius klausimus ir forma susisiekti su kūrėju."
+  privacy_title: "Privatumo politika · Curtain Call"
+  privacy_desc: "Kaip Curtain Call tvarko jūsų duomenis. Kalendorius nuskaitomas jūsų Mac kompiuteryje ir niekada neperduodamas mums. Jokios paskyros ir jokio sekimo."
+  og_alt: "Curtain Call pilno ekrano pranešimas apie artimiausią susitikimą"
+  app_desc: "Mac meniu juostos programa, kuri prieš svarbius susitikimus užpildo visą ekraną ir vienu klavišu prisijungia prie skambučio."
+aria:
+  demo: "Curtain Call pilno ekrano pranešimas virš Mac darbalaukio: atgalinė skaičiuoklė, susitikimo pavadinimas, mygtukas Prisijungti prie Zoom, Atidėti 1 min, Atidėti 5 min ir Atmesti, kartu su klavišais, kurie juos suaktyvina."
+  menu: "Curtain Call meniu juostos langas: artimiausias pranešimas, o po jo savaitės renginiai. Tie, kurių nebus pranešta, pažymėti pilkai, su priežastimi."
+  banner: "Curtain Call mažoji juostelė, rodoma demonstruojant ekraną, su mygtukais Prisijungti, Atidėti ir Atmesti."
+support:
+  title: "Pagalba"
+  lead: "Kažkas neveikia arba turite idėją, kuria norite pasidalyti? Parašykite žinutę, ir atsakysiu el. paštu."
+  name: "Jūsų vardas"
+  email: "Jūsų el. paštas"
+  message: "Kas vyksta?"
+  files: "Ekrano nuotraukos arba žurnalai (neprivaloma)"
+  send: "Siųsti žinutę"
+  sending: "Siunčiama…"
+  ok: "Ačiū, jūsų žinutė jau pakeliui. Atsakysiu el. paštu."
+  fail: "Nepavyko išsiųsti. Patikrinkite duomenis ir bandykite dar kartą."
+  quick: "Greiti atsakymai"
+  items:
+    - q: "Nieko nepraneša"
+      a: "Pirmiausia atidarykite meniu: jame nurodoma, ar pranešimai pristabdyti. Tada patikrinkite, ar renginio kalendorius įjungtas Nustatymuose, ir ar Sistemos nustatymai › Privatumas ir sauga › Kalendoriai leidžia prieigą prie macOS Kalendoriaus. Meniu kiekvieno renginio priežastis rodo, kodėl apie jį pranešama arba ne."
+    - q: "Pranešė apie renginį, apie kurį neturėjo"
+      a: "Dešiniuoju pelės klavišu spustelėkite jį meniu ir pasirinkite niekada nepranešti apie šį renginį arba šią seriją. Norėdami praleisti visą tokio tipo renginių grupę, pridėkite taisyklę Nustatymuose. Prieš išsaugodami ji parodo, ką pakeistų."
+    - q: "Mano Google ar Microsoft kalendoriui reikia prisijungti iš naujo"
+      a: "Atidarykite Nustatymus, raskite paskyrą ir prisijunkite iš naujo. Tuo tarpu naudojama macOS Kalendoriaus kopija, todėl pranešimai toliau veikia."
+    - q: "Kaip atkurti pirkinį?"
+      a: "Curtain Call mokėjimo ekrane pasirinkite Atkurti pirkinius. Ji suranda viską, ką nusipirkote su Apple paskyra, įskaitant Šeimos bendrinimą."
+privacy:
+  title: "Privatumo politika"
+  updated_label: "Atnaujinta"
+  updated: "2026 m. gruodžio 18 d."
+  body: |
+    Curtain Call sukūrė William Warby („aš“). Ši politika taikoma Curtain Call Mac programai ir šiai svetainei. Trumpai tariant: jūsų kalendorius lieka jūsų Mac kompiuteryje, neturiu serverių, kurie jį gautų, ir nėra nei paskyros, nei sekimo.
+
+    ## Ką programa daro su jūsų duomenimis
+
+    **Jūsų kalendorius.** Kad nuspręstų, kuriems susitikimams reikia pranešimo, Curtain Call nuskaito jūsų renginius (pavadinimus, laiką, vietas, pastabas, dalyvių sąrašus, jūsų atsakymą ir vaizdo nuorodas) iš jūsų Mac kompiuteryje esančių kalendorių, per Apple kalendoriaus prieigą, kuri pirmiausia paprašo jūsų leidimo. Jei prijungiate Google Calendar arba Microsoft 365 ar Outlook.com, ji tokio paties pobūdžio tik skaitymui skirtus duomenis nuskaito tiesiogiai iš Google ar Microsoft. Visa tai apdorojama jūsų Mac kompiuteryje. Niekas iš to nesiunčiama nei man, nei kam nors kitam.
+
+    **Prisijungimo raktai.** Kai prijungiate Google ar Microsoft paskyrą, prisijungimo raktai laikomi jūsų Mac kompiuterio raktinėje. Curtain Call niekada nemato jūsų slaptažodžio. Paskyrą galite atjungti Nustatymuose, o tai ištrina jos raktus.
+
+    **Nustatymai ir pranešimų istorija.** Jūsų pasirinkimai, taisyklės ir naujausių pranešimų įrašas išsaugomi kaip paprasti failai programos aplanke jūsų Mac kompiuteryje. Jie niekada nepalieka jūsų Mac kompiuterio, o ištrynus programos duomenis, jie pašalinami.
+
+    **Mikrofonas.** Kad žinotų, kada esate skambutyje, Curtain Call tik klausia macOS, ar kuri nors programa naudoja mikrofoną. Ji niekada neįrašo, nepriima ir negirdi garso, ir neprašo mikrofono leidimo.
+
+    **Pirkiniai.** Pirkimą visiškai tvarko Apple per App Store. Aš negaunu mokėjimo duomenų ar jokios asmeninės informacijos apie pirkėjus. Curtain Call App Store klausia tik, ar jūs ją turite, kad žinotų, ar pranešti.
+
+    **Analitika ir sekimas.** Nėra. Curtain Call neturi analitikos, reklamos ar avarijų ataskaitų teikimo paslaugos ir paskyrų sistemos, ir nekuria jūsų profilio. Jei tai kada nors pasikeis, pirmiausia bus atnaujinta ši politika, o pakeitimas bus aprašytas programos išleidimo pastabose.
+
+    ## Google ir Microsoft duomenys
+
+    Jei prijungiate Google paskyrą, Curtain Call prašo tik skaitymo prieigos prie jūsų kalendorių (leidimas `calendar.readonly`) ir jūsų el. pašto adreso, kad išvardytų renginius ir parodytų, iš kurios paskyros jie atkeliavo. Curtain Call naudojimas ir informacijos, gautos iš Google API, perdavimas bet kuriai kitai programai atitinka [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), įskaitant jos Ribotojo naudojimo reikalavimus: duomenys naudojami tik pranešimams jums pateikti jūsų Mac kompiuteryje, neperduodami niekam, nenaudojami reklamai ir nepasiekiami žmonėms.
+
+    Jei prijungiate Microsoft paskyrą, Curtain Call prašo tik skaitymo prieigos prie jūsų kalendoriaus ir pagrindinės profilio informacijos per Microsoft Graph, su tais pačiais apribojimais.
+
+    Prieigą bet kada galite panaikinti [Google paskyros trečiųjų šalių prieigos puslapyje](https://myaccount.google.com/permissions) arba Microsoft paskyros programų leidimuose, o taip pat pašalindami paskyrą Curtain Call Nustatymuose.
+
+    ## Ši svetainė
+
+    Ši svetainė nenaudoja slapukų ir nenaudoja analitikos ar reklamos sekimo priemonių. Puslapiai ir šriftai teikiami iš pačios svetainės. Kaip ir bet kuri prieglobos paslauga, jos prieglobos teikėjas (GitHub Pages) ir DNS teikėjas (Cloudflare) gali pagal savo politikas saugoti įprastus serverio žurnalus, pavyzdžiui, IP adresus.
+
+    **Kontaktų forma.** Jei siunčiate žinutę iš pagalbos puslapio, jūsų įvesti duomenys, prikabinti failai ir el. pašto adresas naudojami, kad jums atsakyčiau. Nuo šlamšto juos saugo Cloudflare Turnstile, siunčia el. paštu Resend, o skaito mano pašte. Pagalbos laiškus saugau tol, kol jie naudingi jums padedant ir programai tobulinti, o ištrinu pagal prašymą.
+
+    ## Su kuo dalinuosi duomenimis
+
+    Su niekuo, išskyrus aukščiau nurodytas paslaugas, kurios tvarko tai, ko reikia jų darbui (Apple pirkimams; Google ir Microsoft prijungtoms paskyroms; kontaktų formos paslaugoms už jūsų siunčiamas žinutes). Jūsų duomenų nepardavinėju ir niekada nepardavinėsiu.
+
+    ## Jūsų teisės
+
+    Galite pamatyti, ištaisyti ar paprašyti ištrinti bet ką, ką apie jus laikau, o daugeliui žmonių tai tik pagalbos laiškas, naudodami [pagalbos formą](/support/). Jei gyvenate Jungtinėje Karalystėje ar ES, taip pat turite teisę skųstis savo duomenų apsaugos institucijai.
+
+    ## Vaikai
+
+    Curtain Call yra darbo įrankis ir nėra skirtas vaikams iki 13 metų.
+
+    ## Pakeitimai
+
+    Jei ši politika pasikeis, nauja versija bus paskelbta čia, su nauja data viršuje.
+notfound:
+  title: "Šis puslapis nusilenkė ir išėjo."
+  lead: "Nepavyko rasti to, ko ieškojote."
+  back: "Grįžti į sceną"

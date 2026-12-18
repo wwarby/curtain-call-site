@@ -1,0 +1,19 @@
+{%- include t.html -%}
+<section class="page wrap narrow">
+  <h1>{{ t.support.title }}</h1>
+  <p class="lead">{{ t.support.lead }}</p>
+  <form id="contact" class="form" method="post" action="{{ site.data.site.api }}/contact" enctype="multipart/form-data" data-sitekey="{{ site.data.site.turnstile_sitekey }}" data-sending="{{ t.support.sending | escape }}" data-ok="{{ t.support.ok | escape }}" data-fail="{{ t.support.fail | escape }}">
+    <label>{{ t.support.name }}<input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>{{ t.support.email }}<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+    <label>{{ t.support.message }}<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+    <label>{{ t.support.files }}<input name="files" type="file" multiple accept="image/*,video/*,.pdf,.txt,.log,.zip"></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="cf-turnstile" data-appearance="interaction-only"></div>
+    <button class="btn btn-primary" type="submit">{{ t.support.send }}</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+  <h2>{{ t.support.quick }}</h2>
+  {%- for i in t.support.items %}
+  <details><summary>{{ i.q }}</summary><p>{{ i.a }}</p></details>
+  {%- endfor %}
+</section>

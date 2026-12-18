@@ -1,0 +1,227 @@
+nav:
+  how: "Cara kerjanya"
+  pricing: "Harga"
+  faq: "FAQ"
+  support: "Dukungan"
+cta:
+  soon: "Segera hadir di Mac App Store"
+  store: "Unduh di Mac App Store"
+  try: "Gratis 14 hari, lalu $7.99 sekali bayar"
+  requires: "Memerlukan macOS 15 atau yang lebih baru"
+hero:
+  eyebrow: "Peringatan rapat untuk Mac"
+  title: "Jangan lewatkan rapat yang penting."
+  lead: "Curtain Call menguasai setiap layar tepat sebelum rapat yang penting, lalu membawa Anda ke dalam panggilan dengan satu tombol. Blok fokus, siaran yang tidak pernah Anda balas, dan hari libur tidak akan mengganggu Anda."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex, dan lainnya. Kalender Anda tetap di Mac Anda."
+demo:
+  menubar: "dalam 1 mnt"
+  clock: "Kam 09.59"
+  starts: "Mulai dalam 42 detik"
+  title: "Perencanaan mingguan"
+  time: "10.00 – 10.30  ·  Pekerjaan"
+  join: "Gabung Zoom"
+  snooze1: "Tunda 1 mnt"
+  snooze5: "Tunda 5 mnt"
+  dismiss: "Tutup"
+  hint: "Return untuk bergabung · Esc untuk menutup · 1 atau 2 untuk menunda"
+  ignore: "Jangan beri tahu saya tentang ini lagi…"
+  turnaround: "Lalu pukul 10.35: Sinkronisasi desain, jeda hanya 5 mnt"
+  why: "Anda menerima, dan ada tamu atau tautan video"
+banner:
+  starts: "Mulai dalam 1 menit"
+  title: "Perencanaan mingguan"
+  time: "10.00 – 10.30  ·  Pekerjaan"
+  note: "Anda sedang presentasi, jadi ini tetap kecil. Peringatan akan memenuhi layar saat Anda berhenti."
+menu:
+  next: {title: "Perencanaan mingguan", detail: "Peringatan berikutnya, dalam 4 menit"}
+  synced: "Disinkronkan 09.56"
+  days:
+    - day: "Hari ini"
+      items:
+        - {t: "Perencanaan mingguan", time: "10.00 – 10.30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Rapat seluruh staf", time: "11.00 – 11.45", color: "#a479e2", off: true, why: "Anda belum merespons"}
+        - {t: "1:1 dengan Sam", time: "14.30 – 15.00", color: "#16a765", join: true, rep: true}
+        - {t: "Fokus mendalam", time: "15.00 – 17.00", color: "#4a86e8", off: true, why: "Waktu fokus"}
+    - day: "Besok"
+      items:
+        - {t: "Hari Tanpa Rapat", time: "Sehari penuh", color: "#fb4c2f", off: true, rep: true, why: "Acara sehari penuh"}
+        - {t: "Stand-up tim", time: "09.30 – 09.45", color: "#4a86e8", join: true, rep: true, place: "Ruang 4B"}
+steps:
+  title: "Tiga tombol dari layar mana pun"
+  items:
+    - h: "Muncul di atas segalanya"
+      p: "Peringatan layar penuh menutupi setiap layar, di atas aplikasi layar penuh dan setiap Space, satu menit sebelum rapat dimulai. Anda memilih berapa lama lebih awal dan berapa kali."
+    - h: "Satu tombol untuk bergabung"
+      p: "Tekan Return dan aplikasi yang tepat terbuka dengan tautan yang tepat. Zoom, Meet, Teams, Webex, dan lainnya dikenali, dan Anda menentukan layanan mana yang didahulukan saat sebuah acara memiliki dua tautan."
+    - h: "Atau tunda"
+      p: "Tunda dengan 1 atau 2 selama satu atau lima menit. Tutup dengan Escape. Tombol ditahan selama kurang dari satu detik, sehingga Return yang sudah Anda ketik tidak pernah bergabung ke panggilan secara tidak sengaja."
+why:
+  eyebrow: "Bagian yang penting"
+  title: "Peringatan yang bisa dipercaya, karena Anda bisa melihat alasannya"
+  lead: "Kebanyakan peringatan rapat berteriak untuk semua hal, atau justru melewatkan yang Anda butuhkan. Curtain Call memutuskan untuk setiap acara, dan menunjukkan alasannya di menu, jadi Anda tidak pernah bertanya-tanya mengapa sesuatu muncul atau tidak."
+  points:
+    - {h: "Langsung siap pakai", p: "Filter bawaan melewati acara sehari penuh dan yang panjang, acara yang Anda tolak atau belum Anda jawab, waktu luang, fokus dan di luar kantor, serta acara sendirian tanpa tautan video."}
+    - {h: "Ubah acara apa pun dalam satu klik", p: "Klik kanan acara untuk memberi peringatan atau mengabaikannya, atau seluruh seri. Pilihan Anda mengalahkan semua yang lain."}
+    - {h: "Aturan yang memperlihatkan efeknya", p: "Tulis aturan berdasarkan judul, penyelenggara, kalender, durasi, waktu dalam sehari, dan lainnya, lalu pratinjau apa yang akan diubahnya sebelum Anda menyimpan."}
+    - {h: "Menyarankan, tidak pernah belajar diam-diam", p: "Tutup seri yang sama tiga kali tanpa bergabung, dan Curtain Call menawarkan untuk berhenti memberi peringatan untuknya. Keputusan ada di tangan Anda."}
+call:
+  title: "Tetap kecil saat Anda sedang dalam panggilan atau presentasi"
+  lead: "Saat Anda sedang dalam panggilan, atau membagikan layar, peringatan mengecil menjadi spanduk kecil di sudut, dengan Gabung, Tunda, dan Tutup. Peringatan memenuhi layar saat Anda selesai. Curtain Call hanya bertanya kepada macOS apakah mikrofon sedang digunakan dan jendela mana yang tampil di layar. Ia tidak pernah mendengarkan dan tidak pernah merekam layar Anda."
+features:
+  title: "Kecil, cepat, dan sopan"
+  items:
+    - {h: "Setiap kalender yang Anda miliki", p: "Semua yang ada di Kalender macOS (iCloud, Google, Exchange, CalDAV, dan kalender berlangganan), atau hubungkan Google dan Microsoft 365 langsung untuk sinkronisasi lebih cepat dan detail lebih lengkap. Rapat yang muncul dua kali hanya memberi peringatan sekali."}
+    - {h: "Setiap peringatan menjelaskan alasannya", p: "Sebuah baris tipis di peringatan memberi tahu apa yang memunculkannya, seperti \"Anda menerima, dan ada tamu atau tautan video\" atau \"Aturan Anda meminta peringatan\"."}
+    - {h: "Peringatan jeda berikutnya", p: "Jika rapat lain dimulai tepat setelah rapat ini berakhir, peringatan akan memberi tahu Anda, beserta berapa lama jeda Anda nanti."}
+    - {h: "Menahan diri saat Anda presentasi", p: "Sedang membagikan layar? Peringatan menunggu sebagai spanduk kecil sampai Anda berhenti, jadi tidak ada yang melihat kalender Anda secara tiba-tiba."}
+    - {h: "Pengingat sekali jalan", p: "Tambahkan pengingat dari menu dan ia menguasai layar seperti rapat mana pun. Lihat dan hapus di Pengaturan."}
+    - {h: "Hitung mundur di bilah menu", p: "Rapat berikutnya dan berapa menit lagi menuju ke sana, selalu terlihat, dengan daftar hari ini dan jeda satu klik."}
+    - {h: "Pribadi sejak dirancang", p: "Tanpa akun, tanpa server, tanpa pelacakan. Acara Anda dibaca di Mac Anda dan tidak pernah meninggalkannya."}
+    - {h: "Jeda saat Anda butuh ketenangan", p: "Tahan peringatan selama beberapa waktu dari bilah menu, lalu lanjutkan dari tempat Anda berhenti."}
+fair:
+  eyebrow: "Harga yang wajar"
+  title: "$7.99, sekali bayar. Selesai."
+  lead: "Curtain Call melakukan satu hal sederhana, dan biaya operasionalnya nol karena tidak ada server. Jadi tidak ada langganan, tidak ada iklan, dan tidak ada tawaran tambahan. Coba gratis selama 14 hari, dan masa percobaan tidak pernah menagih Anda. Jika Anda suka, bayar $7.99 sekali dan aplikasi ini menjadi milik Anda."
+  points:
+    - {h: "Tanpa langganan", p: "Perangkat lunak tanpa biaya operasional tidak seharusnya menagih Anda setiap tahun."}
+    - {h: "Tanpa iklan, tanpa pelacakan", p: "Tidak sekarang, tidak nanti. Kalender Anda tidak pernah meninggalkan Mac Anda."}
+    - {h: "Semua sudah termasuk", p: "Tidak ada fitur terkunci dan tidak ada tingkat \"pro\"."}
+pricing:
+  title: "Satu harga, dibayar sekali"
+  lead: "Coba gratis selama 14 hari. Lalu bayar sekali dan miliki selamanya, dengan setiap pembaruan di masa depan."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "sekali"
+  list:
+    - "Gratis 14 hari untuk dicoba"
+    - "Tanpa langganan, selamanya"
+    - "Tanpa iklan dan tanpa pelacakan"
+    - "Semua fitur sudah termasuk"
+    - "Berbagi Keluarga sudah termasuk"
+  both: "Harga dalam mata uang lain ditetapkan oleh App Store."
+faq:
+  title: "Pertanyaan"
+  items:
+    - q: "Kalender mana yang bisa digunakan Curtain Call?"
+      a: "Kalender apa pun di Kalender macOS, yang mencakup iCloud, Google, Microsoft Exchange dan 365, Yahoo, CalDAV, dan kalender berlangganan. Anda juga bisa langsung menghubungkan Google Calendar dan Microsoft 365 atau Outlook.com."
+    - q: "Layanan video mana yang bisa diikuti?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex, dan banyak lainnya. Jika sebuah acara memiliki lebih dari satu tautan, Curtain Call membuka yang paling tinggi dalam urutan yang Anda atur."
+    - q: "Apakah berfungsi di atas aplikasi layar penuh dan di setiap layar?"
+      a: "Ya. Peringatan menutupi setiap layar, di atas aplikasi layar penuh dan di setiap Space. Anda juga bisa membuatnya hanya muncul di layar tempat kursor Anda berada."
+    - q: "Apakah ia akan membuat saya bergabung ke panggilan secara tidak sengaja?"
+      a: "Tombol diabaikan selama detik pertama setelah peringatan muncul, sehingga Return yang sudah Anda ketik tidak bisa menggabungkan Anda ke panggilan."
+    - q: "Apakah ia melihat atau menyimpan kalender saya?"
+      a: "Curtain Call membaca acara Anda di Mac untuk memutuskan peringatan apa yang perlu dibunyikan. Tidak ada akun dan tidak ada server milik kami, jadi kalender Anda tidak pernah sampai ke kami. Pengaturan dan riwayat peringatan berupa file biasa di Mac Anda. Lihat kebijakan privasi untuk detailnya."
+    - q: "Apakah ini langganan?"
+      a: "Bukan. Anda membayar $7.99 sekali dan memilikinya selamanya. Tidak ada server yang harus dibiayai, jadi tidak ada yang perlu berlangganan."
+    - q: "Apakah ada versi gratis?"
+      a: "Tidak, tetapi bisa dicoba gratis selama 14 hari. Setelah itu, pembelian sekali seharga $7.99 tanpa langganan, dan Berbagi Keluarga sudah termasuk."
+    - q: "Apa yang dibutuhkannya?"
+      a: "Mac dengan macOS 15 atau yang lebih baru. Aplikasi akan meminta izin untuk membaca kalender Anda saat pertama kali dibuka."
+    - q: "Apakah ia mendengarkan mikrofon saya?"
+      a: "Tidak. Untuk tahu bahwa Anda sedang dalam panggilan, ia hanya bertanya kepada macOS apakah ada aplikasi yang sedang menggunakan mikrofon. Ia tidak pernah merekam atau mendengar apa pun."
+footer:
+  by: "Dibuat oleh"
+  more: "Lainnya oleh William Warby"
+  privacy: "Kebijakan privasi"
+  support: "Dukungan"
+  rights: "Hak cipta dilindungi undang-undang."
+  apple: "Mac, macOS, dan Mac App Store adalah merek dagang Apple Inc. Zoom, Google Meet, Microsoft Teams, dan Webex adalah merek dagang pemiliknya masing-masing, digunakan hanya untuk menyebutkan apa yang bisa diikuti Curtain Call."
+ui:
+  skip: "Lewati ke konten"
+  home_aria: "Beranda Curtain Call"
+  language: "Bahasa"
+  soon: "segera"
+  join: "Gabung"
+  snooze: "Tunda"
+  upcoming: "Mendatang"
+  today: "Hari ini"
+  week: "Minggu"
+meta:
+  home_title: "Curtain Call: Peringatan Rapat untuk Mac"
+  home_desc: "Aplikasi bilah menu untuk Mac yang menguasai layar sebelum rapat penting dan membawa Anda ke panggilan dengan satu tombol. Tetap tenang saat fokus dan libur."
+  support_title: "Dukungan Curtain Call"
+  support_desc: "Dapatkan bantuan untuk Curtain Call, aplikasi peringatan rapat untuk Mac. Jawaban atas pertanyaan umum dan formulir untuk menghubungi pengembang."
+  privacy_title: "Kebijakan privasi · Curtain Call"
+  privacy_desc: "Cara Curtain Call menangani data Anda. Kalender Anda dibaca di Mac dan tidak pernah dikirim ke kami. Tanpa akun, tanpa pelacakan."
+  og_alt: "Peringatan layar penuh Curtain Call untuk rapat berikutnya"
+  app_desc: "Aplikasi bilah menu untuk Mac yang menguasai setiap layar tepat sebelum rapat penting dan bergabung ke panggilan dengan satu tombol."
+aria:
+  demo: "Peringatan layar penuh Curtain Call di atas desktop Mac: hitung mundur, judul rapat, tombol Gabung Zoom, Tunda 1 mnt, Tunda 5 mnt dan Tutup, dengan tombol keyboard yang memicunya."
+  menu: "Jendela bilah menu Curtain Call: peringatan berikutnya, lalu seminggu acara, di mana acara yang tidak akan memberi peringatan dibuat abu-abu beserta alasannya."
+  banner: "Spanduk kecil Curtain Call yang tampil saat Anda presentasi, dengan Gabung, Tunda, dan Tutup."
+support:
+  title: "Dukungan"
+  lead: "Ada yang tidak berfungsi, atau ada ide untuk dibagikan? Kirim pesan dan saya akan membalas lewat email."
+  name: "Nama Anda"
+  email: "Email Anda"
+  message: "Apa yang terjadi?"
+  files: "Tangkapan layar atau log (opsional)"
+  send: "Kirim pesan"
+  sending: "Mengirim…"
+  ok: "Terima kasih, pesan Anda sudah dalam perjalanan. Saya akan membalas lewat email."
+  fail: "Pesan tidak terkirim. Periksa kembali data Anda dan coba lagi."
+  quick: "Jawaban singkat"
+  items:
+    - q: "Tidak ada yang memberi peringatan sama sekali"
+      a: "Buka menu terlebih dahulu: menu akan menyatakan jika peringatan dijeda. Lalu pastikan kalender tempat acara berada diaktifkan di Pengaturan, dan akses Kalender macOS diizinkan di Pengaturan Sistem › Privasi & Keamanan › Kalender. Menu menampilkan alasan setiap acara memberi peringatan atau tidak."
+    - q: "Sebuah acara memberi peringatan padahal seharusnya tidak"
+      a: "Klik kanan acara di menu dan pilih jangan pernah beri peringatan untuk acara ini atau seri ini. Untuk menangkap seluruh jenis acara, tambahkan aturan di Pengaturan. Aturan menampilkan apa yang akan diubahnya sebelum Anda menyimpan."
+    - q: "Kalender Google atau Microsoft saya perlu masuk lagi"
+      a: "Buka Pengaturan, temukan akunnya, lalu masuk lagi. Sementara itu, salinan di Kalender macOS yang digunakan, sehingga peringatan tetap berfungsi."
+    - q: "Bagaimana cara memulihkan pembelian saya?"
+      a: "Di layar pembelian Curtain Call, pilih Pulihkan Pembelian. Aplikasi akan menemukan apa pun yang dibeli dengan Akun Apple Anda, termasuk Berbagi Keluarga."
+privacy:
+  title: "Kebijakan privasi"
+  updated_label: "Terakhir diperbarui"
+  updated: "18 Desember 2026"
+  body: |
+    Curtain Call dibuat oleh William Warby ("saya"). Kebijakan ini mencakup aplikasi Mac Curtain Call dan situs web ini. Ringkasnya: kalender Anda tetap di Mac Anda, saya tidak memiliki server yang menerimanya, dan tidak ada akun maupun pelacakan.
+
+    ## Apa yang dilakukan aplikasi dengan data Anda
+
+    **Kalender Anda.** Untuk memutuskan rapat mana yang perlu diberi peringatan, Curtain Call membaca acara Anda (judul, waktu, lokasi, catatan, daftar tamu dan respons Anda, serta tautan video apa pun) dari kalender di Mac Anda, melalui akses kalender Apple, yang meminta izin Anda terlebih dahulu. Jika Anda menghubungkan Google Calendar atau Microsoft 365 atau Outlook.com, aplikasi membaca detail jenis yang sama secara langsung dari Google atau Microsoft, hanya untuk dibaca. Semua ini diproses di Mac Anda. Tidak ada yang dikirim kepada saya atau siapa pun.
+
+    **Token masuk.** Saat Anda menghubungkan akun Google atau Microsoft, token masuk disimpan di Keychain Mac Anda. Curtain Call tidak pernah melihat kata sandi Anda. Anda dapat memutuskan akun di Pengaturan, dan tindakan itu menghapus tokennya.
+
+    **Pengaturan dan riwayat peringatan.** Pilihan, aturan, dan catatan peringatan terbaru Anda disimpan sebagai file biasa di folder aplikasi di Mac Anda. Semuanya tidak pernah meninggalkan Mac Anda, dan menghapus data aplikasi akan menghapusnya.
+
+    **Mikrofon.** Untuk tahu kapan Anda sedang dalam panggilan, Curtain Call hanya bertanya kepada macOS apakah ada aplikasi yang sedang menggunakan mikrofon. Ia tidak pernah merekam, menerima, atau mendengarkan audio, dan tidak meminta izin mikrofon.
+
+    **Pembelian.** Pembelian sepenuhnya ditangani oleh Apple melalui App Store. Saya tidak menerima rincian pembayaran atau informasi pribadi pembeli. Curtain Call hanya bertanya kepada App Store apakah Anda memilikinya, sehingga ia tahu apakah harus memberi peringatan.
+
+    **Analitik dan pelacakan.** Tidak ada. Curtain Call tidak memiliki layanan analitik, iklan, atau pelaporan crash, dan tidak memiliki sistem akun, serta tidak membuat profil tentang Anda. Jika itu berubah, kebijakan ini akan diperbarui lebih dulu dan perubahannya dijelaskan di catatan rilis aplikasi.
+
+    ## Data Google dan Microsoft
+
+    Jika Anda menghubungkan akun Google, Curtain Call meminta akses hanya-baca ke kalender Anda (izin `calendar.readonly`) dan alamat email Anda, untuk membaca acara Anda dan menampilkan dari akun mana acara itu berasal. Penggunaan dan pengiriman informasi yang diterima Curtain Call dari Google API ke aplikasi lain mematuhi [Kebijakan Data Pengguna Layanan API Google](https://developers.google.com/terms/api-services-user-data-policy), termasuk persyaratan Penggunaan Terbatas: data hanya digunakan untuk memberi peringatan kepada Anda di Mac Anda sendiri, tidak dikirim kepada siapa pun, tidak digunakan untuk iklan, dan tidak dibaca oleh manusia.
+
+    Jika Anda menghubungkan akun Microsoft, Curtain Call meminta akses hanya-baca ke kalender dan profil dasar Anda melalui Microsoft Graph, dengan batasan yang sama.
+
+    Anda dapat mencabut akses kapan saja di [halaman akses pihak ketiga akun Google Anda](https://myaccount.google.com/permissions) atau di izin aplikasi akun Microsoft Anda, serta dengan menghapus akun di Pengaturan Curtain Call.
+
+    ## Situs web ini
+
+    Situs web ini tidak menyimpan cookie dan tidak menggunakan pelacak analitik atau iklan. Halaman dan font disajikan dari situs itu sendiri. Seperti host web lainnya, host-nya (GitHub Pages) dan penyedia DNS-nya (Cloudflare) dapat menyimpan log server biasa seperti alamat IP, sesuai kebijakan mereka sendiri.
+
+    **Formulir kontak.** Jika Anda mengirim pesan dari halaman dukungan, rincian yang Anda ketik, berkas apa pun yang Anda lampirkan, dan alamat email Anda digunakan untuk membalas Anda. Pesan dilindungi dari spam oleh Cloudflare Turnstile, dikirim lewat email menggunakan Resend, dan dibaca di kotak masuk saya. Saya menyimpan email dukungan selama masih berguna untuk membantu Anda dan meningkatkan aplikasi, dan akan menghapusnya atas permintaan.
+
+    ## Dengan siapa saya membagikan data
+
+    Tidak ada, selain layanan di atas yang menangani apa yang mereka perlukan untuk pekerjaan mereka sendiri (Apple untuk pembelian; Google dan Microsoft untuk akun yang Anda hubungkan; layanan formulir kontak untuk pesan yang Anda kirim). Saya tidak menjual data Anda dan tidak akan pernah melakukannya.
+
+    ## Hak Anda
+
+    Anda dapat melihat, memperbaiki, atau meminta saya menghapus apa pun yang saya simpan tentang Anda, yang bagi kebanyakan orang hanya berupa email dukungan, dengan menggunakan [formulir dukungan](/support/). Jika Anda berada di Inggris atau UE, Anda juga berhak mengajukan keluhan kepada otoritas perlindungan data Anda.
+
+    ## Anak-anak
+
+    Curtain Call adalah alat kerja dan tidak ditujukan kepada anak di bawah 13 tahun.
+
+    ## Perubahan
+
+    Jika kebijakan ini berubah, versi baru akan muncul di sini dengan tanggal baru di bagian atas.
+notfound:
+  title: "Halaman ini sudah selesai tampil."
+  lead: "Kami tidak dapat menemukan yang Anda cari."
+  back: "Kembali ke panggung"

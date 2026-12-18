@@ -1,0 +1,227 @@
+nav:
+  how: "Cum funcționează"
+  pricing: "Prețuri"
+  faq: "Întrebări frecvente"
+  support: "Asistență"
+cta:
+  soon: "În curând în Mac App Store"
+  store: "Descarcă din Mac App Store"
+  try: "Gratuit 14 zile, apoi $7.99 o singură dată"
+  requires: "Necesită macOS 15 sau o versiune ulterioară"
+hero:
+  eyebrow: "Alerte pentru întâlniri pe Mac"
+  title: "Nu pierde niciodată întâlnirea care contează."
+  lead: "Curtain Call ocupă fiecare ecran chiar înainte de întâlnirile importante și te pune în apel cu o singură apăsare de tastă. Blocurile de concentrare, transmisiunile la care nu ai răspuns și zilele de sărbătoare rămân departe de tine."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex și altele. Calendarul tău rămâne pe Mac-ul tău."
+demo:
+  menubar: "peste 1 min"
+  clock: "Joi 09:59"
+  starts: "Începe peste 42 de secunde"
+  title: "Planificare săptămânală"
+  time: "10:00 – 10:30  ·  Lucru"
+  join: "Intră în Zoom"
+  snooze1: "Amână 1 min"
+  snooze5: "Amână 5 min"
+  dismiss: "Închide"
+  hint: "Return pentru a intra · Esc pentru a închide · 1 sau 2 pentru a amâna"
+  ignore: "Nu mă mai alerta despre asta…"
+  turnaround: "Apoi la 10:35: Sincronizare design, doar 5 minute până la următoarea"
+  why: "Ai acceptat, iar evenimentul are invitați sau un link video"
+banner:
+  starts: "Începe peste 1 minut"
+  title: "Planificare săptămânală"
+  time: "10:00 – 10:30  ·  Lucru"
+  note: "Prezentezi, așa că asta rămâne mic. Umple ecranul când te oprești."
+menu:
+  next: {title: "Planificare săptămânală", detail: "Următoarea alertă, peste 4 minute"}
+  synced: "Sincronizat la 09:56"
+  days:
+    - day: "Azi"
+      items:
+        - {t: "Planificare săptămânală", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Ședința generală a companiei", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Nu ai răspuns"}
+        - {t: "Discuție 1:1 cu Sam", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Concentrare profundă", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Timp de concentrare"}
+    - day: "Mâine"
+      items:
+        - {t: "Zi fără întâlniri", time: "Toată ziua", color: "#fb4c2f", off: true, rep: true, why: "Eveniment de toată ziua"}
+        - {t: "Stand-up de echipă", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Sala 4B"}
+steps:
+  title: "Trei apăsări de taste de pe orice ecran"
+  items:
+    - h: "Apare peste tot"
+      p: "O alertă pe tot ecranul acoperă fiecare afișaj, peste aplicațiile în ecran complet și peste fiecare Space, cu un minut înainte de începerea întâlnirii. Alegi cât de devreme și de câte ori."
+    - h: "O tastă te conectează"
+      p: "Apasă Return și se deschide aplicația potrivită, cu linkul potrivit. Zoom, Meet, Teams, Webex și altele sunt recunoscute, iar tu alegi ce serviciu câștigă atunci când un eveniment are două."
+    - h: "Sau amân-o"
+      p: "Amân-o cu 1 sau 2 pentru un minut sau cinci. Închide-o cu Escape. Tastele sunt reținute mai puțin de o secundă, astfel încât Return pe care îl tastai deja nu intră în apel din greșeală."
+why:
+  eyebrow: "Partea care contează"
+  title: "Alerte în care poți avea încredere, pentru că vezi motivul"
+  lead: "Majoritatea alertelor pentru întâlniri fie strigă la tot, fie ratează exact cea de care aveai nevoie. Curtain Call decide pentru fiecare eveniment și arată raționamentul în meniu, ca să nu te întrebi niciodată de ce ceva a apărut sau nu."
+  points:
+    - {h: "Gata de folosit din prima", p: "Filtrele integrate sar peste evenimentele de toată ziua și cele lungi, peste evenimentele la care ai refuzat sau nu ai răspuns, peste timpul liber, concentrare și absențele din birou, precum și peste evenimentele solo fără link video."}
+    - {h: "Schimbă orice eveniment dintr-un clic", p: "Fă clic dreapta pe un eveniment ca să-l alertezi sau să-l ignori, sau pe toată seria. Alegerea ta are prioritate față de orice altceva."}
+    - {h: "Reguli care arată efectul lor", p: "Scrie o regulă pe titlu, organizator, calendar, durată, oră din zi și multe altele și previzualizează ce ar schimba înainte de a salva."}
+    - {h: "Sugerează, nu învață în tăcere", p: "Închide aceeași serie de trei ori fără să intri în apel, iar Curtain Call îți propune să nu mai alerteze pentru ea. Decizia ta."}
+call:
+  title: "Rămâne mic cât timp ești în apel sau prezentezi"
+  lead: "Când ești într-un apel sau îți partajezi ecranul, alerta se micșorează într-un banner mic în colț, cu Intră, Amână și Închide. Umple ecranul când ai terminat. Curtain Call doar întreabă macOS dacă un microfon este folosit și ce ferestre sunt pe ecran. Nu ascultă niciodată și nu îți înregistrează ecranul."
+features:
+  title: "Mic, rapid și bine crescut"
+  items:
+    - {h: "Fiecare calendar pe care îl ai", p: "Tot ce există în Calendar din macOS (iCloud, Google, Exchange, CalDAV și calendarele la care ești abonat) sau conectează direct Google și Microsoft 365 pentru o sincronizare mai rapidă și mai multe detalii. O întâlnire care apare de două ori alertează o singură dată."}
+    - {h: "Fiecare alertă spune de ce", p: "O linie discretă pe alertă îți arată ce a determinat apariția ei, cum ar fi „Ai acceptat, iar evenimentul are invitați sau un link video” sau „Regula ta spune să alertezi”."}
+    - {h: "Avertisment pentru întâlniri consecutive", p: "Dacă o altă întâlnire începe imediat după ce se termină aceasta, alerta îți spune asta și cât timp de pauză vei avea."}
+    - {h: "Se oprește cât timp prezinți", p: "Îți partajezi ecranul? Alerta așteaptă sub formă de banner mic până când te oprești, ca nimeni să nu-ți vadă calendarul pe neașteptate."}
+    - {h: "Mementouri unice", p: "Adaugă un memento din meniu și acesta preia ecranul ca orice întâlnire. Vezi-le și șterge-le în Setări."}
+    - {h: "Numărătoare inversă în bara de meniu", p: "Următoarea întâlnire și minutele până la ea, mereu vizibile, cu lista de azi și o pauză dintr-un clic."}
+    - {h: "Privat prin design", p: "Fără cont, fără servere, fără urmărire. Evenimentele tale sunt citite pe Mac-ul tău și nu părăsesc niciodată acest dispozitiv."}
+    - {h: "Pauză când ai nevoie de liniște", p: "Ține alertele în pauză o vreme din bara de meniu, apoi reia de unde ai rămas."}
+fair:
+  eyebrow: "Un preț corect"
+  title: "$7.99, o singură dată. Atât."
+  lead: "Curtain Call face un lucru simplu, iar întreținerea nu costă nimic, pentru că nu există servere. Așadar, nu există abonament, reclame sau vânzări suplimentare. Încearcă gratuit timp de 14 zile, iar perioada de probă nu te taxează niciodată. Dacă îți place, plătești $7.99 o singură dată și aplicația este a ta."
+  points:
+    - {h: "Fără abonament", p: "Un software fără costuri de funcționare nu ar trebui să te taxeze în fiecare an."}
+    - {h: "Fără reclame, fără urmărire", p: "Nici acum, nici mai târziu. Calendarul tău nu părăsește niciodată Mac-ul."}
+    - {h: "Totul inclus", p: "Nicio funcție blocată și niciun nivel „pro”."}
+pricing:
+  title: "Un preț, plătit o singură dată"
+  lead: "Încearcă gratuit timp de 14 zile. Apoi plătești o singură dată și o păstrezi, cu toate actualizările viitoare."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "o singură dată"
+  list:
+    - "14 zile gratuite de încercare"
+    - "Fără abonament, niciodată"
+    - "Fără reclame și fără urmărire"
+    - "Toate funcțiile incluse"
+    - "Partajare în familie inclusă"
+  both: "Prețul în alte valute este stabilit de App Store."
+faq:
+  title: "Întrebări"
+  items:
+    - q: "Cu ce calendare funcționează Curtain Call?"
+      a: "Cu orice calendar din Calendar pe macOS, ceea ce include iCloud, Google, Microsoft Exchange și 365, Yahoo, CalDAV și calendarele la care ești abonat. Poți conecta și direct Google Calendar și Microsoft 365 sau Outlook.com."
+    - q: "La ce servicii video se poate conecta?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex și multe altele. Când un eveniment are mai multe linkuri, Curtain Call deschide cel care este cel mai sus în ordinea pe care ai stabilit-o."
+    - q: "Funcționează peste aplicațiile în ecran complet și pe fiecare afișaj?"
+      a: "Da. Alerta acoperă fiecare afișaj, deasupra aplicațiilor în ecran complet și pe fiecare Space. Poți, de asemenea, să faci ca alerta să apară doar pe afișajul unde se află cursorul."
+    - q: "Mă va opri să intru în apel din greșeală?"
+      a: "Tastele sunt ignorate în prima secundă după apariția unei alerte, așa că un Return pe care îl tastai deja nu poate intra într-un apel."
+    - q: "Vede sau stochează calendarul meu?"
+      a: "Curtain Call îți citește evenimentele pe Mac ca să decidă pentru ce să alerteze. Nu există cont și nici server al nostru, așa că din calendarul tău nu ajunge nimic la noi. Setările și istoricul alertelor sunt fișiere simple pe Mac-ul tău. Consultă politica de confidențialitate pentru detalii."
+    - q: "Este un abonament?"
+      a: "Nu. Plătești $7.99 o singură dată și o păstrezi. Nu există servere pe care să le plătești, deci nu ai la ce să te abonezi."
+    - q: "Există o versiune gratuită?"
+      a: "Nu, dar o poți încerca gratuit timp de 14 zile. După aceea, este o achiziție unică de $7.99, fără abonament, iar Partajarea în familie este inclusă."
+    - q: "Ce are nevoie aplicația?"
+      a: "Un Mac cu macOS 15 sau o versiune ulterioară. La prima deschidere îți va cere permisiunea de a-ți citi calendarele."
+    - q: "Ascultă microfonul meu?"
+      a: "Nu. Ca să știe că ești într-un apel, întreabă macOS doar dacă vreo aplicație folosește microfonul. Nu înregistrează și nu aude nimic niciodată."
+footer:
+  by: "Realizat de"
+  more: "Mai multe de William Warby"
+  privacy: "Politica de confidențialitate"
+  support: "Asistență"
+  rights: "Toate drepturile rezervate."
+  apple: "Mac, macOS și Mac App Store sunt mărci comerciale ale Apple Inc. Zoom, Google Meet, Microsoft Teams și Webex sunt mărci comerciale ale proprietarilor lor, folosite doar pentru a arăta ce poate intra Curtain Call."
+ui:
+  skip: "Sari la conținut"
+  home_aria: "Pagina principală Curtain Call"
+  language: "Limbă"
+  soon: "în curând"
+  join: "Intră"
+  snooze: "Amână"
+  upcoming: "Urmează"
+  today: "Azi"
+  week: "Săptămână"
+meta:
+  home_title: "Curtain Call: alerte pentru întâlniri pe Mac"
+  home_desc: "Aplicație pentru bara de meniu de pe Mac care ocupă ecranul înainte de întâlnirile importante și te conectează în apel dintr-o tastă. Tăcută în timpul concentrării."
+  support_title: "Asistență Curtain Call"
+  support_desc: "Primești ajutor cu Curtain Call, aplicația de alerte pentru întâlniri de pe Mac. Răspunsuri la întrebările frecvente și un formular pentru a contacta dezvoltatorul."
+  privacy_title: "Politica de confidențialitate · Curtain Call"
+  privacy_desc: "Cum gestionează Curtain Call datele tale. Calendarul tău este citit pe Mac și nu ne este trimis niciodată. Fără cont și fără urmărire."
+  og_alt: "Alerta pe tot ecranul a Curtain Call pentru următoarea întâlnire"
+  app_desc: "Aplicație pentru bara de meniu de pe Mac care ocupă fiecare ecran chiar înainte de întâlnirile importante și te conectează în apel cu o singură apăsare de tastă."
+aria:
+  demo: "Alerta pe tot ecranul a Curtain Call peste desktopul unui Mac: numărătoarea inversă, titlul întâlnirii, butonul Intră în Zoom, Amână 1 min, Amână 5 min și Închide, cu tastele care le declanșează."
+  menu: "Fereastra din bara de meniu a Curtain Call: următoarea alertă, apoi o săptămână de evenimente, unde cele care nu vor genera alertă sunt estompate, cu motivul."
+  banner: "Bannerul mic al Curtain Call, afișat cât timp prezinți, cu Intră, Amână și Închide."
+support:
+  title: "Asistență"
+  lead: "Ceva nu funcționează sau ai o idee de împărtășit? Trimite un mesaj și îți voi răspunde prin e-mail."
+  name: "Numele tău"
+  email: "E-mailul tău"
+  message: "Ce se întâmplă?"
+  files: "Capturi de ecran sau jurnale (opțional)"
+  send: "Trimite mesajul"
+  sending: "Se trimite…"
+  ok: "Mulțumesc, mesajul tău este pe drum. Îți voi răspunde prin e-mail."
+  fail: "Nu s-a trimis. Verifică datele și încearcă din nou."
+  quick: "Răspunsuri rapide"
+  items:
+    - q: "Nu alertează deloc"
+      a: "Deschide mai întâi meniul: arată dacă alertele sunt în pauză. Apoi verifică dacă este activat calendarul pe care se află evenimentul, în Setări, și dacă accesul la Calendar din macOS este permis în Setări sistem › Confidențialitate și securitate › Calendar. Meniul arată motivul pentru care fiecare eveniment alertează sau nu."
+    - q: "Un eveniment a alertat deși nu trebuia"
+      a: "Fă clic dreapta pe el în meniu și alege să nu mai alertezi pentru acest eveniment sau pentru această serie. Ca să prinzi un întreg tip de eveniment, adaugă o regulă în Setări. Aceasta arată ce ar schimba înainte de a o salva."
+    - q: "Calendarul meu Google sau Microsoft trebuie autentificat din nou"
+      a: "Deschide Setările, găsește contul și autentifică-te din nou. Între timp se folosește copia din Calendar din macOS, așa că alertele continuă să funcționeze."
+    - q: "Cum îmi restaurez achiziția?"
+      a: "Pe ecranul de plată al Curtain Call alege Restabilește achizițiile. Aplicația găsește tot ce a fost cumpărat cu Contul tău Apple, inclusiv prin Partajarea în familie."
+privacy:
+  title: "Politica de confidențialitate"
+  updated_label: "Ultima actualizare"
+  updated: "18 decembrie 2026"
+  body: |
+    Curtain Call este realizată de William Warby („eu”, „mie”). Această politică acoperă aplicația Curtain Call pentru Mac și acest site web. Pe scurt: calendarul tău rămâne pe Mac, nu am servere care să-l primească și nu există cont sau urmărire.
+
+    ## Ce face aplicația cu datele tale
+
+    **Calendarul tău.** Ca să decidă la ce întâlniri trebuie să alerteze, Curtain Call citește evenimentele tale (titluri, ore, locații, notițe, liste de invitați și răspunsul tău, precum și orice link video) din calendarele de pe Mac, prin accesul la calendar oferit de Apple, care îți cere mai întâi permisiunea. Dacă conectezi Google Calendar sau Microsoft 365 ori Outlook.com, citește același tip de detalii, doar în citire, direct de la Google sau Microsoft. Toate acestea sunt procesate pe Mac-ul tău. Nimic nu ajunge la mine sau la altcineva.
+
+    **Jetoane de autentificare.** Când conectezi un cont Google sau Microsoft, jetoanele de autentificare sunt păstrate în Breloc pe Mac. Curtain Call nu vede niciodată parola ta. Poți deconecta un cont din Setări, iar asta șterge jetoanele lui.
+
+    **Setări și istoricul alertelor.** Alegerile tale, regulile și un registru al alertelor recente sunt salvate ca fișiere simple în folderul aplicației de pe Mac. Nu părăsesc niciodată Mac-ul tău și sunt șterse odată cu datele aplicației.
+
+    **Microfon.** Ca să știe când ești într-un apel, Curtain Call întreabă macOS doar dacă vreo aplicație folosește un microfon. Nu înregistrează, nu primește și nu ascultă sunet și nu cere permisiunea pentru microfon.
+
+    **Achiziții.** Achiziția este gestionată integral de Apple prin App Store. Eu nu primesc detalii de plată sau informații personale despre cumpărători. Curtain Call întreabă App Store doar dacă deții aplicația, ca să știe dacă trebuie să alerteze.
+
+    **Analize și urmărire.** Niciuna. Curtain Call nu are servicii de analiză, publicitate sau raportare a erorilor și nici sistem de conturi și nu construiește un profil al tău. Dacă asta se va schimba vreodată, această politică va fi actualizată mai întâi, iar schimbarea va fi descrisă în notele de lansare ale aplicației.
+
+    ## Datele Google și Microsoft
+
+    Dacă conectezi un cont Google, Curtain Call cere acces doar în citire la calendarele tale (permisiunea `calendar.readonly`) și la adresa ta de e-mail, pentru a lista evenimentele și a arăta din ce cont provin. Modul în care Curtain Call folosește și transferă informațiile primite de la API-urile Google către orice altă aplicație respectă [Politica privind datele utilizatorilor pentru serviciile API Google](https://developers.google.com/terms/api-services-user-data-policy), inclusiv cerințele sale privind utilizarea limitată: datele sunt folosite doar ca să îți ofere alerte pe propriul Mac, nu sunt transferate nimănui, nu sunt folosite pentru publicitate și nu sunt citite de oameni.
+
+    Dacă conectezi un cont Microsoft, Curtain Call cere acces doar în citire la calendarul tău și la profilul de bază, prin Microsoft Graph, cu aceleași limite.
+
+    Poți revoca accesul oricând de pe [pagina de acces a terților a contului tău Google](https://myaccount.google.com/permissions) sau din permisiunile aplicațiilor din contul tău Microsoft, precum și prin eliminarea contului din Setările Curtain Call.
+
+    ## Acest site web
+
+    Acest site nu setează cookie-uri și nu folosește trackere de analiză sau publicitate. Paginile și fonturile sunt servite de pe site în sine. Ca orice gazdă web, gazda sa (GitHub Pages) și furnizorul de DNS (Cloudflare) pot păstra jurnale obișnuite ale serverului, precum adresele IP, conform propriilor politici.
+
+    **Formularul de contact.** Dacă trimiți un mesaj de pe pagina de asistență, detaliile pe care le scrii, fișierele atașate și adresa ta de e-mail sunt folosite ca să-ți răspund. Sunt protejate împotriva spamului de Cloudflare Turnstile, livrate prin e-mail cu Resend și citite în cutia mea poștală. Păstrez e-mailurile de asistență atâta timp cât sunt utile pentru a te ajuta și a îmbunătăți aplicația și le șterg la cerere.
+
+    ## Cu cine împărtășesc datele
+
+    Cu nimeni, în afara serviciilor de mai sus, care prelucrează ce au nevoie pentru propria lor activitate (Apple pentru achiziții; Google și Microsoft pentru conturile pe care le conectezi; serviciile formularului de contact pentru mesajele pe care le trimiți). Nu îmi vând datele și nu o voi face niciodată.
+
+    ## Drepturile tale
+
+    Poți vedea, corecta sau cere să șterg orice păstrez despre tine, ceea ce pentru majoritatea oamenilor înseamnă doar un e-mail de asistență, folosind [formularul de asistență](/support/). Dacă ești în Regatul Unit sau în UE, ai și dreptul de a depune o plângere la autoritatea ta pentru protecția datelor.
+
+    ## Copiii
+
+    Curtain Call este un instrument de lucru și nu se adresează copiilor sub 13 ani.
+
+    ## Modificări
+
+    Dacă această politică se schimbă, noua versiune va apărea aici, cu o dată nouă în partea de sus.
+notfound:
+  title: "Pagina a părăsit scena."
+  lead: "Nu am găsit ceea ce cauți."
+  back: "Înapoi pe scenă"

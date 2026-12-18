@@ -1,0 +1,227 @@
+nav:
+  how: "Ako to funguje"
+  pricing: "Cena"
+  faq: "Časté otázky"
+  support: "Podpora"
+cta:
+  soon: "Čoskoro v Mac App Store"
+  store: "Stiahnuť v Mac App Store"
+  try: "Zadarmo 14 dní, potom $7.99 raz"
+  requires: "Vyžaduje macOS 15 alebo novší"
+hero:
+  eyebrow: "Upozornenia na stretnutia pre Mac"
+  title: "Nikdy nezmeškajte stretnutie, na ktorom záleží."
+  lead: "Curtain Call prevezme celú obrazovku tesne pred dôležitými stretnutiami a jedným stlačením klávesu vás pripojí do hovoru. Bloky sústredenia, pozvánky, na ktoré ste neodpovedali, a sviatky vás nebudú rušiť."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex a ďalšie. Váš kalendár zostáva na vašom Macu."
+demo:
+  menubar: "o 1 min"
+  clock: "Št 9:59"
+  starts: "Začína o 42 sekúnd"
+  title: "Týždenné plánovanie"
+  time: "10:00 – 10:30  ·  Práca"
+  join: "Pripojiť sa k Zoom"
+  snooze1: "Odložiť 1 min"
+  snooze5: "Odložiť 5 min"
+  dismiss: "Zavrieť"
+  hint: "Return na pripojenie · Esc na zavretie · 1 alebo 2 na odloženie"
+  ignore: "Už ma na toto neupozorňovať…"
+  turnaround: "Potom o 10:35: Synchronizácia dizajnu, medzi nimi len 5 min"
+  why: "Prijali ste ju a má hostí alebo video odkaz"
+banner:
+  starts: "Začína o 1 minútu"
+  title: "Týždenné plánovanie"
+  time: "10:00 – 10:30  ·  Práca"
+  note: "Prezentujete, preto to zostáva malé. Keď prestanete, zaplní to obrazovku."
+menu:
+  next: {title: "Týždenné plánovanie", detail: "Ďalšie upozornenie o 4 minúty"}
+  synced: "Synchronizované 9:56"
+  days:
+    - day: "Dnes"
+      items:
+        - {t: "Týždenné plánovanie", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Celofiremné stretnutie", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Neodpovedali ste"}
+        - {t: "1:1 so Samom", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Hlboké sústredenie", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Čas na sústredenie"}
+    - day: "Zajtra"
+      items:
+        - {t: "Deň bez stretnutí", time: "Celý deň", color: "#fb4c2f", off: true, rep: true, why: "Celodenná udalosť"}
+        - {t: "Tímový stand-up", time: "9:30 – 9:45", color: "#4a86e8", join: true, rep: true, place: "Miestnosť 4B"}
+steps:
+  title: "Tri stlačenia klávesov z ktorejkoľvek obrazovky"
+  items:
+    - h: "Objaví sa nad všetkým"
+      p: "Celoobrazovkové upozornenie prekryje každý displej, aj nad aplikáciami na celú obrazovku a na každej ploche, minútu pred začiatkom stretnutia. Vy si zvolíte, ako skoro a koľkokrát."
+    - h: "Jedným klávesom sa pripojíte"
+      p: "Stlačte Return a otvorí sa správna aplikácia so správnym odkazom. Zoom, Meet, Teams, Webex a ďalšie sa rozpoznajú a vy nastavíte, ktorá služba má prednosť, keď udalosť obsahuje dve."
+    - h: "Alebo to odložte"
+      p: "Odložte ho klávesom 1 alebo 2 na minútu alebo päť. Zavrite ho klávesom Esc. Klávesy sa na menej ako sekundu zadržia, takže Return, ktorý ste už písali, nikdy nepripojí hovor omylom."
+why:
+  eyebrow: "Časť, na ktorej záleží"
+  title: "Upozornenia, ktorým môžete dôverovať, lebo vidíte prečo"
+  lead: "Väčšina upozornení na stretnutia buď kričí na všetko, alebo zmešká to jediné, ktoré ste potrebovali. Curtain Call rozhoduje pri každej udalosti a dôvod ukazuje v ponuke, takže nikdy nemusíte premýšľať, prečo sa niečo zobrazilo alebo nezobrazilo."
+  points:
+    - {h: "Hneď po inštalácii", p: "Vstavané filtre preskočia celodenné a dlhé udalosti, udalosti, ktoré ste odmietli alebo na ktoré ste neodpovedali, voľný čas, sústredenie a neprítomnosť a udalosti, na ktorých ste sami bez video odkazu."}
+    - {h: "Každú udalosť prepnete jedným klikom", p: "Kliknite pravým tlačidlom na udalosť a nastavte upozornenie alebo ignorovanie, alebo na celú sériu. Vaša voľba má prednosť pred všetkým ostatným."}
+    - {h: "Pravidlá, ktoré ukážu svoj účinok", p: "Napíšte pravidlo podľa názvu, organizátora, kalendára, trvania, časti dňa a ďalšieho a pred uložením si pozrite, čo by zmenilo."}
+    - {h: "Navrhuje, nikdy potichu neučí", p: "Ak sériu trikrát odmietnete bez pripojenia, Curtain Call vám ponúkne, že na ňu prestane upozorňovať. Rozhodnutie je na vás."}
+call:
+  title: "Zostane malé, kým ste na hovore alebo prezentujete"
+  lead: "Keď ste na hovore alebo zdieľate obrazovku, upozornenie sa zmenší na malý banner v rohu s tlačidlami Pripojiť sa, Odložiť a Zavrieť. Po skončení zaplní obrazovku. Curtain Call sa macOS pýta iba to, či niečo používa mikrofón a ktoré okná sú na obrazovke. Nikdy nepočúva a nenahráva vašu obrazovku."
+features:
+  title: "Malé, rýchle a slušne vychované"
+  items:
+    - {h: "Každý kalendár, ktorý máte", p: "Všetko v macOS Kalendári (iCloud, Google, Exchange, CalDAV a odberové kalendáre), alebo pripojte Google a Microsoft 365 priamo pre rýchlejšiu synchronizáciu a viac podrobností. Stretnutie, ktoré sa objaví dvakrát, upozorní iba raz."}
+    - {h: "Každé upozornenie vysvetlí, prečo", p: "Jemný riadok na upozornení vám povie, čo ho spustilo, napríklad „Prijali ste ju a má hostí alebo video odkaz“ alebo „Vaše pravidlo hovorí upozorniť“."}
+    - {h: "Upozornenie na nadväzujúce stretnutie", p: "Ak iné stretnutie začína hneď po skončení tohto, upozornenie vás na to upozorní a povie, koľko času na prestávku budete mať."}
+    - {h: "Podrží, kým prezentujete", p: "Zdieľate obrazovku? Upozornenie počká ako malý banner, kým neprestanete, aby vám nikto nezistil váš kalendár nečakane."}
+    - {h: "Jednorazové pripomienky", p: "Pridajte pripomienku z ponuky a zaplní obrazovku ako každé stretnutie. Pozrite a vymažte ich v Nastaveniach."}
+    - {h: "Odpočet v lište ponuky", p: "Ďalšie stretnutie a minúty do neho sú vždy na očiach, so zoznamom na dnes a pozastavením jedným kliknutím."}
+    - {h: "Súkromie od základu", p: "Žiadny účet, žiadne servery, žiadne sledovanie. Vaše udalosti sa čítajú na vašom Macu a nikdy ho neopustia."}
+    - {h: "Pozastavte, keď potrebujete ticho", p: "Na chvíľu podržte upozornenia z lišty ponuky a potom pokračujte, kde ste skončili."}
+fair:
+  eyebrow: "Férová cena"
+  title: "$7.99 raz. To je všetko."
+  lead: "Curtain Call robí jednu jednoduchú vec a jeho prevádzka nič nestojí, lebo nemá servery. Preto tu nie je predplatné, reklamy ani ponuky na doplatenie. Vyskúšajte ho zadarmo 14 dní; skúšobná doba vám nikdy nič neúčtuje. Ak sa vám páči, zaplatíte $7.99 raz a je váš."
+  points:
+    - {h: "Žiadne predplatné", p: "Softvér bez prevádzkových nákladov vás nemá účtovať každý rok."}
+    - {h: "Žiadne reklamy, žiadne sledovanie", p: "Ani teraz, ani neskôr. Váš kalendár nikdy neopustí váš Mac."}
+    - {h: "Všetko v cene", p: "Žiadne zamknuté funkcie a žiadna „pro“ verzia."}
+pricing:
+  title: "Jedna cena, zaplatíte raz"
+  lead: "Vyskúšajte zadarmo 14 dní. Potom zaplaťte raz a ponechajte si ho aj so všetkými budúcimi aktualizáciami."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "raz"
+  list:
+    - "14 dní zadarmo na vyskúšanie"
+    - "Žiadne predplatné, nikdy"
+    - "Žiadne reklamy a žiadne sledovanie"
+    - "Všetky funkcie v cene"
+    - "Zdieľanie v rodine v cene"
+  both: "Cenu v iných menách nastavuje App Store."
+faq:
+  title: "Otázky"
+  items:
+    - q: "S akými kalendármi funguje Curtain Call?"
+      a: "S ľubovoľným kalendárom v macOS Kalendári, to zahŕňa iCloud, Google, Microsoft Exchange a 365, Yahoo, CalDAV a odberové kalendáre. Môžete tiež pripojiť Kalendár Google a Microsoft 365 alebo Outlook.com priamo."
+    - q: "Ktoré video služby dokáže pripojiť?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex a mnoho ďalších. Ak má udalosť viac odkazov, Curtain Call otvorí ten, ktorý je najvyššie v poradí, ktoré nastavíte."
+    - q: "Funguje to nad aplikáciami na celú obrazovku a na každom displeji?"
+      a: "Áno. Upozornenie prekryje každý displej, zobrazí sa nad aplikáciami na celú obrazovku a na každej ploche. Môžete tiež nastaviť, aby sa zobrazilo iba na displeji, kde je kurzor."
+    - q: "Nezačnem omylom hovor pripájať?"
+      a: "Klávesy sa prvú sekundu po zobrazení upozornenia ignorujú, takže Return, ktorý ste už písali, nemôže pripojiť hovor."
+    - q: "Vidí alebo ukladá môj kalendár?"
+      a: "Curtain Call číta vaše udalosti na vašom Macu, aby rozhodol, na čo upozorniť. Nemá žiadny účet ani náš server, takže váš kalendár sa k nám nikdy nedostane. Nastavenia a história upozornení sú obyčajné súbory na vašom Macu. Podrobnosti nájdete v zásadách ochrany súkromia."
+    - q: "Je to predplatné?"
+      a: "Nie. Zaplatíte $7.99 raz a ponecháte si to. Nemáme servery, ktoré by sa museli platiť, takže nie je čo predplácať."
+    - q: "Existuje bezplatná verzia?"
+      a: "Nie, ale môžete ju vyskúšať zadarmo 14 dní. Potom ide o jednorazový nákup za $7.99 bez predplatného a Zdieľanie v rodine je zahrnuté."
+    - q: "Čo potrebuje?"
+      a: "Mac s macOS 15 alebo novším. Pri prvom otvorení si vyžiada povolenie čítať vaše kalendáre."
+    - q: "Počúva môj mikrofón?"
+      a: "Nie. Aby vedel, že ste na hovore, opýta sa macOS iba na to, či nejaká aplikácia používa mikrofón. Nikdy nič nenahráva ani nepočúva."
+footer:
+  by: "Vytvoril"
+  more: "Ďalšie od Williama Warbyho"
+  privacy: "Zásady ochrany súkromia"
+  support: "Podpora"
+  rights: "Všetky práva vyhradené."
+  apple: "Mac, macOS a Mac App Store sú ochranné známky spoločnosti Apple Inc. Zoom, Google Meet, Microsoft Teams a Webex sú ochranné známky ich vlastníkov, použité iba na označenie toho, do čoho sa Curtain Call dokáže pripojiť."
+ui:
+  skip: "Preskočiť na obsah"
+  home_aria: "Domovská stránka Curtain Call"
+  language: "Jazyk"
+  soon: "čoskoro"
+  join: "Pripojiť sa"
+  snooze: "Odložiť"
+  upcoming: "Nadchádzajúce"
+  today: "Dnes"
+  week: "Týždeň"
+meta:
+  home_title: "Curtain Call: upozornenia na stretnutia pre Mac"
+  home_desc: "Aplikácia pre Mac v lište ponuky. Tesne pred dôležitými stretnutiami prevezme obrazovku a jedným klávesom vás pripojí do hovoru."
+  support_title: "Podpora Curtain Call"
+  support_desc: "Pomoc s aplikáciou Curtain Call na upozornenia na stretnutia pre Mac. Odpovede na časté otázky a formulár na kontakt s vývojárom."
+  privacy_title: "Zásady ochrany súkromia · Curtain Call"
+  privacy_desc: "Ako Curtain Call nakladá s vašimi údajmi. Váš kalendár sa číta na vašom Macu a nikdy sa nám neposiela. Bez účtu a bez sledovania."
+  og_alt: "Celoobrazovkové upozornenie Curtain Call na nasledujúce stretnutie"
+  app_desc: "Aplikácia pre Mac v lište ponuky, ktorá tesne pred dôležitými stretnutiami prevezme každú obrazovku a jedným klávesom vás pripojí do hovoru."
+aria:
+  demo: "Celoobrazovkové upozornenie Curtain Call nad plochou Macu: odpočet, názov stretnutia, tlačidlo Pripojiť sa k Zoom, Odložiť 1 min, Odložiť 5 min a Zavrieť, s klávesmi, ktoré ich spúšťajú."
+  menu: "Okno Curtain Call v lište ponuky: ďalšie upozornenie a potom týždeň udalostí, kde sú tie, ktoré nebudú upozorňovať, zošednuté s dôvodom."
+  banner: "Malý banner Curtain Call zobrazený počas prezentácie, s tlačidlami Pripojiť sa, Odložiť a Zavrieť."
+support:
+  title: "Podpora"
+  lead: "Niečo nefunguje alebo máte nápad? Pošlite správu a odpoviem e-mailom."
+  name: "Vaše meno"
+  email: "Váš e-mail"
+  message: "Čo sa deje?"
+  files: "Snímky obrazovky alebo logy (voliteľné)"
+  send: "Odoslať správu"
+  sending: "Odosiela sa…"
+  ok: "Ďakujem, vaša správa je na ceste. Odpoviem e-mailom."
+  fail: "Správa sa neodoslala. Skontrolujte prosím údaje a skúste to znova."
+  quick: "Rýchle odpovede"
+  items:
+    - q: "Nič neupozorní vôbec"
+      a: "Najprv otvorte ponuku: ukáže, či sú upozornenia pozastavené. Potom skontrolujte, že kalendár, v ktorom je udalosť, je v Nastaveniach zapnutý a že prístup ku Kalendáru macOS je povolený v Systémových nastaveniach › Ochrana osobných údajov a zabezpečenie › Kalendáre. Ponuka pri každej udalosti ukazuje, prečo upozorniť alebo nie."
+    - q: "Udalosť upozornila, hoci nemala"
+      a: "Kliknite na ňu v ponuke pravým tlačidlom a vyberte nikdy neupozorňovať na túto udalosť alebo na túto sériu. Na celý druh udalostí pridajte pravidlo v Nastaveniach. Pred uložením ukáže, čo by zmenilo."
+    - q: "Môj účet Google alebo Microsoft sa musí prihlásiť znova"
+      a: "Otvorte Nastavenia, nájdite účet a prihláste sa znova. Medzitým sa používa kópia z macOS Kalendára, takže upozornenia ďalej fungujú."
+    - q: "Ako obnovím svoj nákup?"
+      a: "Na obrazovke platby Curtain Call vyberte Obnoviť nákupy. Nájde všetko, čo ste kúpili s vaším Apple účtom vrátane Zdieľania v rodine."
+privacy:
+  title: "Zásady ochrany súkromia"
+  updated_label: "Naposledy aktualizované"
+  updated: "18. decembra 2026"
+  body: |
+    Curtain Call vytvára William Warby („ja“, „mňa“). Tieto zásady sa týkajú aplikácie Curtain Call pre Mac a tejto webovej stránky. Stručne: váš kalendár zostáva na vašom Macu, nemám žiadne servery, ktoré by ho prijímali, a nie je tu žiadny účet ani sledovanie.
+
+    ## Čo aplikácia robí s vašimi údajmi
+
+    **Váš kalendár.** Aby sa zistilo, ktoré stretnutia potrebujú upozornenie, Curtain Call číta vaše udalosti (názvy, časy, miesta, poznámky, zoznamy hostí, vašu odpoveď a akýkoľvek video odkaz) z kalendárov na vašom Macu, cez prístup ku kalendárom od Apple, ktorý najprv vyžiada váš súhlas. Ak pripojíte Kalendár Google alebo Microsoft 365 či Outlook.com, číta rovnaký druh podrobností len na čítanie priamo od Google alebo Microsoftu. Všetko sa spracúva na vašom Macu. Nič z toho sa nepošle mne ani nikomu inému.
+
+    **Prihlasovacie tokeny.** Keď pripojíte účet Google alebo Microsoft, prihlasovacie tokeny sú uložené v Kľúčenke na vašom Macu. Curtain Call nikdy nevidí vaše heslo. Účet môžete odpojiť v Nastaveniach, čím sa jeho tokeny vymažú.
+
+    **Nastavenia a história upozornení.** Vaše voľby, pravidlá a záznam nedávnych upozornení sú uložené ako obyčajné súbory v priečinku aplikácie na vašom Macu. Nikdy neopustia váš Mac a vymazaním údajov aplikácie sa odstránia.
+
+    **Mikrofón.** Aby Curtain Call zistil, že ste na hovore, opýta sa macOS iba na to, či nejaká aplikácia používa mikrofón. Nikdy nenahráva, neprijíma ani nepočúva zvuk a nežiada o povolenie na mikrofón.
+
+    **Nákupy.** Nákup celý vybavuje Apple cez App Store. Nedostávam žiadne platobné údaje ani osobné údaje kupujúcich. Curtain Call sa App Store pýta iba na to, či aplikáciu vlastníte, aby vedel, či má upozorňovať.
+
+    **Analytika a sledovanie.** Žiadne. Curtain Call nemá analytickú, reklamnú ani službu na hlásenie pádov, nemá systém účtov a nevytvára o vás profil. Ak sa to niekedy zmení, najprv sa aktualizujú tieto zásady a zmena sa opíše v poznámkach k vydaniu aplikácie.
+
+    ## Údaje Google a Microsoft
+
+    Ak pripojíte účet Google, Curtain Call požiada o prístup na čítanie k vašim kalendárom (oprávnenie `calendar.readonly`) a k vašej e-mailovej adrese, aby vypísal vaše udalosti a ukázal, z ktorého účtu pochádzajú. Používanie a prenos informácií získaných z rozhraní Google API do akejkoľvek inej aplikácie sa riadi [zásadami používania údajov používateľov v službách Google API](https://developers.google.com/terms/api-services-user-data-policy), vrátane požiadaviek na obmedzené použitie: údaje sa používajú iba na to, aby vám Curtain Call poskytoval upozornenia na vašom vlastnom Macu, nikomu sa neprenášajú, nepoužívajú sa na reklamu a nečítajú ich ľudia.
+
+    Ak pripojíte účet Microsoft, Curtain Call požiada o prístup na čítanie k vášmu kalendáru a základnému profilu cez Microsoft Graph, s rovnakými obmedzeniami.
+
+    Prístup môžete kedykoľvek zrušiť na [stránke prístupu tretích strán vo vašom účte Google](https://myaccount.google.com/permissions) alebo v oprávneniach aplikácií vášho účtu Microsoft a odstránením účtu v Nastaveniach Curtain Call.
+
+    ## Táto webová stránka
+
+    Táto stránka nenastavuje žiadne cookies a nepoužíva analytiku ani reklamné sledovače. Stránky a písma sú poskytované priamo zo stránky. Ako každý webhostingový server môžu jej hostiteľ (GitHub Pages) a poskytovateľ DNS (Cloudflare) uchovávať bežné serverové záznamy, napríklad IP adresy, podľa vlastných zásad.
+
+    **Kontaktný formulár.** Ak pošlete správu zo stránky podpory, údaje, ktoré napíšete, všetky priložené súbory a vaša e-mailová adresa sa použijú na odpoveď. Proti spamu ich chráni Cloudflare Turnstile, doručujú sa e-mailom cez Resend a čítam ich v mojej schránke. Podporné e-maily uchovávam, pokiaľ sú užitočné na pomoc vám a na zlepšovanie aplikácie, a na žiadosť ich vymažem.
+
+    ## S kým zdieľam údaje
+
+    Ani s kým, okrem služieb uvedených vyššie, ktoré spracúvajú to, čo potrebujú na svoju prácu (Apple pri nákupoch; Google a Microsoft pre účty, ktoré pripojíte; služby kontaktného formulára pre správy, ktoré pošlete). Vaše údaje nepredávam a nikdy predávať nebudem.
+
+    ## Vaše práva
+
+    Môžete vidieť, opraviť alebo požiadať o vymazanie všetkého, čo o vás držím, čo je pre väčšinu ľudí iba podporný e-mail, pomocou [podporného formulára](/support/). Ak ste vo Veľkej Británii alebo v EÚ, máte tiež právo podať sťažnosť na svoj úrad na ochranu údajov.
+
+    ## Deti
+
+    Curtain Call je pracovný nástroj a nie je určený deťom mladším ako 13 rokov.
+
+    ## Zmeny
+
+    Ak sa tieto zásady zmenia, nová verzia sa tu zobrazí s novým dátumom v hornej časti.
+notfound:
+  title: "Táto stránka sa stratila za oponou."
+  lead: "Nenašli sme, čo hľadáte."
+  back: "Späť na javisko"

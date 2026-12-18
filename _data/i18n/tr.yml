@@ -1,0 +1,227 @@
+nav:
+  how: "Nasıl çalışır"
+  pricing: "Fiyat"
+  faq: "SSS"
+  support: "Destek"
+cta:
+  soon: "Yakında Mac App Store’da"
+  store: "Mac App Store’dan indirin"
+  try: "14 gün ücretsiz, ardından tek seferlik $7.99"
+  requires: "macOS 15 veya üstü gerekir"
+hero:
+  eyebrow: "Mac için toplantı uyarıları"
+  title: "Önemli toplantıyı asla kaçırmayın."
+  lead: "Curtain Call, önemli toplantılardan hemen önce her ekranı kaplar ve tek tuşla sizi görüşmeye bağlar. Odaklanma blokları, hiç yanıtlamadığınız yayınlar ve tatiller sizi rahatsız etmez."
+  note: "Zoom, Google Meet, Microsoft Teams, Webex ve daha fazlası. Takviminiz Mac’inizde kalır."
+demo:
+  menubar: "1 dk sonra"
+  clock: "Per 09:59"
+  starts: "42 saniye sonra başlıyor"
+  title: "Haftalık planlama"
+  time: "10:00 – 10:30  ·  İş"
+  join: "Zoom’a Katıl"
+  snooze1: "1 dk ertele"
+  snooze5: "5 dk ertele"
+  dismiss: "Kapat"
+  hint: "Katılmak için Return · Kapatmak için Esc · Ertelemek için 1 veya 2"
+  ignore: "Bunu bir daha bana bildirme…"
+  turnaround: "Ardından 10:35’te: Tasarım senkronizasyonu, yalnızca 5 dk ara"
+  why: "Katılımı kabul ettiniz ve konuklar ya da bir video bağlantısı var"
+banner:
+  starts: "1 dakika sonra başlıyor"
+  title: "Haftalık planlama"
+  time: "10:00 – 10:30  ·  İş"
+  note: "Sunum yapıyorsunuz, bu yüzden küçük kalır. Durduğunuzda ekranı kaplar."
+menu:
+  next: {title: "Haftalık planlama", detail: "Sonraki uyarı 4 dakika sonra"}
+  synced: "Eşitlendi 09:56"
+  days:
+    - day: "Bugün"
+      items:
+        - {t: "Haftalık planlama", time: "10:00 – 10:30", color: "#4a86e8", join: true, rep: true}
+        - {t: "Şirket genel toplantısı", time: "11:00 – 11:45", color: "#a479e2", off: true, why: "Yanıt vermediniz"}
+        - {t: "Sam ile 1:1", time: "14:30 – 15:00", color: "#16a765", join: true, rep: true}
+        - {t: "Derin odak", time: "15:00 – 17:00", color: "#4a86e8", off: true, why: "Odaklanma süresi"}
+    - day: "Yarın"
+      items:
+        - {t: "Toplantısız gün", time: "Tüm gün", color: "#fb4c2f", off: true, rep: true, why: "Tüm gün etkinliği"}
+        - {t: "Ekip günlük toplantısı", time: "09:30 – 09:45", color: "#4a86e8", join: true, rep: true, place: "Oda 4B"}
+steps:
+  title: "Herhangi bir ekrandan üç tuş vuruşu"
+  items:
+    - h: "Her şeyin üstünde belirir"
+      p: "Toplantı başlamadan bir dakika önce, tam ekran uygulamaların ve her Space’in üstünde, her ekranı kaplayan bir uyarı çıkar. Ne kadar önceden ve kaç kez uyarılacağını siz seçersiniz."
+    - h: "Tek tuşla katılın"
+      p: "Return’e basın, doğru uygulama doğru bağlantıyla açılır. Zoom, Meet, Teams, Webex ve daha fazlası tanınır; bir etkinlikte iki bağlantı olduğunda hangi hizmetin öncelikli olacağını siz seçersiniz."
+    - h: "Ya da erteleyin"
+      p: "1 veya 2 ile bir ya da beş dakika erteleyin. Esc ile kapatın. Tuşlar bir saniyenin altında bir süre yok sayılır; böylece yazmakta olduğunuz Return yanlışlıkla bir görüşmeye katılmaz."
+why:
+  eyebrow: "En önemli kısım"
+  title: "Güvenebileceğiniz uyarılar, çünkü nedenini görebilirsiniz"
+  lead: "Çoğu toplantı uyarısı ya her şeyde bağırır ya da ihtiyacınız olanı kaçırır. Curtain Call her etkinlik için karar verir ve gerekçesini menüde gösterir; böylece bir şeyin neden göründüğünü ya da görünmediğini hiç merak etmezsiniz."
+  points:
+    - {h: "Kutudan çıkar çıkmaz hazır", p: "Yerleşik filtreler tüm gün ve uzun etkinlikleri, reddettiğiniz ya da yanıtlamadığınız etkinlikleri, boş zamanı, odaklanmayı ve ofis dışını, video bağlantısı olmayan tek kişilik etkinlikleri atlar."}
+    - {h: "Her etkinliği bir tıkla değiştirin", p: "Bir etkinliğe sağ tıklayıp uyarı alın ya da yok sayın; tüm seriyi de seçebilirsiniz. Sizin seçiminiz diğer her şeyin önüne geçer."}
+    - {h: "Etkisini gösteren kurallar", p: "Başlık, organizatör, takvim, süre, gün saati ve daha fazlası üzerine bir kural yazın; kaydetmeden önce neyi değiştireceğini önizleyin."}
+    - {h: "Önerir, asla sessizce öğrenmez", p: "Aynı seriyi katılmadan üç kez kapatırsanız Curtain Call o seri için uyarıyı durdurmayı önerir. Karar sizin."}
+call:
+  title: "Bir görüşmedeyken ya da sunum yaparken küçük kalır"
+  lead: "Bir görüşmedeyseniz ya da ekranınızı paylaşıyorsanız uyarı, köşede Katıl, Ertele ve Kapat düğmeleriyle küçük bir afişe dönüşür. İşiniz bittiğinde ekranı yeniden kaplar. Curtain Call macOS’e yalnızca bir mikrofonun kullanımda olup olmadığını ve hangi pencerelerin ekranda olduğunu sorar. Asla dinlemez ve ekranınızı asla kaydetmez."
+features:
+  title: "Küçük, hızlı ve düzgün davranan"
+  items:
+    - {h: "Sahip olduğunuz her takvim", p: "macOS Takvim’deki her şey (iCloud, Google, Exchange, CalDAV ve abone olunan takvimler), ya da daha hızlı eşitleme ve daha fazla ayrıntı için Google ve Microsoft 365’i doğrudan bağlayın. İki kez görünen bir toplantı için yalnızca bir kez uyarı verilir."}
+    - {h: "Her uyarı nedenini söyler", p: "Uyarının üzerindeki soluk satır, uyarının neden çıktığını anlatır; örneğin “Katılımı kabul ettiniz ve konuklar ya da bir video bağlantısı var” ya da “Kuralınız uyarmayı söylüyor”."}
+    - {h: "Art arda gelen toplantı uyarısı", p: "Bu toplantı biter bitmez başka bir toplantı başlıyorsa uyarı bunu ve ara süresinin ne kadar olacağını söyler."}
+    - {h: "Sunum yaparken bekletir", p: "Ekranınızı mı paylaşıyorsunuz? Uyarı, siz durana kadar küçük bir afiş olarak bekler; böylece kimse takviminizi habersizce görmez."}
+    - {h: "Tek seferlik hatırlatıcılar", p: "Menüden bir hatırlatıcı ekleyin; herhangi bir toplantı gibi ekranı kaplar. Ayarlar’da görün ve silin."}
+    - {h: "Menü çubuğunda geri sayım", p: "Bir sonraki toplantı ve başlamasına kalan dakikalar her zaman görünür; bugünün listesi ve tek tıkla duraklatma da vardır."}
+    - {h: "Tasarımdan gelen gizlilik", p: "Hesap yok, sunucu yok, izleme yok. Etkinlikleriniz Mac’inizde okunur ve hiçbir zaman Mac’inizden çıkmaz."}
+    - {h: "Sessizlik gerektiğinde duraklatın", p: "Uyarıları menü çubuğundan bir süre tutun, sonra kaldığınız yerden devam edin."}
+fair:
+  eyebrow: "Adil bir fiyat"
+  title: "$7.99, tek seferlik. Hepsi bu."
+  lead: "Curtain Call tek ve basit bir iş yapar; sunucusu olmadığı için çalışmasını sürdürmek hiçbir şeye mal olmaz. Abonelik yok, reklam yok, üst satış yok. 14 gün ücretsiz deneyin; deneme sürümü sizden asla ücret almaz. Beğenirseniz $7.99 ödersiniz ve artık sizindir."
+  points:
+    - {h: "Abonelik yok", p: "Çalışma masrafı olmayan bir yazılım, size her yıl ücret yansıtmamalı."}
+    - {h: "Reklam ve izleme yok", p: "Ne şimdi ne de sonra. Takviminiz asla Mac’inizden çıkmaz."}
+    - {h: "Her şey dahil", p: "Kilitli özellik yok, “pro” katman yok."}
+pricing:
+  title: "Tek fiyat, tek seferlik ödeme"
+  lead: "14 gün ücretsiz deneyin. Sonra bir kez ödeyin ve gelecekteki tüm güncellemelerle birlikte sahip olun."
+  name: "Curtain Call"
+  price: "$7.99"
+  per: "tek seferlik"
+  list:
+    - "14 gün ücretsiz deneme"
+    - "Asla abonelik yok"
+    - "Reklam ve izleme yok"
+    - "Her özellik dahil"
+    - "Aile Paylaşımı dahil"
+  both: "Diğer para birimlerindeki fiyatı App Store belirler."
+faq:
+  title: "Sorular"
+  items:
+    - q: "Curtain Call hangi takvimlerle çalışır?"
+      a: "macOS Takvim’deki herhangi bir takvimle: iCloud, Google, Microsoft Exchange ve 365, Yahoo, CalDAV ve abone olunan takvimler dahil. Google Takvim, Microsoft 365 ya da Outlook.com’u doğrudan da bağlayabilirsiniz."
+    - q: "Hangi video hizmetlerine katılabilir?"
+      a: "Zoom, Google Meet, Microsoft Teams, Webex ve daha birçok hizmete. Bir etkinlikte birden fazla bağlantı olduğunda Curtain Call, sizin belirlediğiniz sırada en üstte olanı açar."
+    - q: "Tam ekran uygulamalarda ve her ekranda çalışır mı?"
+      a: "Evet. Uyarı her ekranı, tam ekran uygulamaların üstünü ve her Space’i kaplar. İmlecinizin bulunduğu ekranda görünmesini de sağlayabilirsiniz."
+    - q: "Yanlışlıkla bir görüşmeye katılmama engel olur mu?"
+      a: "Bir uyarı belirdikten sonraki ilk saniye boyunca tuşlar yok sayılır; böylece zaten yazmakta olduğunuz bir Return bir görüşmeye katılamaz."
+    - q: "Takvimimi görür ya da saklar mı?"
+      a: "Curtain Call, neyi uyaracağına karar vermek için etkinliklerinizi Mac’inizde okur. Hesap yok, bizim bir sunucumuz yok; takviminiz bize hiç ulaşmaz. Ayarlar ve uyarı geçmişi Mac’inizde düz dosyalar olarak tutulur. Ayrıntılar için gizlilik politikasına bakın."
+    - q: "Abonelik mi?"
+      a: "Hayır. $7.99 ödersiniz ve sahip olursunuz. Ödenecek bir sunucu olmadığı için abone olunacak bir şey de yok."
+    - q: "Ücretsiz sürüm var mı?"
+      a: "Hayır, ama 14 gün ücretsiz deneyebilirsiniz. Sonrasında abonelik olmayan, tek seferlik $7.99 satın alımıdır ve Aile Paylaşımı dahildir."
+    - q: "Ne gerektirir?"
+      a: "macOS 15 veya üstü çalışan bir Mac. İlk açtığınızda takvimlerinizi okuma izni isteyecektir."
+    - q: "Mikrofonumu dinler mi?"
+      a: "Hayır. Bir görüşmede olduğunuzu anlamak için yalnızca macOS’e herhangi bir uygulamanın mikrofonu kullanıp kullanmadığını sorar. Hiçbir şeyi kaydetmez ya da duymaz."
+footer:
+  by: "Geliştiren"
+  more: "William Warby’nin diğer uygulamaları"
+  privacy: "Gizlilik politikası"
+  support: "Destek"
+  rights: "Tüm hakları saklıdır."
+  apple: "Mac, macOS ve Mac App Store, Apple Inc.’in ticari markalarıdır. Zoom, Google Meet, Microsoft Teams ve Webex, ilgili sahiplerinin ticari markalarıdır ve yalnızca Curtain Call’un neye katılabileceğini belirtmek için kullanılır."
+ui:
+  skip: "İçeriğe geç"
+  home_aria: "Curtain Call ana sayfası"
+  language: "Dil"
+  soon: "yakında"
+  join: "Katıl"
+  snooze: "Ertele"
+  upcoming: "Yaklaşan"
+  today: "Bugün"
+  week: "Hafta"
+meta:
+  home_title: "Curtain Call: Mac için Toplantı Uyarıları"
+  home_desc: "Önemli toplantıdan hemen önce her ekranı kaplayan, tek tuşla görüşmeye katılmanızı sağlayan bir Mac menü çubuğu uygulaması. Odaklanma saatlerinde sessiz kalır."
+  support_title: "Curtain Call destek"
+  support_desc: "Mac toplantı uyarı uygulaması Curtain Call için yardım alın. Sık sorulan sorulara yanıtlar ve geliştiriciyle iletişim formu."
+  privacy_title: "Gizlilik politikası · Curtain Call"
+  privacy_desc: "Curtain Call verilerinizi nasıl işler. Takviminiz yalnızca Mac’inizde okunur ve asla bize gönderilmez. Hesap yok, izleme yok."
+  og_alt: "Curtain Call’un bir sonraki toplantı için tam ekran uyarısı"
+  app_desc: "Önemli toplantılardan hemen önce her ekranı kaplayan ve görüşmeye tek tuşla katılmanızı sağlayan bir Mac menü çubuğu uygulaması."
+aria:
+  demo: "Mac masaüstünün üzerinde Curtain Call’un tam ekran uyarısı: geri sayım, toplantı başlığı, Zoom’a Katıl düğmesi, 1 dk ertele, 5 dk ertele ve Kapat; bunları tetikleyen tuşlarla birlikte."
+  menu: "Curtain Call’un menü çubuğu penceresi: bir sonraki uyarı, ardından bir haftalık etkinlikler; uyarı vermeyecekler gri ve nedenleriyle birlikte."
+  banner: "Sunum yaparken gösterilen Curtain Call küçük afişi; Katıl, Ertele ve Kapat düğmeleriyle."
+support:
+  title: "Destek"
+  lead: "Bir şey çalışmıyor ya da paylaşmak istediğiniz bir fikir mi var? Bir mesaj gönderin, e-postayla yanıtlayayım."
+  name: "Adınız"
+  email: "E-posta adresiniz"
+  message: "Ne oluyor?"
+  files: "Ekran görüntüleri ya da günlükler (isteğe bağlı)"
+  send: "Mesajı gönder"
+  sending: "Gönderiliyor…"
+  ok: "Teşekkürler, mesajınız yolda. E-postayla yanıtlayacağım."
+  fail: "Gönderilemedi. Lütfen bilgilerinizi kontrol edip yeniden deneyin."
+  quick: "Hızlı yanıtlar"
+  items:
+    - q: "Hiçbir şey uyarı vermiyor"
+      a: "Önce menüyü açın: uyarıların duraklatılıp duraklatılmadığını gösterir. Ardından etkinliğin bulunduğu takvimin Ayarlar’da açık olduğunu ve macOS Takvim erişiminin Sistem Ayarları › Gizlilik ve Güvenlik › Takvimler bölümünde izinli olduğunu kontrol edin. Menü, her etkinliğin uyarı verme ya da vermeme nedenini gösterir."
+    - q: "Bir etkinlik uyarmamalıydı ama uyardı"
+      a: "Menüde etkinliğe sağ tıklayın ve bu etkinlik ya da bu seri için hiçbir zaman uyarma seçeneğini seçin. Bir türdeki tüm etkinlikleri yakalamak için Ayarlar’da bir kural ekleyin. Kaydetmeden önce neyi değiştireceğini gösterir."
+    - q: "Google ya da Microsoft takvimim yeniden oturum açmayı istiyor"
+      a: "Ayarlar’ı açın, hesabı bulun ve yeniden oturum açın. Bu sırada macOS Takvim’deki kopya kullanılır, böylece uyarılar çalışmaya devam eder."
+    - q: "Satın almamı nasıl geri yüklerim?"
+      a: "Curtain Call ödeme ekranında Satın Alımları Geri Yükle’yi seçin. Apple Hesabınızla satın alınmış her şeyi, Aile Paylaşımı dahil, bulur."
+privacy:
+  title: "Gizlilik politikası"
+  updated_label: "Son güncelleme"
+  updated: "18 Aralık 2026"
+  body: |
+    Curtain Call, William Warby tarafından yapılmıştır (“ben”). Bu politika Curtain Call Mac uygulamasını ve bu web sitesini kapsar. Kısaca: takviminiz Mac’inizde kalır, ona ulaşan bir sunucum yok ve hesap ya da izleme yok.
+
+    ## Uygulama verilerinizle ne yapar
+
+    **Takviminiz.** Hangi toplantıların uyarı gerektirdiğine karar vermek için Curtain Call, Mac’inizdeki takvimlerden etkinliklerinizi okur (başlıklar, saatler, konumlar, notlar, konuk listeleri, yanıtınız ve varsa video bağlantısı). Bu, önce izninizi isteyen Apple’ın takvim erişimi üzerinden yapılır. Google Takvim ya da Microsoft 365 veya Outlook.com bağlarsanız aynı türden salt okunur ayrıntıları doğrudan Google ya da Microsoft’tan okur. Tüm bunlar Mac’inizde işlenir. Hiçbiri bana ya da başka birine gönderilmez.
+
+    **Oturum açma belirteçleri.** Bir Google ya da Microsoft hesabı bağladığınızda oturum açma belirteçleri Mac’inizin Anahtarlık’ında saklanır. Curtain Call parolanızı asla görmez. Ayarlar’da bir hesabın bağlantısını kesebilirsiniz; bu, belirteçlerini siler.
+
+    **Ayarlar ve uyarı geçmişi.** Seçimleriniz, kurallarınız ve son uyarıların kaydı, uygulamanın Mac’inizdeki klasöründe düz dosyalar olarak saklanır. Mac’inizden asla çıkmazlar ve uygulamanın verilerini silmek bunları da kaldırır.
+
+    **Mikrofon.** Bir görüşmede olduğunuzu anlamak için Curtain Call, macOS’e yalnızca herhangi bir uygulamanın mikrofon kullanıp kullanmadığını sorar. Hiçbir sesi kaydetmez, almaz ya da dinlemez ve mikrofon izni istemez.
+
+    **Satın almalar.** Satın alma tamamen App Store üzerinden Apple tarafından yapılır. Ödeme bilgisi ya da alıcılar hakkında kişisel bilgi almam. Curtain Call, uyarı vermesi gerekip gerekmediğini bilmek için App Store’a yalnızca uygulamaya sahip olup olmadığınızı sorar.
+
+    **Analitik ve izleme.** Hiçbiri. Curtain Call’un analitik, reklam ya da çökme raporlama hizmeti ve hesap sistemi yoktur; sizin hakkınızda profil oluşturmaz. Bu bir gün değişirse, bu politika önce güncellenir ve değişiklik uygulamanın sürüm notlarında anlatılır.
+
+    ## Google ve Microsoft verileri
+
+    Bir Google hesabı bağlarsanız Curtain Call, etkinliklerinizi listelemek ve hangi hesaptan geldiklerini göstermek için takvimlerinize (`calendar.readonly` izni) ve e-posta adresinize salt okunur erişim ister. Curtain Call’un Google API’lerinden aldığı bilgileri başka bir uygulamaya kullanımı ve aktarımı, Sınırlı Kullanım şartları dahil [Google API Hizmetleri Kullanıcı Verileri Politikası](https://developers.google.com/terms/api-services-user-data-policy) ile uyumludur: veriler yalnızca size kendi Mac’inizde uyarı sağlamak için kullanılır, kimseye aktarılmaz, reklam için kullanılmaz ve insanlar tarafından okunmaz.
+
+    Bir Microsoft hesabı bağlarsanız Curtain Call, Microsoft Graph üzerinden takviminize ve temel profilinize aynı sınırlarla salt okunur erişim ister.
+
+    Erişimi istediğiniz zaman [Google hesabınızın üçüncü taraf erişim sayfasından](https://myaccount.google.com/permissions) ya da Microsoft hesabınızın uygulama izinlerinden iptal edebilir, ayrıca Curtain Call’un Ayarlar’ında hesabı kaldırabilirsiniz.
+
+    ## Bu web sitesi
+
+    Bu web sitesi çerez ayarlamaz ve analitik ya da reklam izleyicileri kullanmaz. Sayfalar ve yazı tipleri sitenin kendisinden sunulur. Her web barındırıcısı gibi, barındırıcısı (GitHub Pages) ve DNS sağlayıcısı (Cloudflare), IP adresleri gibi sıradan sunucu günlüklerini kendi politikaları uyarınca tutabilir.
+
+    **İletişim formu.** Destek sayfasından bir mesaj gönderirseniz yazdığınız bilgiler, eklediğiniz dosyalar ve e-posta adresiniz size yanıt vermek için kullanılır. Spama karşı Cloudflare Turnstile ile korunur, Resend ile e-postayla iletilir ve benim posta kutumda okunur. Destek e-postalarını size yardım etmek ve uygulamayı geliştirmek için yararlı oldukları sürece saklarım; istendiğinde silerim.
+
+    ## Verileri kiminle paylaşırım
+
+    Yukarıdaki hizmetler, kendi işleri için ihtiyaç duydukları ölçüde işlemekle kalır: satın almalar için Apple; bağladığınız hesaplar için Google ve Microsoft; gönderdiğiniz mesajlar için iletişim formu hizmetleri. Verilerinizi satmam ve asla satmayacağım.
+
+    ## Haklarınız
+
+    Hakkınızda tuttuğum her şeyi, çoğu kişi için yalnızca bir destek e-postası olan bilgileri, görebilir, düzelttirebilir ya da silmemi isteyebilirsiniz; bunun için [destek formunu](/support/) kullanın. Birleşik Krallık’ta ya da AB’de iseniz veri koruma otoritenize şikâyette bulunma hakkına da sahipsiniz.
+
+    ## Çocuklar
+
+    Curtain Call bir iş aracıdır ve 13 yaşın altındaki çocuklara yönelik değildir.
+
+    ## Değişiklikler
+
+    Bu politika değişirse yeni sürüm, en üstünde yeni bir tarihle burada yayımlanır.
+notfound:
+  title: "Bu sayfa sahneden çekildi."
+  lead: "Aradığınız şeyi bulamadık."
+  back: "Sahneye geri dön"

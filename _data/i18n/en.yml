@@ -6,7 +6,7 @@ nav:
 cta:
   soon: Coming soon to the Mac App Store
   store: Download on the Mac App Store
-  try: "$8 once. No subscription."
+  try: "Free for 14 days, then $8 once"
   requires: Requires macOS 15 or later
 hero:
   eyebrow: Meeting alerts for Mac
@@ -81,18 +81,19 @@ features:
 fair:
   eyebrow: A fair price
   title: $8, once. That's it.
-  lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no trial that turns into a bill, no ads and no upsell. You buy it once and it's yours.
+  lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no ads and no upsell. Try it free for 14 days, and the trial never bills you. If you like it, you pay $8 once and it's yours.
   points:
     - {h: No subscription, p: "Software with no running costs shouldn't bill you every year."}
     - {h: No ads, no tracking, p: "Not now, not later. Your calendar never leaves your Mac."}
     - {h: Everything included, p: "No locked features and no \"pro\" tier."}
 pricing:
   title: One price, paid once
-  lead: Buy it once and keep it, with every future update.
+  lead: Try it free for 14 days. Then pay once and keep it, with every future update.
   name: Curtain Call
   price: "$8"
   per: once
   list:
+    - 14 days free to try
     - No subscription, ever
     - No ads and no tracking
     - Every feature included
@@ -114,7 +115,7 @@ faq:
     - q: Is it a subscription?
       a: "No. You pay $8 once and keep it. There are no servers to pay for, so there's nothing to subscribe to."
     - q: Is there a free version?
-      a: "No. It's a one-off $8 purchase with no subscription, and Family Sharing is included."
+      a: "No, but it's free to try for 14 days. After that it's a one-off $8 purchase with no subscription, and Family Sharing is included."
     - q: What does it need?
       a: "A Mac running macOS 15 or later. It will ask for permission to read your calendars the first time you open it."
     - q: Does it listen to my microphone?

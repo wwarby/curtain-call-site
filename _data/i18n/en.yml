@@ -6,12 +6,12 @@ nav:
 cta:
   soon: Coming soon to the Mac App Store
   store: Download on the Mac App Store
-  try: Try it free for 14 days
+  try: "$8 once. No subscription."
   requires: Requires macOS 15 or later
 hero:
   eyebrow: Meeting alerts for Mac
-  title: Never miss your cue.
-  lead: Curtain Call takes over every screen just before the meetings that matter, and puts you in the call with one keystroke. Focus blocks, broadcasts you never answered and holidays stay out of the spotlight.
+  title: Never miss the meeting that matters.
+  lead: Curtain Call takes over every screen just before the meetings that matter, and puts you in the call with one keystroke. Focus blocks, broadcasts you never answered and holidays stay out of your way.
   note: "Zoom, Google Meet, Microsoft Teams, Webex and more. Your calendar stays on your Mac."
 demo:
   menubar: in 1 min
@@ -25,11 +25,13 @@ demo:
   dismiss: Dismiss
   hint: Return to join · Esc to dismiss · 1 or 2 to snooze
   ignore: Don't alert me about this again…
+  turnaround: "Then at 10:35 AM: Design sync, only a 5 min turnaround"
+  why: You accepted, and it has guests or a video link
 banner:
   starts: Starts in 1 minute
   title: Weekly planning
   time: "10:00 – 10:30 AM  ·  Work"
-  note: You're on a call, so this stays small. It fills the screen when the call ends.
+  note: You're presenting, so this stays small. It fills the screen when you stop.
 menu:
   next: {title: Weekly planning, detail: "Next alert, in 4 minutes"}
   synced: Synced 9:56 AM
@@ -63,23 +65,39 @@ why:
     - {h: Rules that show their effect, p: "Write a rule on title, organiser, calendar, duration, time of day and more, and preview what it would change before you save."}
     - {h: It suggests, never silently learns, p: "Dismiss the same series three times without joining and Curtain Call offers to stop alerting for it. Your call."}
 call:
-  title: Quiet while you're on a call
-  lead: During a call the alert stays a small banner in the corner, with Join, Snooze and Dismiss, and fills the screen when the call ends. To know you're on a call, Curtain Call asks macOS only whether a microphone is in use. It never listens.
+  title: Stays small while you're on a call or presenting
+  lead: When you're on a call, or sharing your screen, the alert shrinks to a small banner in the corner, with Join, Snooze and Dismiss. It fills the screen when you're done. Curtain Call only asks macOS whether a microphone is in use and which windows are on screen. It never listens and never records your screen.
 features:
   title: Small, quick and well mannered
   items:
     - {h: Every calendar you have, p: "Everything in macOS Calendar (iCloud, Google, Exchange, CalDAV and subscribed calendars), or connect Google and Microsoft 365 directly for faster sync and more detail. A meeting that shows up twice alerts once."}
-    - {h: One-off reminders, p: "Add a reminder from the menu and it takes the stage like any meeting."}
+    - {h: Every alert says why, p: "A faint line on the alert tells you what made it appear, such as \"You accepted, and it has guests or a video link\" or \"Your rule says to alert\"."}
+    - {h: Back-to-back warning, p: "If another meeting starts right after this one ends, the alert tells you, and how long your turnaround will be."}
+    - {h: Holds back while you present, p: "Sharing your screen? The alert waits as a small banner until you stop, so nobody sees your calendar by surprise."}
+    - {h: One-off reminders, p: "Add a reminder from the menu and it takes over the screen like any meeting. See and delete them in Settings."}
     - {h: Menu bar countdown, p: "The next meeting and the minutes to it, always in view, with today's list and a one-click pause."}
     - {h: Private by design, p: "No account, no servers, no tracking. Your events are read on your Mac and never leave it."}
     - {h: Pause when you need quiet, p: "Hold alerts for a while from the menu bar, then pick up where you left off."}
-    - {h: Quiet where it should be, p: "Only during working hours, only with a guest list, only with a link: set it up your way."}
+fair:
+  eyebrow: A fair price
+  title: $8, once. That's it.
+  lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no trial that turns into a bill, no ads and no upsell. You buy it once and it's yours.
+  points:
+    - {h: No subscription, p: "Software with no running costs shouldn't bill you every year."}
+    - {h: No ads, no tracking, p: "Not now, not later. Your calendar never leaves your Mac."}
+    - {h: Everything included, p: "No locked features and no \"pro\" tier."}
 pricing:
-  title: Pay once, or try it first
-  lead: No free tier and no ads. Start with 14 days free, then keep it for the year or for good.
-  year: {name: Yearly, price: "$14.99", per: "a year", note: "14 days free, then billed yearly. Cancel anytime in the App Store."}
-  life: {name: Lifetime, price: "$39.99", per: "once", note: "One payment, no subscription. Yours for good."}
-  both: Family Sharing included. Prices in other currencies are set by the App Store.
+  title: One price, paid once
+  lead: Buy it once and keep it, with every future update.
+  name: Curtain Call
+  price: "$8"
+  per: once
+  list:
+    - No subscription, ever
+    - No ads and no tracking
+    - Every feature included
+    - Family Sharing included
+  both: Price in other currencies is set by the App Store.
 faq:
   title: Questions
   items:
@@ -93,8 +111,10 @@ faq:
       a: "Keys are ignored for the first second after an alert appears, so a Return you were already typing can't join a call."
     - q: Does it see or store my calendar?
       a: "Curtain Call reads your events on your Mac to decide what to alert for. There's no account and no server of ours, so your calendar never reaches us. Settings and alert history are plain files on your Mac. See the privacy policy for the details."
+    - q: Is it a subscription?
+      a: "No. You pay $8 once and keep it. There are no servers to pay for, so there's nothing to subscribe to."
     - q: Is there a free version?
-      a: "No, but every new user gets 14 days free. After that it's $14.99 a year, or $39.99 once for good. Both include Family Sharing."
+      a: "No. It's a one-off $8 purchase with no subscription, and Family Sharing is included."
     - q: What does it need?
       a: "A Mac running macOS 15 or later. It will ask for permission to read your calendars the first time you open it."
     - q: Does it listen to my microphone?

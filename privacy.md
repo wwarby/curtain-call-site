@@ -21,7 +21,7 @@ Curtain Call is made by William Warby ("I", "me"). This policy covers the Curtai
 
 **Microphone.** To tell when you're on a call, Curtain Call asks macOS only whether any app is using a microphone. It never records, receives or listens to audio, and it doesn't ask for microphone permission.
 
-**Purchases.** Payments, free trials and subscriptions are handled entirely by Apple through the App Store. I receive no payment details or personal information about buyers. Curtain Call asks the App Store only whether you own it, so it knows whether to alert.
+**Purchases.** The purchase is handled entirely by Apple through the App Store. I receive no payment details or personal information about buyers. Curtain Call asks the App Store only whether you own it, so it knows whether to alert.
 
 **Analytics and tracking.** None. Curtain Call has no analytics, advertising or crash-reporting service and no account system, and it doesn't build a profile of you. If that ever changes, this policy will be updated first and the change will be described in the app's release notes.
 

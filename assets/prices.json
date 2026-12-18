@@ -1,0 +1,5 @@
+{
+  "updated": "fallback",
+  "fallback": { "currency": "USD", "amount": 7.99 },
+  "countries": {}
+}

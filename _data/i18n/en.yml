@@ -6,7 +6,7 @@ nav:
 cta:
   soon: Coming soon to the Mac App Store
   store: Download on the Mac App Store
-  try: "Free for 14 days, then $8 once"
+  try: "Free for 14 days, then $7.99 once"
   requires: Requires macOS 15 or later
 hero:
   eyebrow: Meeting alerts for Mac
@@ -80,8 +80,8 @@ features:
     - {h: Pause when you need quiet, p: "Hold alerts for a while from the menu bar, then pick up where you left off."}
 fair:
   eyebrow: A fair price
-  title: $8, once. That's it.
-  lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no ads and no upsell. Try it free for 14 days, and the trial never bills you. If you like it, you pay $8 once and it's yours.
+  title: $7.99, once. That's it.
+  lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no ads and no upsell. Try it free for 14 days, and the trial never bills you. If you like it, you pay $7.99 once and it's yours.
   points:
     - {h: No subscription, p: "Software with no running costs shouldn't bill you every year."}
     - {h: No ads, no tracking, p: "Not now, not later. Your calendar never leaves your Mac."}
@@ -90,7 +90,7 @@ pricing:
   title: One price, paid once
   lead: Try it free for 14 days. Then pay once and keep it, with every future update.
   name: Curtain Call
-  price: "$8"
+  price: "$7.99"
   per: once
   list:
     - 14 days free to try
@@ -113,9 +113,9 @@ faq:
     - q: Does it see or store my calendar?
       a: "Curtain Call reads your events on your Mac to decide what to alert for. There's no account and no server of ours, so your calendar never reaches us. Settings and alert history are plain files on your Mac. See the privacy policy for the details."
     - q: Is it a subscription?
-      a: "No. You pay $8 once and keep it. There are no servers to pay for, so there's nothing to subscribe to."
+      a: "No. You pay $7.99 once and keep it. There are no servers to pay for, so there's nothing to subscribe to."
     - q: Is there a free version?
-      a: "No, but it's free to try for 14 days. After that it's a one-off $8 purchase with no subscription, and Family Sharing is included."
+      a: "No, but it's free to try for 14 days. After that it's a one-off $7.99 purchase with no subscription, and Family Sharing is included."
     - q: What does it need?
       a: "A Mac running macOS 15 or later. It will ask for permission to read your calendars the first time you open it."
     - q: Does it listen to my microphone?

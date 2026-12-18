@@ -59,3 +59,22 @@
     location.href = (slug ? `/${slug}` : '') + (path === '/' ? '/' : path);
   });
 })();
+
+// Local price: the page says "$7.99" (USD); swap it for the App Store price in the visitor's country when known.
+// assets/prices.json comes from scripts/iap-prices.mjs once the in-app purchase exists in App Store Connect.
+(async () => {
+  try {
+    const langs = navigator.languages?.length ? navigator.languages : [navigator.language];
+    let region = null;
+    for (const l of langs) { try { region = new Intl.Locale(l).region; } catch {} if (region) break; }
+    if (!region) { try { region = new Intl.Locale(langs[0]).maximize().region; } catch {} }
+    const data = await (await fetch('/assets/prices.json')).json();
+    const p = data.countries?.[region];
+    if (!p || (p.currency === 'USD' && p.amount === 7.99)) return;
+    const text = new Intl.NumberFormat(langs[0], { style: 'currency', currency: p.currency }).format(p.amount);
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      if (n.nodeValue.includes('$7.99')) n.nodeValue = n.nodeValue.replaceAll('$7.99', text);
+    }
+  } catch {}
+})();

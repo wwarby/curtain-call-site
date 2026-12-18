@@ -4,7 +4,7 @@ domain: curtaincall.wwarby.com
 tagline: Never miss the meeting that matters.
 api: https://curtaincall-api.wwarby.com
 turnstile_sitekey: "0x4AAAAAAG0RBbgIvnAsNzbk"
-price: "$8"
+price: "$7.99"
 store:
   live: false
   url: ""

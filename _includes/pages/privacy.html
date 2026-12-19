@@ -3,4 +3,5 @@
   <h1>{{ t.privacy.title }}</h1>
   <p>{{ t.privacy.updated_label }} {{ t.privacy.updated }}</p>
   {{ t.privacy.body | markdownify }}
+  <p class="optout"><button type="button" class="btn" data-analytics-opt-out>{{ t.privacy.opt_out }}</button> <button type="button" class="btn" data-analytics-opt-in>{{ t.privacy.opt_in }}</button></p>
 </div>

@@ -8,4 +8,6 @@ price: "$7.99"
 store:
   live: false
   url: ""
-updated_privacy: "18 December 2026"
+  # Apple provider token (App Store Connect > Analytics > campaign links): when set, store links carry pt= and ct=.
+  provider_token: ""
+updated_privacy: "19 December 2026"

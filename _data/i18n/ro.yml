@@ -74,7 +74,7 @@ features:
     - {h: "Fiecare alertă spune de ce", p: "O linie discretă pe alertă îți arată ce a determinat apariția ei, cum ar fi „Ai acceptat, iar evenimentul are invitați sau un link video” sau „Regula ta spune să alertezi”."}
     - {h: "Avertisment pentru întâlniri consecutive", p: "Dacă o altă întâlnire începe imediat după ce se termină aceasta, alerta îți spune asta și cât timp de pauză vei avea."}
     - {h: "Se oprește cât timp prezinți", p: "Îți partajezi ecranul? Alerta așteaptă sub formă de banner mic până când te oprești, ca nimeni să nu-ți vadă calendarul pe neașteptate."}
-    - {h: "Mementouri unice", p: "Adaugă un memento din meniu și acesta preia ecranul ca orice întâlnire. Vezi-le și șterge-le în Setări."}
+    - {h: "Mementouri unice", p: "Fără cont și fără date din calendar pe niciun server. Evenimentele tale sunt citite pe Mac-ul tău și nu îl părăsesc niciodată."}
     - {h: "Numărătoare inversă în bara de meniu", p: "Următoarea întâlnire și minutele până la ea, mereu vizibile, cu lista de azi și o pauză dintr-un clic."}
     - {h: "Privat prin design", p: "Fără cont, fără servere, fără urmărire. Evenimentele tale sunt citite pe Mac-ul tău și nu părăsesc niciodată acest dispozitiv."}
     - {h: "Pauză când ai nevoie de liniște", p: "Ține alertele în pauză o vreme din bara de meniu, apoi reia de unde ai rămas."}
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call face un lucru simplu, iar întreținerea nu costă nimic, pentru că nu există servere. Așadar, nu există abonament, reclame sau vânzări suplimentare. Încearcă gratuit timp de 14 zile, iar perioada de probă nu te taxează niciodată. Dacă îți place, plătești $7.99 o singură dată și aplicația este a ta."
   points:
     - {h: "Fără abonament", p: "Un software fără costuri de funcționare nu ar trebui să te taxeze în fiecare an."}
-    - {h: "Fără reclame, fără urmărire", p: "Nici acum, nici mai târziu. Calendarul tău nu părăsește niciodată Mac-ul."}
+    - {h: "Fără reclame, fără conturi", p: "Nici acum, nici mai târziu. Calendarul tău nu părăsește niciodată Mac-ul."}
     - {h: "Totul inclus", p: "Nicio funcție blocată și niciun nivel „pro”."}
 pricing:
   title: "Un preț, plătit o singură dată"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 zile gratuite de încercare"
     - "Fără abonament, niciodată"
-    - "Fără reclame și fără urmărire"
+    - "Fără reclame și fără conturi"
     - "Toate funcțiile incluse"
     - "Partajare în familie inclusă"
   both: "Prețul în alte valute este stabilit de App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Asistență Curtain Call"
   support_desc: "Primești ajutor cu Curtain Call, aplicația de alerte pentru întâlniri de pe Mac. Răspunsuri la întrebările frecvente și un formular pentru a contacta dezvoltatorul."
   privacy_title: "Politica de confidențialitate · Curtain Call"
-  privacy_desc: "Cum gestionează Curtain Call datele tale. Calendarul tău este citit pe Mac și nu ne este trimis niciodată. Fără cont și fără urmărire."
+  privacy_desc: "Cum gestionează Curtain Call datele tale. Calendarul tău este citit pe Mac și nu ne este trimis niciodată. Fără cont și fără reclame."
   og_alt: "Alerta pe tot ecranul a Curtain Call pentru următoarea întâlnire"
   app_desc: "Aplicație pentru bara de meniu de pe Mac care ocupă fiecare ecran chiar înainte de întâlnirile importante și te conectează în apel cu o singură apăsare de tastă."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Politica de confidențialitate"
   updated_label: "Ultima actualizare"
-  updated: "18 decembrie 2026"
+  updated: "19 decembrie 2026"
+  opt_out: "Nu mai număra vizitele mele pe acest site"
+  opt_in: "Numără din nou vizitele mele"
   body: |
-    Curtain Call este realizată de William Warby („eu”, „mie”). Această politică acoperă aplicația Curtain Call pentru Mac și acest site web. Pe scurt: calendarul tău rămâne pe Mac, nu am servere care să-l primească și nu există cont sau urmărire.
+    Curtain Call este realizată de William Warby („eu”, „mie”). Această politică acoperă aplicația Curtain Call pentru Mac și acest site web. Pe scurt: calendarul tău rămâne pe Mac, nu există servere care să-l primească și nu există un cont. Singurul lucru pe care îl numărăm este ce funcții sunt folosite, anonim, iar tu poți dezactiva asta.
 
     ## Ce face aplicația cu datele tale
 
@@ -190,7 +192,7 @@ privacy:
 
     **Achiziții.** Achiziția este gestionată integral de Apple prin App Store. Eu nu primesc detalii de plată sau informații personale despre cumpărători. Curtain Call întreabă App Store doar dacă deții aplicația, ca să știe dacă trebuie să alerteze.
 
-    **Analize și urmărire.** Niciuna. Curtain Call nu are servicii de analiză, publicitate sau raportare a erorilor și nici sistem de conturi și nu construiește un profil al tău. Dacă asta se va schimba vreodată, această politică va fi actualizată mai întâi, iar schimbarea va fi descrisă în notele de lansare ale aplicației.
+    **Statistici anonime de utilizare.** Curtain Call numără ce funcții sunt folosite (de exemplu, că o alertă a fost amânată, că a fost pornită o pauză sau că a fost modificată o setare), ca să o pot îmbunătăți. Fiecare număr este o etichetă scurtă, de exemplu „amânată, 5 minute”. Nu include niciodată calendarul, titlurile întâlnirilor, participanții, conturile, ce scrii, adresa ta de e-mail, locația sau vreun identificator al tău ori al Mac-ului tău. Numărătorile merg către un serviciu pe care îl administrez pe Cloudflare, care folosește adresa ta IP doar în momentul în care stabilește țara și nu o stochează niciodată. Doar copiile instalate din Mac App Store sau TestFlight trimit ceva. Poți dezactiva asta în Setări → General → „Trimite statistici anonime de utilizare”. Curtain Call nu are publicitate, nu urmărește activitatea dincolo de alte aplicații sau site-uri, nu are sistem de conturi și nu construiește un profil despre tine.
 
     ## Datele Google și Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Acest site web
 
-    Acest site nu setează cookie-uri și nu folosește trackere de analiză sau publicitate. Paginile și fonturile sunt servite de pe site în sine. Ca orice gazdă web, gazda sa (GitHub Pages) și furnizorul de DNS (Cloudflare) pot păstra jurnale obișnuite ale serverului, precum adresele IP, conform propriilor politici.
+    Acest site nu setează cookie-uri și nu are trackere publicitare. Numără vizualizările paginilor și clicurile pe butoane și linkuri în mod anonim (fără cookie-uri, fără identificator stocat, fără date personale), folosind același serviciu ca aplicația, și nu face nimic dacă browserul tău trimite semnalul Global Privacy Control. Poți să-l dezactivezi și mai jos. Paginile și fonturile sunt servite de pe site-ul în sine. Ca orice gazdă web, gazda (GitHub Pages) și furnizorul DNS (Cloudflare) pot păstra jurnale obișnuite ale serverului, cum ar fi adresele IP, conform propriilor politici.
 
     **Formularul de contact.** Dacă trimiți un mesaj de pe pagina de asistență, detaliile pe care le scrii, fișierele atașate și adresa ta de e-mail sunt folosite ca să-ți răspund. Sunt protejate împotriva spamului de Cloudflare Turnstile, livrate prin e-mail cu Resend și citite în cutia mea poștală. Păstrez e-mailurile de asistență atâta timp cât sunt utile pentru a te ajuta și a îmbunătăți aplicația și le șterg la cerere.
 
     ## Cu cine împărtășesc datele
 
-    Cu nimeni, în afara serviciilor de mai sus, care prelucrează ce au nevoie pentru propria lor activitate (Apple pentru achiziții; Google și Microsoft pentru conturile pe care le conectezi; serviciile formularului de contact pentru mesajele pe care le trimiți). Nu îmi vând datele și nu o voi face niciodată.
+    Cu nimeni, în afara serviciilor de mai sus, care prelucrează ce au nevoie pentru propria lor activitate (Apple pentru achiziții; Google și Microsoft pentru conturile pe care le conectezi; serviciile formularului de contact pentru mesajele trimise; Cloudflare pentru numărătorile anonime de utilizare). Nu vând datele tale și nu o voi face niciodată.
 
     ## Drepturile tale
 

@@ -74,7 +74,7 @@ features:
     - {h: "Mọi thông báo đều giải thích lý do", p: "Một dòng mờ trên thông báo cho biết điều gì khiến nó xuất hiện, chẳng hạn như “Bạn đã chấp nhận, và cuộc họp có khách mời hoặc liên kết video” hoặc “Quy tắc của bạn yêu cầu thông báo”."}
     - {h: "Cảnh báo nối tiếp", p: "Nếu một cuộc họp khác bắt đầu ngay sau khi cuộc này kết thúc, thông báo sẽ cho bạn biết và thời gian chuyển tiếp của bạn sẽ là bao lâu."}
     - {h: "Giữ lại khi bạn trình bày", p: "Đang chia sẻ màn hình? Thông báo sẽ chờ dưới dạng biểu ngữ nhỏ cho đến khi bạn dừng, để không ai bất ngờ thấy lịch của bạn."}
-    - {h: "Lời nhắc một lần", p: "Thêm lời nhắc từ thanh menu và nó sẽ chiếm màn hình như bất kỳ cuộc họp nào. Xem và xóa chúng trong Cài đặt."}
+    - {h: "Lời nhắc một lần", p: "Không có tài khoản và không có dữ liệu lịch trên bất kỳ máy chủ nào. Sự kiện của bạn được đọc trên Mac và không bao giờ rời khỏi Mac."}
     - {h: "Đếm ngược trên thanh menu", p: "Cuộc họp tiếp theo và số phút còn lại luôn hiển thị, cùng danh sách hôm nay và nút tạm dừng chỉ một cú nhấp."}
     - {h: "Riêng tư theo thiết kế", p: "Không tài khoản, không máy chủ, không theo dõi. Sự kiện của bạn được đọc trên Mac và không bao giờ rời khỏi máy."}
     - {h: "Tạm dừng khi bạn cần yên tĩnh", p: "Tạm giữ thông báo trong một lúc từ thanh menu, rồi tiếp tục từ chỗ bạn đã dừng."}
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call làm một việc đơn giản, và chi phí vận hành gần như bằng không vì không có máy chủ. Vì vậy không có đăng ký, không quảng cáo và không bán thêm. Dùng thử miễn phí 14 ngày, và bản dùng thử không bao giờ tính phí bạn. Nếu thích, bạn trả $7.99 một lần và ứng dụng sẽ thuộc về bạn."
   points:
     - {h: "Không đăng ký", p: "Phần mềm không tốn chi phí vận hành thì không nên thu phí bạn mỗi năm."}
-    - {h: "Không quảng cáo, không theo dõi", p: "Không hôm nay, cũng không sau này. Lịch của bạn không bao giờ rời khỏi Mac."}
+    - {h: "Không quảng cáo, không tài khoản", p: "Không hôm nay, cũng không sau này. Lịch của bạn không bao giờ rời khỏi Mac."}
     - {h: "Bao gồm tất cả", p: "Không có tính năng bị khóa và không có bậc “pro”."}
 pricing:
   title: "Một mức giá, trả một lần"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "Dùng thử miễn phí 14 ngày"
     - "Không đăng ký, mãi mãi"
-    - "Không quảng cáo và không theo dõi"
+    - "Không quảng cáo và không tài khoản"
     - "Bao gồm mọi tính năng"
     - "Bao gồm Chia sẻ trong gia đình"
   both: "Giá bằng các loại tiền khác do App Store quyết định."
@@ -143,7 +143,7 @@ meta:
   support_title: "Hỗ trợ Curtain Call"
   support_desc: "Nhận trợ giúp cho Curtain Call, ứng dụng thông báo họp trên Mac. Câu trả lời cho các câu hỏi thường gặp và biểu mẫu để liên hệ với nhà phát triển."
   privacy_title: "Chính sách quyền riêng tư · Curtain Call"
-  privacy_desc: "Cách Curtain Call xử lý dữ liệu của bạn. Lịch của bạn được đọc trên Mac và không bao giờ gửi cho chúng tôi. Không tài khoản, không theo dõi."
+  privacy_desc: "Cách Curtain Call xử lý dữ liệu của bạn. Lịch của bạn được đọc trên Mac và không bao giờ gửi cho chúng tôi. Không tài khoản, không quảng cáo."
   og_alt: "Thông báo toàn màn hình của Curtain Call cho cuộc họp tiếp theo"
   app_desc: "Ứng dụng thanh menu cho Mac, chiếm mọi màn hình ngay trước các cuộc họp quan trọng và vào cuộc gọi chỉ với một phím."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Chính sách quyền riêng tư"
   updated_label: "Cập nhật lần cuối"
-  updated: "18 tháng 12 năm 2026"
+  updated: "19 tháng 12 năm 2026"
+  opt_out: "Ngừng đếm lượt truy cập của tôi vào trang web này"
+  opt_in: "Đếm lại lượt truy cập của tôi"
   body: |
-    Curtain Call do William Warby thực hiện (“tôi”). Chính sách này áp dụng cho ứng dụng Curtain Call trên Mac và trang web này. Tóm lại: lịch của bạn ở lại trên Mac, tôi không có máy chủ nào nhận được nó, và không có tài khoản cũng không có theo dõi nào.
+    Curtain Call do William Warby thực hiện (“tôi”). Chính sách này áp dụng cho ứng dụng Curtain Call trên Mac và trang web này. Tóm lại: lịch của bạn ở lại trên Mac, tôi không có máy chủ nào nhận nó và không có tài khoản. Điều duy nhất tôi đếm là những tính năng nào được dùng, một cách ẩn danh, và bạn có thể tắt điều đó.
 
     ## Ứng dụng làm gì với dữ liệu của bạn
 
@@ -190,7 +192,7 @@ privacy:
 
     **Mua hàng.** Việc mua hàng do Apple xử lý hoàn toàn qua App Store. Tôi không nhận được thông tin thanh toán hay thông tin cá nhân nào của người mua. Curtain Call chỉ hỏi App Store xem bạn có sở hữu ứng dụng hay không, để biết có nên thông báo hay không.
 
-    **Phân tích và theo dõi.** Không có. Curtain Call không có dịch vụ phân tích, quảng cáo hay báo cáo sự cố nào, cũng không có hệ thống tài khoản, và không xây dựng hồ sơ về bạn. Nếu điều đó có thay đổi, chính sách này sẽ được cập nhật trước và thay đổi sẽ được mô tả trong ghi chú phát hành của ứng dụng.
+    **Thống kê sử dụng ẩn danh.** Curtain Call đếm các tính năng được sử dụng (ví dụ một cảnh báo được hoãn, một lần tạm nghỉ được bắt đầu hoặc một cài đặt được thay đổi) để tôi có thể cải thiện ứng dụng. Mỗi số đếm là một nhãn ngắn, chẳng hạn “hoãn, 5 phút”. Nó không bao giờ bao gồm lịch của bạn, tiêu đề cuộc họp, người tham dự, tài khoản, nội dung bạn gõ, địa chỉ email, vị trí hay bất kỳ định danh nào về bạn hoặc Mac của bạn. Số đếm được gửi đến một dịch vụ tôi vận hành trên Cloudflare; dịch vụ này chỉ dùng địa chỉ IP của bạn ngay tại thời điểm xác định quốc gia và không bao giờ lưu trữ nó. Chỉ những bản cài đặt từ Mac App Store hoặc TestFlight mới gửi bất cứ thứ gì. Bạn có thể tắt tính năng này trong Cài đặt → Chung → “Chia sẻ thống kê sử dụng ẩn danh”. Curtain Call không có quảng cáo, không theo dõi qua các ứng dụng hoặc trang web khác, không có hệ thống tài khoản và không xây dựng hồ sơ về bạn.
 
     ## Dữ liệu của Google và Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Trang web này
 
-    Trang web này không đặt cookie và không dùng công cụ phân tích hay theo dõi quảng cáo nào. Các trang và phông chữ được phục vụ từ chính trang web. Cũng như mọi máy chủ lưu trữ web, nhà cung cấp lưu trữ (GitHub Pages) và nhà cung cấp DNS (Cloudflare) của trang có thể giữ nhật ký máy chủ thông thường như địa chỉ IP, theo chính sách riêng của họ.
+    Trang web này không đặt cookie và không có trình theo dõi quảng cáo. Trang web đếm lượt xem trang và lượt nhấp vào các nút và liên kết một cách ẩn danh (không cookie, không lưu định danh, không dữ liệu cá nhân), dùng cùng dịch vụ với ứng dụng, và không làm gì nếu trình duyệt của bạn gửi tín hiệu Global Privacy Control. Bạn cũng có thể tắt bên dưới. Các trang và phông chữ được phục vụ từ chính trang web. Như mọi máy chủ lưu trữ web, máy chủ lưu trữ (GitHub Pages) và nhà cung cấp DNS (Cloudflare) có thể giữ nhật ký máy chủ thông thường như địa chỉ IP, theo chính sách của họ.
 
     **Biểu mẫu liên hệ.** Nếu bạn gửi tin nhắn từ trang hỗ trợ, các thông tin bạn nhập, mọi tệp đính kèm và địa chỉ email của bạn sẽ được dùng để trả lời bạn. Chúng được bảo vệ khỏi thư rác bởi Cloudflare Turnstile, được gửi qua email bằng Resend, và được đọc trong hộp thư của tôi. Tôi giữ email hỗ trợ miễn là chúng còn hữu ích để giúp bạn và cải thiện ứng dụng, và sẽ xóa theo yêu cầu.
 
     ## Tôi chia sẻ dữ liệu với ai
 
-    Không ai cả, ngoài các dịch vụ nêu trên, những dịch vụ xử lý những gì cần thiết cho công việc của họ (Apple cho việc mua hàng; Google và Microsoft cho các tài khoản bạn kết nối; các dịch vụ biểu mẫu liên hệ cho tin nhắn bạn gửi). Tôi không bán dữ liệu của bạn và sẽ không bao giờ làm vậy.
+    Không ai ngoài các dịch vụ nêu trên, những dịch vụ xử lý những gì cần thiết cho công việc của họ (Apple cho việc mua hàng; Google và Microsoft cho các tài khoản bạn kết nối; các dịch vụ biểu mẫu liên hệ cho tin nhắn bạn gửi; Cloudflare cho số đếm sử dụng ẩn danh). Tôi không bán dữ liệu của bạn và sẽ không bao giờ làm vậy.
 
     ## Quyền của bạn
 

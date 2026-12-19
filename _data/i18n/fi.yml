@@ -76,7 +76,7 @@ features:
     - {h: "Pidättyy, kun esität", p: "Jaatko näytön? Hälytys odottaa pienenä bannerina, kunnes lopetat, joten kukaan ei näe kalenteriasi yllättäen."}
     - {h: "Kertaluonteiset muistutukset", p: "Lisää muistutus valikosta, ja se valtaa näytön kuten mikä tahansa kokous. Näet ja poistat ne Asetuksissa."}
     - {h: "Laskuri valikkopalkissa", p: "Seuraava kokous ja minuutit siihen aina näkyvissä, mukana tämän päivän lista ja yhdellä napsautuksella tehtävä tauko."}
-    - {h: "Yksityinen suunnittelultaan", p: "Ei tiliä, ei palvelimia, ei seurantaa. Tapahtumasi luetaan Macilla, eivätkä ne koskaan poistu siitä."}
+    - {h: "Yksityinen suunnittelultaan", p: "Ei tiliä eikä kalenteritietoja missään palvelimella. Tapahtumasi luetaan Macilla, eikä niitä koskaan lähetetä mihinkään."}
     - {h: "Tauko, kun tarvitset rauhaa", p: "Pidä hälytykset tauolla hetken valikkopalkista ja jatka siitä, mihin jäit."}
 fair:
   eyebrow: "Reilu hinta"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call tekee yhden yksinkertaisen asian, eikä sen pitäminen käynnissä maksa mitään, koska palvelimia ei ole. Siksi tilausta, mainoksia tai lisämyyntiä ei ole. Kokeile ilmaiseksi 14 päivää, eikä kokeilu veloita sinua koskaan. Jos pidät sovelluksesta, maksat $7.99 kerran, ja se on sinun."
   points:
     - {h: "Ei tilausta", p: "Ohjelmisto, jolla ei ole käyttökustannuksia, ei pidä veloittaa joka vuosi."}
-    - {h: "Ei mainoksia, ei seurantaa", p: "Ei nyt eikä myöhemminkään. Kalenterisi ei koskaan poistu Macilta."}
+    - {h: "Ei mainoksia, ei tilejä", p: "Ei nyt eikä myöhemminkään. Kalenterisi ei koskaan poistu Macilta."}
     - {h: "Kaikki mukana", p: "Ei lukittuja ominaisuuksia eikä ”pro”-tasoa."}
 pricing:
   title: "Yksi hinta, maksettu kerran"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 päivää ilmaiseksi kokeiluun"
     - "Ei tilausta koskaan"
-    - "Ei mainoksia eikä seurantaa"
+    - "Ei mainoksia eikä tilejä"
     - "Kaikki ominaisuudet mukana"
     - "Perheen jakaminen mukana"
   both: "Muiden valuuttojen hinnat määrittää App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Callin tuki"
   support_desc: "Apua Curtain Callin käyttöön, Mac-kokoushälytyssovellus. Vastaukset yleisimpiin kysymyksiin ja lomake, jolla otat yhteyttä kehittäjään."
   privacy_title: "Tietosuojakäytäntö · Curtain Call"
-  privacy_desc: "Miten Curtain Call käsittelee tietojasi. Kalenteriasi luetaan Macilla, eikä sitä koskaan lähetetä meille. Ei tiliä, ei seurantaa."
+  privacy_desc: "Miten Curtain Call käsittelee tietojasi. Kalenteriasi luetaan Macilla, eikä sitä koskaan lähetetä meille. Ei tiliä, ei mainoksia."
   og_alt: "Curtain Callin koko näytön hälytys seuraavaa kokousta varten"
   app_desc: "Mac-valikkopalkkisovellus, joka peittää jokaisen näytön juuri ennen tärkeitä kokouksia ja vie puheluun yhdellä näppäimellä."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Tietosuojakäytäntö"
   updated_label: "Viimeksi päivitetty"
-  updated: "18. joulukuuta 2026"
+  updated: "19. joulukuuta 2026"
+  opt_out: "Lopeta vierailujeni laskeminen tällä sivustolla"
+  opt_in: "Laske vierailuni taas"
   body: |
-    Curtain Callin tekijä on William Warby (”minä”). Tämä käytäntö koskee Curtain Call -Mac-sovellusta ja tätä verkkosivustoa. Lyhyesti: kalenterisi pysyy Macilla, minulla ei ole palvelimia, jotka sitä vastaanottavat, eikä tilejä tai seurantaa ole.
+    Curtain Callin on tehnyt William Warby (“minä”). Tämä tietosuojakäytäntö koskee Curtain Call -sovellusta Macille ja tätä verkkosivustoa. Lyhyesti: kalenterisi pysyy Macillasi, minulla ei ole palvelimia, jotka sen vastaanottavat, eikä tiliä ole. Ainoa, mitä lasken, on se, mitä ominaisuuksia käytetään, anonyymisti, ja voit kytkeä sen pois.
 
     ## Mitä sovellus tekee tiedoillasi
 
@@ -190,7 +192,7 @@ privacy:
 
     **Ostokset.** Apple hoitaa ostot kokonaan App Storen kautta. En saa maksutietoja enkä henkilötietoja ostajista. Curtain Call kysyy App Storelta vain, omistatko sovelluksen, jotta se tietää, hälyttääkö se.
 
-    **Analytiikka ja seuranta.** Ei lainkaan. Curtain Callissa ei ole analytiikkaa, mainontaa eikä kaatumisraportointipalvelua, eikä tilijärjestelmää, eikä se rakenna profiilia sinusta. Jos tämä joskus muuttuu, tämä käytäntö päivitetään ensin, ja muutos kuvataan sovelluksen julkaisutiedoissa.
+    **Anonyymit käyttötilastot.** Curtain Call laskee, mitä ominaisuuksia käytetään (esimerkiksi että hälytys siirrettiin myöhemmäksi, tauko aloitettiin tai asetus muutettiin), jotta voin parantaa sovellusta. Jokainen laskuri on lyhyt merkintä, kuten “snoozed, 5 minutes”. Se ei koskaan sisällä kalenteriasi, kokousten nimiä, osallistujia, tilejä, mitään kirjoittamaasi, sähköpostiosoitettasi, sijaintiasi tai mitään tunnistetta sinusta tai Macistasi. Laskurit lähetetään palveluun, jota ylläpidän Cloudflaressa; se käyttää IP-osoitettasi vain hetkellisesti selvittääkseen maasi eikä tallenna sitä koskaan. Vain Mac App Storesta tai TestFlightistä asennetut kopiot lähettävät mitään. Voit kytkeä tämän pois kohdasta Asetukset → Yleiset → “Jaa anonyymit käyttötilastot”. Curtain Callissa ei ole mainontaa, seurantaa muiden sovellusten tai sivustojen yli eikä tilijärjestelmää, eikä se rakenna profiilia sinusta.
 
     ## Google- ja Microsoft-tiedot
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Tämä verkkosivusto
 
-    Tämä verkkosivusto ei aseta evästeitä eikä käytä analytiikkaa tai mainosseurantaa. Sivut ja fontit tarjoillaan sivustolta itseltään. Kuten mikä tahansa verkkopalvelu, sen isäntä (GitHub Pages) ja DNS-palveluntarjoaja (Cloudflare) voivat säilyttää tavallisia palvelinlokeja, kuten IP-osoitteita, omien käytäntöjensä mukaisesti.
+    Tämä verkkosivusto ei aseta evästeitä eikä sisällä mainosseurantaa. Se laskee sivujen katseluja ja klikkauksia painikkeisiinsa ja linkkeihinsä anonyymisti (ei evästeitä, ei tallennettua tunnistetta, ei henkilötietoja) samalla palvelulla kuin sovellus, eikä tee mitään, jos selaimesi lähettää Global Privacy Control -signaalin. Voit myös lopettaa sen alla. Sivut ja fontit tarjoillaan itse sivustolta. Kuten mikä tahansa verkkoisäntä, sen isäntä (GitHub Pages) ja DNS-palveluntarjoaja (Cloudflare) voivat säilyttää tavallisia palvelinlokeja, kuten IP-osoitteita, omien käytäntöjensä mukaisesti.
 
     **Yhteydenottolomake.** Jos lähetät viestin tukisivulta, kirjoittamasi tiedot, mahdolliset liitetiedostot ja sähköpostiosoitteesi käytetään vastaamiseen. Roskapostilta ne suojataan Cloudflare Turnstilellä, ne toimitetaan sähköpostitse Resendin kautta ja ne luetaan postilaatikossani. Säilytän tukisähköposteja niin kauan kuin ne ovat hyödyllisiä sinun auttamisessasi ja sovelluksen parantamisessa, ja poistan ne pyynnöstä.
 
     ## Kenelle jaan tietoja
 
-    Kenellekään sen lisäksi, mitä edellä mainitut palvelut hoitavat omaa tehtäväänsä varten: Apple ostoille, Google ja Microsoft yhdistämillesi tileille ja yhteydenottolomakkeen palvelut lähettämillesi viesteille. En myy tietojasi, enkä aio koskaan.
+    Ei kenellekään muulle kuin edellä mainituille palveluille, jotka käsittelevät sen, mitä ne tarvitsevat omaan työhönsä (Apple ostoille; Google ja Microsoft yhdistämillesi tileille; yhteydenottolomakkeen palvelut lähettämillesi viesteille; Cloudflare anonyymeille käyttölaskureille). En myy tietojasi enkä tule koskaan myymään.
 
     ## Oikeutesi
 

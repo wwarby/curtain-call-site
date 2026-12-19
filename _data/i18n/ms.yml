@@ -76,7 +76,7 @@ features:
     - {h: "Menahan diri semasa anda membentang", p: "Berkongsi skrin anda? Amaran menunggu sebagai sepanduk kecil sehingga anda berhenti, supaya tiada siapa melihat kalendar anda tanpa diduga."}
     - {h: "Peringatan sekali sahaja", p: "Tambah peringatan daripada menu dan ia menguasai skrin seperti mana-mana mesyuarat. Lihat dan padamkannya dalam Tetapan."}
     - {h: "Kiraan detik dalam bar menu", p: "Mesyuarat seterusnya dan minit yang berbaki, sentiasa kelihatan, dengan senarai hari ini dan jeda dengan satu klik."}
-    - {h: "Privasi mengikut reka bentuk", p: "Tiada akaun, tiada pelayan, tiada penjejakan. Acara anda dibaca pada Mac anda dan tidak pernah meninggalkannya."}
+    - {h: "Privasi mengikut reka bentuk", p: "Tiada akaun dan tiada data kalendar di mana-mana pelayan. Acara anda dibaca pada Mac anda dan tidak pernah meninggalkannya."}
     - {h: "Jeda apabila anda perlukan ketenangan", p: "Tahan amaran seketika dari bar menu, kemudian sambung semula dari tempat anda berhenti."}
 fair:
   eyebrow: "Harga yang adil"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call melakukan satu perkara yang mudah, dan kosnya tiada untuk terus berjalan kerana tiada pelayan. Maka tiada langganan, tiada iklan dan tiada jualan tambahan. Cuba percuma selama 14 hari, dan percubaan tidak pernah mengenakan bayaran kepada anda. Jika anda suka, anda bayar $7.99 sekali dan ia menjadi milik anda."
   points:
     - {h: "Tiada langganan", p: "Perisian tanpa kos berterusan tidak sepatutnya mengenakan bayaran setiap tahun."}
-    - {h: "Tiada iklan, tiada penjejakan", p: "Bukan sekarang, bukan kemudian. Kalendar anda tidak pernah meninggalkan Mac anda."}
+    - {h: "Tiada iklan, tiada akaun", p: "Bukan sekarang, bukan kemudian. Kalendar anda tidak pernah meninggalkan Mac anda."}
     - {h: "Semua disertakan", p: "Tiada ciri berkunci dan tiada peringkat \"pro\"."}
 pricing:
   title: "Satu harga, dibayar sekali"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "Percuma selama 14 hari untuk dicuba"
     - "Tiada langganan, selamanya"
-    - "Tiada iklan dan tiada penjejakan"
+    - "Tiada iklan dan tiada akaun"
     - "Setiap ciri disertakan"
     - "Perkongsian Keluarga disertakan"
   both: "Harga dalam mata wang lain ditetapkan oleh App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Sokongan Curtain Call"
   support_desc: "Dapatkan bantuan dengan Curtain Call, apl amaran mesyuarat untuk Mac. Jawapan kepada soalan lazim dan borang untuk menghubungi pembangun."
   privacy_title: "Dasar privasi · Curtain Call"
-  privacy_desc: "Cara Curtain Call mengendalikan data anda. Kalendar anda dibaca pada Mac anda dan tidak pernah dihantar kepada kami. Tiada akaun, tiada penjejakan."
+  privacy_desc: "Cara Curtain Call mengendalikan data anda. Kalendar anda dibaca pada Mac anda dan tidak pernah dihantar kepada kami. Tiada akaun, tiada iklan."
   og_alt: "Pemberitahuan skrin penuh Curtain Call untuk mesyuarat seterusnya"
   app_desc: "Apl bar menu Mac yang menguasai setiap skrin sebelum mesyuarat penting dan membawa anda ke panggilan dengan satu kekunci."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Dasar privasi"
   updated_label: "Kemas kini terakhir"
-  updated: "18 Disember 2026"
+  updated: "19 Disember 2026"
+  opt_out: "Berhenti mengira lawatan saya ke laman web ini"
+  opt_in: "Kira semula lawatan saya"
   body: |
-    Curtain Call dibuat oleh William Warby ("saya"). Dasar ini meliputi apl Mac Curtain Call dan laman web ini. Ringkasnya: kalendar anda kekal di Mac anda, saya tidak mempunyai pelayan yang menerimanya, dan tiada akaun atau penjejakan.
+    Curtain Call dibuat oleh William Warby (“saya”). Dasar ini meliputi aplikasi Mac Curtain Call dan laman web ini. Ringkasnya: kalendar anda kekal pada Mac anda, saya tiada pelayan yang menerimanya dan tiada akaun. Satu-satunya perkara yang saya kira ialah ciri mana yang digunakan, secara tanpa nama, dan anda boleh mematikannya.
 
     ## Apa yang dilakukan apl dengan data anda
 
@@ -190,7 +192,7 @@ privacy:
 
     **Pembelian.** Pembelian dikendalikan sepenuhnya oleh Apple melalui App Store. Saya tidak menerima butiran pembayaran atau maklumat peribadi tentang pembeli. Curtain Call hanya bertanya App Store sama ada anda memilikinya, supaya ia tahu sama ada hendak memberi amaran.
 
-    **Analitik dan penjejakan.** Tiada. Curtain Call tidak mempunyai perkhidmatan analitik, pengiklanan atau pelaporan ranap, dan tiada sistem akaun, serta tidak membina profil tentang anda. Jika itu pernah berubah, dasar ini akan dikemas kini dahulu dan perubahan itu akan diterangkan dalam nota keluaran apl.
+    **Statistik penggunaan tanpa nama.** Curtain Call mengira ciri yang digunakan (contohnya bahawa makluman telah ditangguhkan, rehat telah dimulakan atau tetapan telah diubah) supaya saya dapat menambah baiknya. Setiap kiraan ialah label pendek seperti “ditangguhkan, 5 minit”. Ia tidak pernah merangkumi kalendar anda, tajuk mesyuarat, peserta, akaun, apa sahaja yang anda taipkan, alamat e-mel anda, lokasi anda atau sebarang pengecam tentang anda atau Mac anda. Kiraan dihantar ke perkhidmatan yang saya jalankan di Cloudflare, yang menggunakan alamat IP anda hanya pada saat itu untuk menentukan negara anda dan tidak pernah menyimpannya. Hanya salinan yang dipasang daripada Mac App Store atau TestFlight menghantar apa-apa. Anda boleh mematikannya dalam Tetapan → Umum → “Kongsi statistik penggunaan tanpa nama”. Curtain Call tiada pengiklanan, penjejakan merentasi aplikasi atau laman lain, atau sistem akaun, dan ia tidak membina profil tentang anda.
 
     ## Data Google dan Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Laman web ini
 
-    Laman web ini tidak menetapkan kuki dan tidak menggunakan penjejak analitik atau pengiklanan. Halaman dan fon dihidangkan daripada laman itu sendiri. Seperti mana-mana hos web, hosnya (GitHub Pages) dan penyedia DNS (Cloudflare) mungkin menyimpan log pelayan biasa seperti alamat IP, di bawah dasar mereka sendiri.
+    Laman web ini tidak menetapkan kuki dan tiada penjejak pengiklanan. Ia mengira paparan halaman dan klik pada butang serta pautannya secara tanpa nama (tiada kuki, tiada pengecam yang disimpan, tiada data peribadi), menggunakan perkhidmatan yang sama seperti aplikasi, dan tidak melakukan apa-apa jika pelayar anda menghantar isyarat Global Privacy Control. Anda juga boleh menghentikannya di bawah. Halaman dan fon dihidangkan daripada laman itu sendiri. Seperti mana-mana hos web, hosnya (GitHub Pages) dan pembekal DNS (Cloudflare) mungkin menyimpan log pelayan biasa seperti alamat IP, di bawah dasar mereka sendiri.
 
     **Borang hubungan.** Jika anda menghantar mesej dari halaman sokongan, butiran yang anda taip, sebarang fail yang anda lampirkan dan alamat e-mel anda digunakan untuk membalas anda. Ia dilindungi daripada spam oleh Cloudflare Turnstile, dihantar melalui e-mel menggunakan Resend, dan dibaca dalam peti mel saya. Saya menyimpan e-mel sokongan selagi ia berguna untuk membantu anda dan menambah baik apl, dan memadamkannya atas permintaan.
 
     ## Dengan siapa saya berkongsi data
 
-    Tiada sesiapa, melainkan perkhidmatan di atas yang mengendalikan apa yang mereka perlukan untuk tugas mereka sendiri (Apple untuk pembelian; Google dan Microsoft untuk akaun yang anda sambungkan; perkhidmatan borang hubungan untuk mesej yang anda hantar). Saya tidak menjual data anda dan tidak akan melakukannya.
+    Tiada sesiapa, selain perkhidmatan di atas yang mengendalikan apa yang mereka perlukan untuk tugas mereka (Apple untuk pembelian; Google dan Microsoft untuk akaun yang anda sambungkan; perkhidmatan borang hubungi untuk mesej yang anda hantar; Cloudflare untuk kiraan penggunaan tanpa nama). Saya tidak menjual data anda dan tidak akan melakukannya.
 
     ## Hak anda
 

@@ -11,6 +11,9 @@
 <meta name="description" content="{{ desc }}">
 <meta name="theme-color" content="#0d0a1c">
 <meta name="color-scheme" content="dark">
+{%- if page.page_kind == "notfound" %}
+<meta name="analytics-page" content="not_found">
+{%- endif %}
 {%- if page.noindex %}
 <meta name="robots" content="noindex">
 {%- else %}

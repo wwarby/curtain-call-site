@@ -74,7 +74,7 @@ features:
     - {h: "Her uyarı nedenini söyler", p: "Uyarının üzerindeki soluk satır, uyarının neden çıktığını anlatır; örneğin “Katılımı kabul ettiniz ve konuklar ya da bir video bağlantısı var” ya da “Kuralınız uyarmayı söylüyor”."}
     - {h: "Art arda gelen toplantı uyarısı", p: "Bu toplantı biter bitmez başka bir toplantı başlıyorsa uyarı bunu ve ara süresinin ne kadar olacağını söyler."}
     - {h: "Sunum yaparken bekletir", p: "Ekranınızı mı paylaşıyorsunuz? Uyarı, siz durana kadar küçük bir afiş olarak bekler; böylece kimse takviminizi habersizce görmez."}
-    - {h: "Tek seferlik hatırlatıcılar", p: "Menüden bir hatırlatıcı ekleyin; herhangi bir toplantı gibi ekranı kaplar. Ayarlar’da görün ve silin."}
+    - {h: "Tek seferlik hatırlatıcılar", p: "Hiçbir sunucuda hesap ya da takvim verisi yok. Etkinlikleriniz yalnızca Mac’inizde okunur ve hiçbir zaman Mac’inizden çıkmaz."}
     - {h: "Menü çubuğunda geri sayım", p: "Bir sonraki toplantı ve başlamasına kalan dakikalar her zaman görünür; bugünün listesi ve tek tıkla duraklatma da vardır."}
     - {h: "Tasarımdan gelen gizlilik", p: "Hesap yok, sunucu yok, izleme yok. Etkinlikleriniz Mac’inizde okunur ve hiçbir zaman Mac’inizden çıkmaz."}
     - {h: "Sessizlik gerektiğinde duraklatın", p: "Uyarıları menü çubuğundan bir süre tutun, sonra kaldığınız yerden devam edin."}
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call tek ve basit bir iş yapar; sunucusu olmadığı için çalışmasını sürdürmek hiçbir şeye mal olmaz. Abonelik yok, reklam yok, üst satış yok. 14 gün ücretsiz deneyin; deneme sürümü sizden asla ücret almaz. Beğenirseniz $7.99 ödersiniz ve artık sizindir."
   points:
     - {h: "Abonelik yok", p: "Çalışma masrafı olmayan bir yazılım, size her yıl ücret yansıtmamalı."}
-    - {h: "Reklam ve izleme yok", p: "Ne şimdi ne de sonra. Takviminiz asla Mac’inizden çıkmaz."}
+    - {h: "Reklam ve hesap yok", p: "Ne şimdi ne de sonra. Takviminiz asla Mac’inizden çıkmaz."}
     - {h: "Her şey dahil", p: "Kilitli özellik yok, “pro” katman yok."}
 pricing:
   title: "Tek fiyat, tek seferlik ödeme"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 gün ücretsiz deneme"
     - "Asla abonelik yok"
-    - "Reklam ve izleme yok"
+    - "Reklam ve hesap yok"
     - "Her özellik dahil"
     - "Aile Paylaşımı dahil"
   both: "Diğer para birimlerindeki fiyatı App Store belirler."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Call destek"
   support_desc: "Mac toplantı uyarı uygulaması Curtain Call için yardım alın. Sık sorulan sorulara yanıtlar ve geliştiriciyle iletişim formu."
   privacy_title: "Gizlilik politikası · Curtain Call"
-  privacy_desc: "Curtain Call verilerinizi nasıl işler. Takviminiz yalnızca Mac’inizde okunur ve asla bize gönderilmez. Hesap yok, izleme yok."
+  privacy_desc: "Curtain Call verilerinizi nasıl işler. Takviminiz yalnızca Mac’inizde okunur ve asla bize gönderilmez. Hesap yok, reklam yok."
   og_alt: "Curtain Call’un bir sonraki toplantı için tam ekran uyarısı"
   app_desc: "Önemli toplantılardan hemen önce her ekranı kaplayan ve görüşmeye tek tuşla katılmanızı sağlayan bir Mac menü çubuğu uygulaması."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Gizlilik politikası"
   updated_label: "Son güncelleme"
-  updated: "18 Aralık 2026"
+  updated: "19 Aralık 2026"
+  opt_out: "Bu web sitesine yaptığım ziyaretleri saymayı durdur"
+  opt_in: "Ziyaretlerimi yeniden say"
   body: |
-    Curtain Call, William Warby tarafından yapılmıştır (“ben”). Bu politika Curtain Call Mac uygulamasını ve bu web sitesini kapsar. Kısaca: takviminiz Mac’inizde kalır, ona ulaşan bir sunucum yok ve hesap ya da izleme yok.
+    Curtain Call, William Warby tarafından yapılmıştır (“ben”). Bu politika Curtain Call Mac uygulamasını ve bu web sitesini kapsar. Kısaca: takviminiz Mac’inizde kalır, onu alacak sunucularım yoktur ve hesap yoktur. Saydığım tek şey, hangi özelliklerin kullanıldığıdır; bu anonimdir ve bunu kapatabilirsiniz.
 
     ## Uygulama verilerinizle ne yapar
 
@@ -190,7 +192,7 @@ privacy:
 
     **Satın almalar.** Satın alma tamamen App Store üzerinden Apple tarafından yapılır. Ödeme bilgisi ya da alıcılar hakkında kişisel bilgi almam. Curtain Call, uyarı vermesi gerekip gerekmediğini bilmek için App Store’a yalnızca uygulamaya sahip olup olmadığınızı sorar.
 
-    **Analitik ve izleme.** Hiçbiri. Curtain Call’un analitik, reklam ya da çökme raporlama hizmeti ve hesap sistemi yoktur; sizin hakkınızda profil oluşturmaz. Bu bir gün değişirse, bu politika önce güncellenir ve değişiklik uygulamanın sürüm notlarında anlatılır.
+    **Anonim kullanım istatistikleri.** Curtain Call, hangi özelliklerin kullanıldığını sayar (örneğin bir uyarının ertelendiği, bir molanın başlatıldığı ya da bir ayarın değiştirildiği), böylece uygulamayı geliştirebilirim. Her sayım “ertelendi, 5 dakika” gibi kısa bir etikettir. Takviminizi, toplantı başlıklarını, katılımcıları, hesapları, yazdığınız hiçbir şeyi, e-posta adresinizi, konumunuzu ya da sizi ya da Mac’inizi tanımlayan hiçbir kimliği asla içermez. Sayımlar, Cloudflare üzerinde işlettiğim bir hizmete gönderilir; bu hizmet IP adresinizi yalnızca ülkenizi belirlemek için o anda kullanır ve asla saklamaz. Yalnızca Mac App Store ya da TestFlight’tan yüklenmiş kopyalar bir şey gönderir. Bunu Ayarlar → Genel → “Anonim kullanım istatistiklerini paylaş” bölümünden kapatabilirsiniz. Curtain Call’da reklam yok, diğer uygulamalar ya da siteler genelinde izleme yok, hesap sistemi yok ve sizin hakkınızda profil oluşturulmaz.
 
     ## Google ve Microsoft verileri
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Bu web sitesi
 
-    Bu web sitesi çerez ayarlamaz ve analitik ya da reklam izleyicileri kullanmaz. Sayfalar ve yazı tipleri sitenin kendisinden sunulur. Her web barındırıcısı gibi, barındırıcısı (GitHub Pages) ve DNS sağlayıcısı (Cloudflare), IP adresleri gibi sıradan sunucu günlüklerini kendi politikaları uyarınca tutabilir.
+    Bu web sitesi çerez ayarlamaz ve reklam izleyicileri kullanmaz. Sayfa görüntülemelerini ve düğme ile bağlantılara tıklamaları anonim olarak sayar (çerez yok, saklanan tanımlayıcı yok, kişisel veri yok); uygulamayla aynı hizmeti kullanır ve tarayıcınız Global Privacy Control sinyali gönderirse hiçbir şey yapmaz. Bunu aşağıdan da durdurabilirsiniz. Sayfalar ve yazı tipleri sitenin kendisinden sunulur. Her web barındırma hizmeti gibi, barındırıcısı (GitHub Pages) ve DNS sağlayıcısı (Cloudflare), kendi politikaları uyarınca IP adresleri gibi olağan sunucu kayıtlarını tutabilir.
 
     **İletişim formu.** Destek sayfasından bir mesaj gönderirseniz yazdığınız bilgiler, eklediğiniz dosyalar ve e-posta adresiniz size yanıt vermek için kullanılır. Spama karşı Cloudflare Turnstile ile korunur, Resend ile e-postayla iletilir ve benim posta kutumda okunur. Destek e-postalarını size yardım etmek ve uygulamayı geliştirmek için yararlı oldukları sürece saklarım; istendiğinde silerim.
 
     ## Verileri kiminle paylaşırım
 
-    Yukarıdaki hizmetler, kendi işleri için ihtiyaç duydukları ölçüde işlemekle kalır: satın almalar için Apple; bağladığınız hesaplar için Google ve Microsoft; gönderdiğiniz mesajlar için iletişim formu hizmetleri. Verilerinizi satmam ve asla satmayacağım.
+    Yukarıdaki hizmetlerin dışında hiç kimseyle paylaşmam; bu hizmetler yalnızca kendi işleri için gereken ölçüde işler (satın almalar için Apple; bağladığınız hesaplar için Google ve Microsoft; gönderdiğiniz mesajlar için iletişim formu hizmetleri; anonim kullanım sayımları için Cloudflare). Verilerinizi satmıyorum ve asla satmayacağım.
 
     ## Haklarınız
 

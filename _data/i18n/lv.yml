@@ -76,7 +76,7 @@ features:
     - {h: "Gaida, kamēr prezentējat", p: "Koplietojat ekrānu? Brīdinājums gaida kā mazs baneris, līdz pārtraucat, lai neviens negaidot neredzētu jūsu kalendāru."}
     - {h: "Vienreizēji atgādinājumi", p: "Pievienojiet atgādinājumu no izvēlnes, un tas aizpilda ekrānu kā jebkura sapulce. Skatiet un dzēsiet tos iestatījumos."}
     - {h: "Atskaite izvēlnes joslā", p: "Nākamā sapulce un minūtes līdz tai vienmēr ir redzamas, kopā ar šodienas sarakstu un pauzi vienā klikšķī."}
-    - {h: "Privātums pēc dizaina", p: "Nav konta, nav serveru, nav izsekošanas. Jūsu pasākumi tiek nolasīti jūsu Mac datorā un nekad no tā neiziet."}
+    - {h: "Privātums pēc dizaina", p: "Nevienā serverī nav konta un kalendāra datu. Jūsu notikumi tiek nolasīti jūsu Mac datorā un nekad no tā neiziet."}
     - {h: "Pauze, kad vajag klusumu", p: "Izvēlnes joslā uz laiku apturiet brīdinājumus, pēc tam turpiniet tur, kur apstājāties."}
 fair:
   eyebrow: "Godīga cena"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call dara vienu vienkāršu lietu, un tā uzturēšana nemaksā neko, jo serveru nav. Tāpēc nav abonementa, reklāmu un piedāvājumu uzlabot. Izmēģiniet bez maksas 14 dienas, un izmēģinājuma laikā nekas netiek nomaksāts. Ja jums patīk, samaksājiet $7.99 vienreiz, un tā ir jūsu."
   points:
     - {h: "Bez abonēšanas", p: "Programmatūrai bez izmaksām par uzturēšanu nevajadzētu katru gadu rēķināt maksu."}
-    - {h: "Bez reklāmām un izsekošanas", p: "Ne tagad, ne vēlāk. Jūsu kalendārs nekad neiziet no jūsu Mac datora."}
+    - {h: "Nav reklāmu, nav kontu", p: "Ne tagad, ne vēlāk. Jūsu kalendārs nekad neiziet no jūsu Mac datora."}
     - {h: "Viss iekļauts", p: "Nav slēgtu funkciju un nav „pro” līmeņa."}
 pricing:
   title: "Viena cena, samaksāta vienreiz"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dienas bez maksas, lai izmēģinātu"
     - "Nekad nav abonementa"
-    - "Bez reklāmām un izsekošanas"
+    - "Nav reklāmu un nav kontu"
     - "Visas funkcijas iekļautas"
     - "Ģimenes koplietošana iekļauta"
   both: "Cenu citās valūtās nosaka App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Call atbalsts"
   support_desc: "Palīdzība ar Curtain Call, Mac sapulču brīdinājumu lietotni. Atbildes uz biežākajiem jautājumiem un veidlapa, lai sazinātos ar izstrādātāju."
   privacy_title: "Privātuma politika · Curtain Call"
-  privacy_desc: "Kā Curtain Call apstrādā jūsu datus. Jūsu kalendārs tiek nolasīts jūsu Mac datorā un nekad netiek nosūtīts mums. Nav konta, nav izsekošanas."
+  privacy_desc: "Kā Curtain Call apstrādā jūsu datus. Jūsu kalendārs tiek nolasīts jūsu Mac datorā un nekad netiek sūtīts mums. Nav konta, nav reklāmu."
   og_alt: "Curtain Call pilnekrāna brīdinājums nākamajai sapulcei"
   app_desc: "Mac izvēlnes joslas lietotne, kas pirms svarīgām sapulcēm pārņem visu ekrānu un ar vienu taustiņu pievienojas sapulcei."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Privātuma politika"
   updated_label: "Pēdējo reizi atjaunināts"
-  updated: "2026. gada 18. decembrī"
+  updated: "2026. gada 19. decembrī"
+  opt_out: "Pārtraukt manu apmeklējumu skaitīšanu šajā vietnē"
+  opt_in: "Atkal skaitīt manus apmeklējumus"
   body: |
-    Curtain Call veido William Warby („Es”, „mani”). Šī politika attiecas uz Curtain Call Mac lietotni un šo vietni. Īsumā: jūsu kalendārs paliek jūsu Mac datorā, man nav serveru, kas to saņemtu, un nav ne konta, ne izsekošanas.
+    Curtain Call ir izveidojis William Warby („es“, „mani“). Šī politika attiecas uz Curtain Call Mac lietotni un šo vietni. Īsumā: jūsu kalendārs paliek jūsu Mac datorā, man nav serveru, kas to saņemtu, un konta nav. Vienīgais, ko es skaitu, ir tas, kuras funkcijas tiek izmantotas, anonīmi, un to var izslēgt.
 
     ## Ko lietotne dara ar jūsu datiem
 
@@ -190,7 +192,7 @@ privacy:
 
     **Pirkumi.** Pirkumu pilnībā apstrādā Apple, izmantojot App Store. Es nesaņemu maksājumu datus vai personisku informāciju par pircējiem. Curtain Call App Store jautā tikai, vai jums tā pieder, lai zinātu, vai brīdināt.
 
-    **Analītika un izsekošana.** Nekādas. Curtain Call nav analītikas, reklāmu vai avāriju ziņošanas pakalpojumu un konta sistēmas, un tas neveido jūsu profilu. Ja tas kādreiz mainīsies, vispirms tiks atjaunināta šī politika un izmaiņas tiks aprakstītas lietotnes laidiena piezīmēs.
+    **Anonīmā lietošanas statistika.** Curtain Call skaita, kuras funkcijas tiek izmantotas (piemēram, ka brīdinājums tika atlikts, pauze tika sākta vai iestatījums tika mainīts), lai es varētu to uzlabot. Katrs skaitījums ir īsa etiķete, piemēram, „atlikts, 5 minūtes“. Tajā nekad nav iekļauts jūsu kalendārs, sanāksmju nosaukumi, dalībnieki, konti, tas, ko jūs rakstāt, jūsu e-pasta adrese, jūsu atrašanās vieta vai jebkāds jūs vai jūsu Mac datoru identificējošs rādītājs. Skaitījumi tiek sūtīti uz pakalpojumu, ko es uzturu Cloudflare, un tas jūsu IP adresi izmanto tikai tajā brīdī, lai noteiktu jūsu valsti, un to nekad neglabā. Tikai no Mac App Store vai TestFlight instalētas kopijas kaut ko sūta. To var izslēgt sadaļā Iestatījumi → Vispārīgi → „Kopīgot anonīmu lietošanas statistiku“. Curtain Call nav reklāmu, izsekošanas pāri citām lietotnēm vai vietnēm un konta sistēmas, un tas neveido jūsu profilu.
 
     ## Google un Microsoft dati
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Šī vietne
 
-    Šī vietne neievieto sīkdatnes un neizmanto analītikas vai reklāmu izsekotājus. Lapas un fonti tiek piegādāti no pašas vietnes. Kā jebkurš tīmekļa resursdatoris arī tās resursdatoris (GitHub Pages) un DNS nodrošinātājs (Cloudflare) var glabāt parastus servera žurnālus, piemēram, IP adreses, saskaņā ar savu politiku.
+    Šī vietne nelieto sīkdatnes un nesatur reklāmu izsekotājus. Tā anonīmi skaita lapu skatījumus un klikšķus uz savām pogām un saitēm (bez sīkdatnēm, bez saglabāta identifikatora un bez personas datiem), izmantojot to pašu pakalpojumu, kas lietotnē, un nedara neko, ja jūsu pārlūkprogramma nosūta Global Privacy Control signālu. Jūs to varat apturēt arī tālāk. Lapas un fontus nodrošina pati vietne. Tāpat kā jebkurš tīmekļa resursdators, tā resursdators (GitHub Pages) un DNS pakalpojumu sniedzējs (Cloudflare) saskaņā ar saviem noteikumiem var glabāt parastos servera žurnālus, piemēram, IP adreses.
 
     **Kontaktforma.** Ja nosūtāt ziņu no atbalsta lapas, jūsu ierakstītā informācija, pievienotie faili un e-pasta adrese tiek izmantoti, lai jums atbildētu. Pret surogātpastu tos aizsargā Cloudflare Turnstile, tie tiek piegādāti pa e-pastu, izmantojot Resend, un tos lasa mans e-pasts. Atbalsta e-pastus glabāju tik ilgi, kamēr tie ir noderīgi palīdzībai jums un lietotnes uzlabošanai, un pēc pieprasījuma tos dzēšu.
 
     ## Ar ko dalos ar datiem
 
-    Ne ar vienu, izņemot iepriekš minētos pakalpojumus, kas apstrādā tikai to, kas nepieciešams to pašu darbam (Apple pirkumiem; Google un Microsoft kontiem, ko savienojat; kontaktformas pakalpojumi ziņām, ko nosūtāt). Es nepārdodu jūsu datus un nekad nepārdošu.
+    Nevienam, izņemot iepriekš minētos pakalpojumus, kas apstrādā to, kas nepieciešams to darbam (Apple – pirkumiem; Google un Microsoft – jūsu pieslēgtajiem kontiem; kontaktformas pakalpojumi – jūsu nosūtītajiem ziņojumiem; Cloudflare – anonīmajiem lietošanas skaitījumiem). Es nepārdodu jūsu datus un nekad to nedarīšu.
 
     ## Jūsu tiesības
 

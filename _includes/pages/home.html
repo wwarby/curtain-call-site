@@ -7,7 +7,7 @@
       <p class="eyebrow">{{ t.hero.eyebrow }}</p>
       <h1>{{ t.hero.title }}</h1>
       <p class="lead">{{ t.hero.lead }}</p>
-      {% include store-cta.html %}
+      {% include store-cta.html placement="hero" %}
       <p class="fine">{{ t.hero.note }}</p>
     </div>
     <div class="demo">{% include takeover-mock.html %}</div>
@@ -87,7 +87,7 @@
       </ul>
     </article>
     <p class="fine center">{{ t.pricing.both }}</p>
-    {% include store-cta.html %}
+    {% include store-cta.html placement="pricing" %}
   </div>
 </section>
 

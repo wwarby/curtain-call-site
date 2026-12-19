@@ -76,7 +76,7 @@ features:
     - {h: "Holder sig tilbage, mens du præsenterer", p: "Deler du skærmen? Varslet venter som en lille banner, indtil du stopper, så ingen ser din kalender overraskende."}
     - {h: "Engangspåmindelser", p: "Tilføj en påmindelse fra menuen, og den overtager skærmen ligesom et møde. Se og slet dem under Indstillinger."}
     - {h: "Nedtælling i menulinjen", p: "Næste møde og minutterne til det, altid synligt, med dagens liste og en pause med ét klik."}
-    - {h: "Privat af design", p: "Ingen konto, ingen servere, ingen sporing. Dine begivenheder læses på din Mac og forlader den aldrig."}
+    - {h: "Privat af design", p: "Ingen konto og ingen kalenderdata på nogen server. Dine begivenheder læses på din Mac og forlader den aldrig."}
     - {h: "Sæt på pause, når du har brug for ro", p: "Hold varsler tilbage et stykke tid fra menulinjen, og fortsæt så, hvor du slap."}
 fair:
   eyebrow: "En fair pris"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call gør én simpel ting, og det koster intet at holde kørende, fordi der ingen servere er. Der er derfor intet abonnement, ingen reklamer og intet opsalg. Prøv det gratis i 14 dage, og prøveperioden opkræver dig aldrig noget. Synes du godt om det, betaler du $7.99 én gang, og så er det dit."
   points:
     - {h: "Intet abonnement", p: "Software uden løbende omkostninger bør ikke opkræve dig hvert år."}
-    - {h: "Ingen reklamer, ingen sporing", p: "Hverken nu eller senere. Din kalender forlader aldrig din Mac."}
+    - {h: "Ingen annoncer, ingen konti", p: "Hverken nu eller senere. Din kalender forlader aldrig din Mac."}
     - {h: "Alt er med", p: "Ingen låste funktioner og ingen „pro“-udgave."}
 pricing:
   title: "Én pris, betalt én gang"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dages gratis prøveperiode"
     - "Intet abonnement, nogensinde"
-    - "Ingen reklamer og ingen sporing"
+    - "Ingen annoncer og ingen konti"
     - "Alle funktioner inkluderet"
     - "Familiedeling inkluderet"
   both: "Prisen i andre valutaer fastsættes af App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Call support"
   support_desc: "Få hjælp til Curtain Call, Mac-appen til mødevarsler. Svar på almindelige spørgsmål og en formular til at kontakte udvikleren."
   privacy_title: "Fortrolighedspolitik · Curtain Call"
-  privacy_desc: "Sådan håndterer Curtain Call dine data. Din kalender læses på din Mac og sendes aldrig til os. Ingen konto, ingen sporing."
+  privacy_desc: "Sådan håndterer Curtain Call dine data. Din kalender læses på din Mac og sendes aldrig til os. Ingen konto, ingen annoncer."
   og_alt: "Curtain Calls fuldskærmsvarsel til det næste møde"
   app_desc: "Mac-menulinjeapp, der overtager hver skærm lige før de møder, der betyder noget, og deltager i opkaldet med ét tastetryk."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Fortrolighedspolitik"
   updated_label: "Sidst opdateret"
-  updated: "18. december 2026"
+  updated: "19. december 2026"
+  opt_out: "Stop med at tælle mine besøg på denne hjemmeside"
+  opt_in: "Tæl mine besøg igen"
   body: |
-    Curtain Call laves af William Warby („jeg“, „mig“). Denne politik dækker Curtain Call Mac-appen og denne hjemmeside. Kort fortalt: din kalender bliver på din Mac, jeg har ingen servere, der modtager den, og der er ingen konto og ingen sporing.
+    Curtain Call er lavet af William Warby („jeg“, „mig“). Denne politik dækker Curtain Call-appen til Mac og denne hjemmeside. Kort fortalt: din kalender bliver på din Mac, jeg har ingen servere, der modtager den, og der er ingen konto. Det eneste, jeg tæller, er, hvilke funktioner der bruges, anonymt, og du kan slå det fra.
 
     ## Hvad appen gør med dine data
 
@@ -190,7 +192,7 @@ privacy:
 
     **Køb.** Købet håndteres helt af Apple via App Store. Jeg modtager ingen betalingsoplysninger eller personlige oplysninger om købere. Curtain Call spørger kun App Store, om du ejer appen, så den ved, om den skal varsle.
 
-    **Analyse og sporing.** Ingen. Curtain Call har ingen analyse-, reklame- eller fejlrapporteringstjeneste og intet kontosystem, og den opbygger ingen profil af dig. Hvis det nogensinde ændres, opdateres denne politik først, og ændringen beskrives i appens udgivelsesnoter.
+    **Anonym brugsstatistik.** Curtain Call tæller, hvilke funktioner der bruges (f.eks. at en påmindelse blev udsat, at en pause blev startet, eller at en indstilling blev ændret), så jeg kan forbedre den. Hver optælling er en kort etiket, f.eks. „snoozed, 5 minutes“. Den indeholder aldrig din kalender, mødetitler, deltagere, konti, noget du skriver, din e-mailadresse, din placering eller nogen identifikator for dig eller din Mac. Optællingerne sendes til en tjeneste, jeg driver på Cloudflare, som kun bruger din IP-adresse i øjeblikket for at finde ud af dit land og aldrig gemmer den. Kun kopier installeret fra Mac App Store eller TestFlight sender noget. Du kan slå det fra under Indstillinger → Generelt → „Del anonym brugsstatistik“. Curtain Call har ingen annoncer, ingen sporing på tværs af andre apps eller websteder og intet kontosystem, og den bygger ingen profil af dig.
 
     ## Google- og Microsoft-data
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Denne hjemmeside
 
-    Denne hjemmeside sætter ingen cookies og bruger ingen analyse- eller reklamesporere. Sider og skrifttyper serveres fra selve hjemmesiden. Ligesom enhver webvært kan dens host (GitHub Pages) og DNS-udbyder (Cloudflare) gemme almindelige serverlogs, såsom IP-adresser, under deres egne politikker.
+    Denne hjemmeside sætter ingen cookies og har ingen annoncesporere. Den tæller anonymt sidevisninger og klik på sine knapper og links (ingen cookies, ingen gemt identifikator, ingen personoplysninger) ved hjælp af den samme tjeneste som appen, og den gør ingenting, hvis din browser sender et Global Privacy Control-signal. Du kan også slå det fra nedenfor. Siderne og skrifttyperne serveres fra selve hjemmesiden. Ligesom enhver webvært kan dens vært (GitHub Pages) og DNS-udbyder (Cloudflare) gemme almindelige serverlogs såsom IP-adresser efter deres egne politikker.
 
     **Kontaktformular.** Hvis du sender en besked fra supportsiden, bruges de oplysninger du skriver, eventuelle filer du vedhæfter, og din e-mailadresse til at svare dig. De beskyttes mod spam af Cloudflare Turnstile, leveres pr. e-mail via Resend og læses i min postkasse. Jeg gemmer supportmails, så længe de er nyttige til at hjælpe dig og forbedre appen, og sletter dem på anmodning.
 
     ## Hvem jeg deler data med
 
-    Ingen, ud over de tjenester ovenfor, der håndterer det, de skal, til deres eget arbejde (Apple til køb; Google og Microsoft for de konti, du forbinder; kontaktformularens tjenester for beskeder, du sender). Jeg sælger ikke dine data og vil aldrig gøre det.
+    Ingen ud over de tjenester ovenfor, der håndterer det, de har brug for til deres eget job (Apple til køb; Google og Microsoft til de konti, du forbinder; kontaktformulartjenesterne til de beskeder, du sender; Cloudflare til de anonyme brugsoptællinger). Jeg sælger ikke dine data og vil aldrig gøre det.
 
     ## Dine rettigheder
 

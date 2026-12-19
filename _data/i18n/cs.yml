@@ -76,7 +76,7 @@ features:
     - {h: "Ustoupí, když prezentujete", p: "Sdílíte obrazovku? Upozornění počká jako malý banner, dokud sdílení neskončí, aby nikdo nezjistil váš kalendář nečekaně."}
     - {h: "Jednorázové připomínky", p: "Přidejte připomínku z nabídky a zaplní obrazovku jako každá schůzka. Zobrazit je a smazat můžete v Nastavení."}
     - {h: "Odpočet v liště nabídek", p: "Další schůzka a minuty do ní jsou vždy na očích, se seznamem dneška a pozastavením jedním kliknutím."}
-    - {h: "Soukromí už od návrhu", p: "Žádný účet, žádné servery, žádné sledování. Vaše události se čtou na vašem Macu a nikdy ho neopustí."}
+    - {h: "Soukromí už od návrhu", p: "Žádný účet ani data kalendáře na žádném serveru. Vaše události se čtou ve vašem Macu a nikdy jej neopouštějí."}
     - {h: "Pozastavte, když potřebujete klid", p: "Upozornění na chvíli podržte z lišty nabídek a pak pokračujte tam, kde jste skončili."}
 fair:
   eyebrow: "Férová cena"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call dělá jednu jednoduchou věc a provoz nic nestojí, protože žádné servery nejsou. Proto tu není předplatné, reklamy ani nabízení dražších verzí. Vyzkoušejte ho 14 dní zdarma, zkušební verze vám nikdy nic neúčtuje. Pokud se vám bude líbit, zaplatíte $7.99 jednou a je váš."
   points:
     - {h: "Žádné předplatné", p: "Software, který nic provozně nestojí, by vám neměl účtovat každý rok."}
-    - {h: "Žádné reklamy, žádné sledování", p: "Ani teď, ani později. Váš kalendář nikdy neopustí váš Mac."}
+    - {h: "Žádné reklamy, žádné účty", p: "Ani teď, ani později. Váš kalendář nikdy neopustí váš Mac."}
     - {h: "Všechno v ceně", p: "Žádné zamčené funkce a žádná verze „pro“."}
 pricing:
   title: "Jedna cena, zaplatíte jednou"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dní zdarma na vyzkoušení"
     - "Žádné předplatné, nikdy"
-    - "Žádné reklamy a žádné sledování"
+    - "Žádné reklamy a žádné účty"
     - "Všechny funkce v ceně"
     - "Sdílení v rodině v ceně"
   both: "Cenu v jiných měnách stanovuje App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Podpora aplikace Curtain Call"
   support_desc: "Pomoc s Curtain Call, aplikací pro Mac, která upozorňuje na schůzky. Odpovědi na časté otázky a formulář pro kontakt s vývojářem."
   privacy_title: "Zásady ochrany osobních údajů · Curtain Call"
-  privacy_desc: "Jak Curtain Call nakládá s vašimi údaji. Kalendář se čte na vašem Macu a nikdy se neodesílá nám. Bez účtu a bez sledování."
+  privacy_desc: "Jak Curtain Call nakládá s vašimi údaji. Kalendář se čte ve vašem Macu a nikdy se neodesílá nám. Bez účtu a bez reklam."
   og_alt: "Upozornění Curtain Call přes celou obrazovku na další schůzku"
   app_desc: "Aplikace do lišty nabídek na Macu, která těsně před důležitými schůzkami převezme celou obrazovku a jedním stisknutím klávesy vás připojí k hovoru."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Zásady ochrany osobních údajů"
   updated_label: "Naposledy aktualizováno"
-  updated: "18. prosince 2026"
+  updated: "19. prosince 2026"
+  opt_out: "Přestat počítat mé návštěvy tohoto webu"
+  opt_in: "Znovu počítat mé návštěvy"
   body: |
-    Curtain Call vytvořil William Warby. Tyto zásady se týkají aplikace Curtain Call pro Mac a tohoto webu. Stručně: váš kalendář zůstává na vašem Macu, nemám žádné servery, které by ho přijímaly, a neexistuje žádný účet ani sledování.
+    Curtain Call vytvořil William Warby („já“, „mě“). Tyto zásady se vztahují na aplikaci Curtain Call pro Mac a na tento web. Stručně: váš kalendář zůstává ve vašem Macu, nemám žádné servery, které by ho přijímaly, a neexistuje žádný účet. Jediné, co počítám, je, které funkce se používají, anonymně, a můžete to vypnout.
 
     ## Co aplikace dělá s vašimi údaji
 
@@ -190,7 +192,7 @@ privacy:
 
     **Nákupy.** Nákup zcela vyřizuje Apple prostřednictvím App Store. Nedostávám žádné platební údaje ani osobní údaje kupujících. Curtain Call se u App Store zeptá jen na to, zda aplikaci vlastníte, aby věděl, zda má upozorňovat.
 
-    **Analytika a sledování.** Žádné. Curtain Call nemá analytické, reklamní ani hlášení pádů, nemá účetní systém a nevytváří váš profil. Pokud se to někdy změní, tyto zásady se nejdřív aktualizují a změna se popíše v poznámkách k vydání aplikace.
+    **Anonymní statistiky použití.** Curtain Call počítá, které funkce se používají (například že byla odložena upozornění, že byla spuštěna pauza nebo že se změnilo nastavení), abych ji mohl zlepšovat. Každý záznam je krátký štítek, například „snoozed, 5 minutes“. Nikdy nezahrnuje váš kalendář, názvy schůzek, účastníky, účty, nic, co napíšete, vaši e-mailovou adresu, vaši polohu ani žádný identifikátor vás nebo vašeho Macu. Počty jdou do služby, kterou provozuji na Cloudflare; ta používá vaši IP adresu jen v okamžiku, kdy zjišťuje vaši zemi, a nikdy ji neukládá. Pouze kopie nainstalované z Mac App Store nebo TestFlight něco odesílají. Můžete to vypnout v Nastavení → Obecné → „Sdílet anonymní statistiky použití“. Curtain Call nemá reklamy, sledování napříč jinými aplikacemi nebo weby ani systém účtů a nevytváří váš profil.
 
     ## Údaje Google a Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Tento web
 
-    Tento web nenastavuje žádné cookies a nepoužívá analytické ani reklamní sledovače. Stránky a písma se načítají přímo z webu. Jako každý webhostingový server mohou jeho hostitel (GitHub Pages) a poskytovatel DNS (Cloudflare) uchovávat běžné serverové logy, například IP adresy, podle svých vlastních zásad.
+    Tento web nenastavuje cookies a nemá reklamní sledovače. Anonymně počítá zobrazení stránek a kliknutí na svá tlačítka a odkazy (bez cookies, bez uloženého identifikátoru, bez osobních údajů), používá stejnou službu jako aplikace a nic nedělá, pokud váš prohlížeč odešle signál Global Privacy Control. Můžete ho zastavit i níže. Stránky a písma se načítají přímo z webu. Jako každý webhosting může jeho hostitel (GitHub Pages) a poskytovatel DNS (Cloudflare) podle svých vlastních zásad uchovávat běžné serverové logy, například IP adresy.
 
     **Kontaktní formulář.** Pokud pošlete zprávu z podpůrné stránky, použijí se údaje, které napíšete, všechny přiložené soubory a vaše e-mailová adresa k odpovědi. Před spamem je chrání Cloudflare Turnstile, doručují se e-mailem přes Resend a čtou se v mé poště. Podpůrné e-maily uchovávám, dokud jsou užitečné pro pomoc vám a zlepšování aplikace, a na žádost je smažu.
 
     ## Komu údaje předávám
 
-    Nikomu, kromě výše uvedených služeb, které zpracovávají jen to, co potřebují pro svou práci (Apple pro nákupy, Google a Microsoft pro účty, které připojíte, služby kontaktního formuláře pro zprávy, které pošlete). Vaše údaje neprodávám a nikdy prodávat nebudu.
+    Nikomu, s výjimkou výše uvedených služeb, které zpracovávají to, co potřebují pro svou práci (Apple pro nákupy; Google a Microsoft pro účty, které připojíte; služby kontaktního formuláře pro zprávy, které odešlete; Cloudflare pro anonymní počty použití). Vaše údaje neprodávám a nikdy prodávat nebudu.
 
     ## Vaše práva
 

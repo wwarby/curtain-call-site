@@ -76,7 +76,7 @@ features:
     - {h: "Se retient pendant une présentation", p: "Vous partagez votre écran ? L’alerte attend sous forme de petite bannière jusqu’à ce que vous arrêtiez, pour que personne ne voie votre calendrier par surprise."}
     - {h: "Rappels ponctuels", p: "Ajoutez un rappel depuis le menu et il occupe l’écran comme n’importe quelle réunion. Consultez-les et supprimez-les dans Réglages."}
     - {h: "Compte à rebours dans la barre des menus", p: "La prochaine réunion et les minutes qui la séparent, toujours visibles, avec la liste du jour et une pause en un clic."}
-    - {h: "Conçue pour la vie privée", p: "Aucun compte, aucun serveur, aucun pistage. Vos événements sont lus sur votre Mac et ne le quittent jamais."}
+    - {h: "Conçue pour la vie privée", p: "Aucun compte et aucune donnée d’agenda sur un serveur. Vos événements sont lus sur votre Mac et n’en sortent jamais."}
     - {h: "Pause quand vous avez besoin de calme", p: "Suspendez les alertes un moment depuis la barre des menus, puis reprenez là où vous en étiez."}
 fair:
   eyebrow: "Un prix juste"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call fait une chose simple, et son fonctionnement ne coûte rien, puisqu’il n’y a aucun serveur. Donc pas d’abonnement, pas de publicité, pas de vente incitative. Essayez-le gratuitement pendant 14 jours : l’essai ne vous facture jamais rien. Si vous l’aimez, vous payez $7.99 une seule fois, et il est à vous."
   points:
     - {h: "Pas d’abonnement", p: "Un logiciel sans frais de fonctionnement ne devrait pas vous facturer chaque année."}
-    - {h: "Ni publicité ni pistage", p: "Ni maintenant, ni plus tard. Votre calendrier ne quitte jamais votre Mac."}
+    - {h: "Ni publicité, ni comptes", p: "Ni maintenant, ni plus tard. Votre calendrier ne quitte jamais votre Mac."}
     - {h: "Tout est inclus", p: "Aucune fonction verrouillée et aucun palier « pro »."}
 pricing:
   title: "Un seul prix, payé une fois"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 jours gratuits pour essayer"
     - "Aucun abonnement, jamais"
-    - "Ni publicité ni pistage"
+    - "Ni publicité ni comptes"
     - "Toutes les fonctions incluses"
     - "Partage familial inclus"
   both: "Le prix dans d’autres devises est fixé par l’App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Assistance Curtain Call"
   support_desc: "Obtenez de l’aide avec Curtain Call, l’app d’alertes de réunion pour Mac. Réponses aux questions fréquentes et formulaire pour contacter le développeur."
   privacy_title: "Politique de confidentialité · Curtain Call"
-  privacy_desc: "Comment Curtain Call traite vos données. Votre calendrier est lu sur votre Mac et jamais envoyé chez nous. Aucun compte, aucun pistage."
+  privacy_desc: "Comment Curtain Call traite vos données. Votre calendrier est lu sur votre Mac et jamais envoyé chez nous. Aucun compte, aucune publicité."
   og_alt: "L’alerte plein écran de Curtain Call pour la prochaine réunion"
   app_desc: "Une app de barre des menus pour Mac qui occupe tout l’écran juste avant les réunions importantes et vous connecte à l’appel d’une seule touche."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Politique de confidentialité"
   updated_label: "Dernière mise à jour"
-  updated: "18 décembre 2026"
+  updated: "19 décembre 2026"
+  opt_out: "Ne plus compter mes visites sur ce site"
+  opt_in: "Recommencer à compter mes visites"
   body: |
-    Curtain Call est créé par William Warby (« je », « moi »). Cette politique couvre l’app Curtain Call pour Mac et ce site web. En bref : votre calendrier reste sur votre Mac, je n’ai aucun serveur qui le reçoit, et il n’y a ni compte ni pistage.
+    Curtain Call est créé par William Warby (« je », « moi »). Cette politique couvre l’app Mac Curtain Call et ce site web. En bref : votre calendrier reste sur votre Mac, je n’ai aucun serveur qui le reçoive, et il n’y a aucun compte. La seule chose que je compte, c’est quelles fonctions sont utilisées, de façon anonyme, et vous pouvez désactiver cela.
 
     ## Ce que fait l’app de vos données
 
@@ -190,7 +192,7 @@ privacy:
 
     **Achats.** L’achat est entièrement géré par Apple par l’intermédiaire de l’App Store. Je ne reçois aucun renseignement de paiement ni aucun renseignement personnel sur les acheteurs. Curtain Call demande seulement à l’App Store si vous possédez l’app, afin de savoir s’il doit déclencher des alertes.
 
-    **Analytique et pistage.** Aucun. Curtain Call n’a aucun service d’analytique, de publicité ou de rapport de plantage, ni système de comptes, et il ne constitue aucun profil à votre sujet. Si cela devait changer, cette politique serait d’abord mise à jour, et le changement serait décrit dans les notes de version de l’app.
+    **Statistiques d’utilisation anonymes.** Curtain Call compte les fonctions utilisées (par exemple qu’une alerte a été reportée, qu’une pause a été lancée ou qu’un réglage a été modifié) afin que je puisse l’améliorer. Chaque compteur est une courte étiquette, telle que « snoozed, 5 minutes ». Il n’inclut jamais votre agenda, les titres de réunions, les participants, les comptes, ce que vous saisissez, votre adresse courriel, votre position ni aucun identifiant de vous ou de votre Mac. Les compteurs sont envoyés à un service que j’exploite sur Cloudflare, qui n’utilise votre adresse IP que sur le moment pour déterminer votre pays, et ne la stocke jamais. Seules les copies installées depuis le Mac App Store ou TestFlight envoient quoi que ce soit. Vous pouvez désactiver cela dans Réglages → Général → « Partager des statistiques d'utilisation anonymes ». Curtain Call n’a ni publicité, ni suivi sur d’autres apps ou sites, ni système de comptes, et il ne constitue aucun profil de vous.
 
     ## Données de Google et de Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Ce site web
 
-    Ce site ne dépose aucun témoin et n’utilise aucun traceur d’analytique ou de publicité. Les pages et les polices sont servies depuis le site lui-même. Comme tout hébergeur web, son hébergeur (GitHub Pages) et son fournisseur DNS (Cloudflare) peuvent conserver des journaux de serveur ordinaires, comme des adresses IP, selon leurs propres politiques.
+    Ce site ne dépose aucun témoin et ne contient aucun traceur publicitaire. Il compte de façon anonyme les pages vues et les clics sur ses boutons et liens (sans témoin, sans identifiant enregistré, sans donnée personnelle), en utilisant le même service que l’app, et ne fait rien si votre navigateur envoie un signal Global Privacy Control. Vous pouvez aussi l’arrêter plus bas. Les pages et les polices sont servies depuis le site lui-même. Comme tout hébergeur web, son hébergeur (GitHub Pages) et son fournisseur DNS (Cloudflare) peuvent conserver des journaux serveur ordinaires, comme les adresses IP, selon leurs propres politiques.
 
     **Formulaire de contact.** Si vous envoyez un message depuis la page d’assistance, les renseignements que vous saisissez, les fichiers joints éventuels et votre adresse courriel servent à vous répondre. Ils sont protégés contre le pourriel par Cloudflare Turnstile, envoyés par courriel au moyen de Resend, et lus dans ma boîte de réception. Je conserve les courriels d’assistance tant qu’ils sont utiles pour vous aider et améliorer l’app, et je les supprime sur demande.
 
     ## Avec qui je partage des données
 
-    Personne, à part les services mentionnés ci-dessus qui traitent ce dont ils ont besoin pour leur propre travail (Apple pour les achats ; Google et Microsoft pour les comptes que vous connectez ; les services du formulaire de contact pour les messages que vous envoyez). Je ne vends pas vos données et je ne le ferai jamais.
+    Personne, en dehors des services ci-dessus qui traitent ce dont ils ont besoin pour leur propre travail (Apple pour les achats ; Google et Microsoft pour les comptes que vous connectez ; les services du formulaire de contact pour les messages que vous envoyez ; Cloudflare pour les compteurs d’utilisation anonymes). Je ne vends pas vos données et ne le ferai jamais.
 
     ## Vos droits
 

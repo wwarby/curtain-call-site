@@ -15,5 +15,8 @@
 {% include footer.html %}
 <script>window.LANGS={{ site.data.languages | where: "enabled", true | jsonify }};</script>
 <script src="/assets/js/site.js" defer></script>
+{%- if jekyll.environment == "production" %}
+<script defer src="https://i.wwarby.com/s.js" data-site="curtaincall-site"></script>
+{%- endif %}
 </body>
 </html>

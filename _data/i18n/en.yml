@@ -76,7 +76,7 @@ features:
     - {h: Holds back while you present, p: "Sharing your screen? The alert waits as a small banner until you stop, so nobody sees your calendar by surprise."}
     - {h: One-off reminders, p: "Add a reminder from the menu and it takes over the screen like any meeting. See and delete them in Settings."}
     - {h: Menu bar countdown, p: "The next meeting and the minutes to it, always in view, with today's list and a one-click pause."}
-    - {h: Private by design, p: "No account, no servers, no tracking. Your events are read on your Mac and never leave it."}
+    - {h: Private by design, p: "No account and no calendar data on any server. Your events are read on your Mac and never leave it."}
     - {h: Pause when you need quiet, p: "Hold alerts for a while from the menu bar, then pick up where you left off."}
 fair:
   eyebrow: A fair price
@@ -84,7 +84,7 @@ fair:
   lead: Curtain Call does one simple thing, and it costs nothing to keep running, because there are no servers. So there's no subscription, no ads and no upsell. Try it free for 14 days, and the trial never bills you. If you like it, you pay $7.99 once and it's yours.
   points:
     - {h: No subscription, p: "Software with no running costs shouldn't bill you every year."}
-    - {h: "No ads, no tracking", p: "Not now, not later. Your calendar never leaves your Mac."}
+    - {h: "No ads, no accounts", p: "Not now, not later. Your calendar never leaves your Mac."}
     - {h: Everything included, p: "No locked features and no \"pro\" tier."}
 pricing:
   title: One price, paid once
@@ -95,7 +95,7 @@ pricing:
   list:
     - 14 days free to try
     - No subscription, ever
-    - No ads and no tracking
+    - No ads and no accounts
     - Every feature included
     - Family Sharing included
   both: Price in other currencies is set by the App Store.
@@ -143,7 +143,7 @@ meta:
   support_title: Curtain Call support
   support_desc: Get help with Curtain Call, the Mac meeting alert app. Answers to common questions and a form to contact the developer.
   privacy_title: Privacy policy · Curtain Call
-  privacy_desc: How Curtain Call handles your data. Your calendar is read on your Mac and never sent to us. No account, no tracking.
+  privacy_desc: How Curtain Call handles your data. Your calendar is read on your Mac and never sent to us. No account, no ads.
   og_alt: Curtain Call's full-screen alert for the next meeting
   app_desc: A Mac menu bar app that takes over every screen just before the meetings that matter and joins the call with one keystroke.
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: Privacy policy
   updated_label: Last updated
-  updated: 18 December 2026
+  updated: 19 December 2026
+  opt_out: Stop counting my visits to this website
+  opt_in: Count my visits again
   body: |
-    Curtain Call is made by William Warby ("I", "me"). This policy covers the Curtain Call Mac app and this website. The short version: your calendar stays on your Mac, I have no servers that receive it, and there is no account and no tracking.
+    Curtain Call is made by William Warby ("I", "me"). This policy covers the Curtain Call Mac app and this website. The short version: your calendar stays on your Mac, I have no servers that receive it, and there is no account. The only thing I count is which features get used, anonymously, and you can turn that off.
 
     ## What the app does with your data
 
@@ -190,7 +192,7 @@ privacy:
 
     **Purchases.** The purchase is handled entirely by Apple through the App Store. I receive no payment details or personal information about buyers. Curtain Call asks the App Store only whether you own it, so it knows whether to alert.
 
-    **Analytics and tracking.** None. Curtain Call has no analytics, advertising or crash-reporting service and no account system, and it doesn't build a profile of you. If that ever changes, this policy will be updated first and the change will be described in the app's release notes.
+    **Anonymous usage statistics.** Curtain Call counts which features are used (for example that an alert was snoozed, a pause was started or a setting was changed) so I can improve it. Each count is a short label such as "snoozed, 5 minutes". It never includes your calendar, meeting titles, attendees, accounts, anything you type, your email address, your location or any identifier of you or your Mac. The counts go to a service I run on Cloudflare, which uses your IP address only in the moment to work out your country and never stores it. Only copies installed from the Mac App Store or TestFlight send anything. You can turn this off in Settings → General → "Share anonymous usage statistics". Curtain Call has no advertising, tracking across other apps or sites, or account system, and it doesn't build a profile of you.
 
     ## Google and Microsoft data
 
@@ -202,13 +204,13 @@ privacy:
 
     ## This website
 
-    This website sets no cookies and uses no analytics or advertising trackers. The pages and fonts are served from the site itself. Like any web host, its host (GitHub Pages) and DNS provider (Cloudflare) may keep ordinary server logs such as IP addresses, under their own policies.
+    This website sets no cookies and has no advertising trackers. It counts page views and clicks on its buttons and links anonymously (no cookies, no stored identifier, no personal data), using the same service as the app, and it does nothing if your browser sends a Global Privacy Control signal. You can also stop it below. The pages and fonts are served from the site itself. Like any web host, its host (GitHub Pages) and DNS provider (Cloudflare) may keep ordinary server logs such as IP addresses, under their own policies.
 
     **Contact form.** If you send a message from the support page, the details you type, any files you attach, and your email address are used to reply to you. They are protected from spam by Cloudflare Turnstile, delivered by email using Resend, and read in my mailbox. I keep support emails for as long as they're useful for helping you and improving the app, and delete them on request.
 
     ## Who I share data with
 
-    Nobody, beyond the services above that handle what they need to for their own job (Apple for purchases; Google and Microsoft for the accounts you connect; the contact form services for messages you send). I don't sell your data and never will.
+    Nobody, beyond the services above that handle what they need to for their own job (Apple for purchases; Google and Microsoft for the accounts you connect; the contact form services for messages you send; Cloudflare for the anonymous usage counts). I don't sell your data and never will.
 
     ## Your rights
 

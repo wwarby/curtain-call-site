@@ -76,7 +76,7 @@ features:
     - {h: "Bemutató közben visszatart", p: "Megosztja a képernyőjét? Az értesítés kis sávként vár, amíg abba nem hagyja, így senki sem lát véletlenül a naptárából."}
     - {h: "Egyszeri emlékeztetők", p: "Emlékeztetőt a menüből adhat hozzá, és az ugyanúgy átveszi a képernyőt, mint bármely találkozó. A Beállításokban láthatja és törölheti őket."}
     - {h: "Visszaszámlálás a menüsorban", p: "A következő találkozó és a hátralévő percek mindig láthatók, a mai listával és egykattintásos szüneteltetéssel."}
-    - {h: "Adatvédelem alapelvként", p: "Nincs fiók, nincs szerver, nincs követés. Az eseményeit a Macen olvassa be, és azok soha nem hagyják el a gépet."}
+    - {h: "Adatvédelem alapelvként", p: "Egyetlen szerveren sincs fiók és naptáradat. Az eseményeit a Macen olvassuk, és soha nem hagyják el."}
     - {h: "Szünet, ha csendre van szüksége", p: "Tartsa vissza az értesítéseket egy időre a menüsorból, majd folytassa ott, ahol abbahagyta."}
 fair:
   eyebrow: "Tisztességes ár"
@@ -84,7 +84,7 @@ fair:
   lead: "A Curtain Call egyetlen egyszerű dolgot csinál, és a fenntartása semmibe sem kerül, mert nincsenek szerverek. Így nincs előfizetés, reklám és extra vásárlásra csábítás. Próbálja ki 14 napig ingyen; a próbaidő alatt soha nem terhelik meg. Ha tetszik, egyszer fizet $7.99-t, és az Öné lesz."
   points:
     - {h: "Nincs előfizetés", p: "Egy szoftvernek, amelynek nincsenek futó költségei, nem kellene évente terhelnie Önt."}
-    - {h: "Nincs reklám, nincs követés", p: "Sem most, sem később. A naptára soha nem hagyja el a Macet."}
+    - {h: "Nincs hirdetés, nincs fiók", p: "Sem most, sem később. A naptára soha nem hagyja el a Macet."}
     - {h: "Minden benne van", p: "Nincsenek zárolt funkciók és nincs „pro” szint."}
 pricing:
   title: "Egy ár, egyszer fizetendő"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 nap ingyen a kipróbáláshoz"
     - "Soha nincs előfizetés"
-    - "Nincs reklám és nincs követés"
+    - "Nincs hirdetés és nincs fiók"
     - "Minden funkció benne van"
     - "A Családi megosztás is benne van"
   both: "Más pénznemben az árat az App Store határozza meg."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Call támogatás"
   support_desc: "Segítség a Curtain Call használatához, a Mac találkozóértesítő alkalmazáshoz. Gyakori kérdések válaszai és űrlap a fejlesztő eléréséhez."
   privacy_title: "Adatvédelmi szabályzat · Curtain Call"
-  privacy_desc: "Így kezeli a Curtain Call az adatait. A naptára a Macen olvasható, és soha nem küldjük el nekünk. Nincs fiók, nincs követés."
+  privacy_desc: "Hogyan kezeli a Curtain Call az adatait. A naptárát a Macen olvassuk, és soha nem küldjük el nekünk. Nincs fiók, nincs hirdetés."
   og_alt: "A Curtain Call teljes képernyős értesítése a következő találkozóhoz"
   app_desc: "Macen menüsori alkalmazás, amely a fontos találkozók előtt átveszi a képernyőt, és egy billentyűleütéssel csatlakoztat a hívásba."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Adatvédelmi szabályzat"
   updated_label: "Utoljára frissítve"
-  updated: "2026. december 18."
+  updated: "2026. december 19."
+  opt_out: "Ne számolja tovább a látogatásaimat ezen a weboldalon"
+  opt_in: "Számolja újra a látogatásaimat"
   body: |
-    A Curtain Call-t William Warby („én”) készíti. Ez a szabályzat a Curtain Call Mac-alkalmazásra és erre a weboldalra vonatkozik. Röviden: a naptára a Macen marad, nincs olyan szerverem, amely fogadná, és nincs fiók, nincs követés.
+    A Curtain Call-t William Warby készíti („én”, „engem”). Ez a szabályzat a Curtain Call Mac-alkalmazásra és erre a weboldalra vonatkozik. Röviden: a naptára a Macen marad, nincsenek olyan szervereim, amelyek fogadnák, és nincs fiók. Egyetlen dolgot számolok: hogy mely funkciókat használják, anonim módon, és ezt ki is kapcsolhatja.
 
     ## Mit kezd az alkalmazás az adataival
 
@@ -190,7 +192,7 @@ privacy:
 
     **Vásárlások.** A vásárlást teljes egészében az Apple kezeli az App Store-on keresztül. Fizetési adatokat vagy a vásárlókra vonatkozó személyes információkat nem kapok. A Curtain Call csak azt kérdezi meg az App Store-tól, hogy megvan-e Önnek az alkalmazás, hogy tudja, kell-e értesítenie.
 
-    **Elemzés és követés.** Nincs. A Curtain Call nem használ elemző, hirdetési vagy összeomlásjelentő szolgáltatást, nincs fiókrendszere, és nem épít Önről profilt. Ha ez valaha megváltozik, előbb ez a szabályzat frissül, a változást pedig az alkalmazás kiadási jegyzeteiben ismertetjük.
+    **Anonim használati statisztikák.** A Curtain Call számolja, mely funkciókat használják (például hogy egy riasztást elhalasztottak, szünetet indítottak vagy egy beállítást megváltoztattak), hogy javítani tudjam. Minden szám egy rövid címke, például „elhalasztva, 5 perc”. Soha nem tartalmazza a naptárát, a találkozók címét, a résztvevőket, a fiókokat, azt, amit begépel, az e-mail-címét, a helyzetét, sem Önt vagy Macjét azonosító semmit. A számok a Cloudflare-en futtatott szolgáltatásomhoz érkeznek, amely az IP-címét csak abban a pillanatban használja, hogy megállapítsa az országát, és soha nem tárolja. Csak a Mac App Store-ból vagy a TestFlightból telepített példányok küldenek bármit. Ezt a Beállítások → Általános → „Anonim használati statisztikák megosztása” menüpontban kikapcsolhatja. A Curtain Call-ban nincs hirdetés, nincs más alkalmazásokon vagy oldalakon átívelő követés, és nincs fiókrendszer, továbbá nem készít profilt Önről.
 
     ## Google- és Microsoft-adatok
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Ez a weboldal
 
-    Ez a weboldal nem helyez el sütiket, és nem használ elemző vagy hirdetési követőket. Az oldalak és a betűtípusok magától az oldaltól érkeznek. Mint minden webtárhely-szolgáltatás, a tárhelyszolgáltatója (GitHub Pages) és a DNS-szolgáltatója (Cloudflare) megőrizhetik a szokásos szerver-naplókat, például IP-címeket, a saját szabályzataik szerint.
+    Ez a weboldal nem helyez el sütiket, és nincsenek benne reklámkövetők. Anonim módon számolja az oldalmegtekintéseket és a gombokra, hivatkozásokra kattintásokat (sütik nélkül, tárolt azonosító és személyes adat nélkül), ugyanazt a szolgáltatást használva, mint az alkalmazás, és semmit sem tesz, ha a böngészője Global Privacy Control jelzést küld. Lentebb Ön is leállíthatja. Az oldalak és a betűtípusok magától az oldaltól érkeznek. Mint minden webtárhely-szolgáltató, a tárhelyszolgáltatója (GitHub Pages) és DNS-szolgáltatója (Cloudflare) is megőrizhet szokásos szerver-naplókat, például IP-címeket, a saját szabályzatuk szerint.
 
     **Kapcsolati űrlap.** Ha üzenetet küld a támogatási oldalról, a beírt adatokat, a csatolt fájlokat és az e-mail-címét arra használom, hogy válaszoljak Önnek. Spam ellen a Cloudflare Turnstile védi őket, e-mailben a Resend kézbesíti, és a postafiókomban olvasom el. A támogatási e-maileket addig őrzöm, amíg hasznosak a segítségnyújtáshoz és az alkalmazás fejlesztéséhez, kérésre pedig törlöm őket.
 
     ## Kivel osztom meg az adatokat
 
-    Senkivel, a fent említett szolgáltatásokon kívül, amelyek a saját feladatukhoz szükséges mértékben kezelik azt, amire szükségük van (az Apple a vásárlásokhoz; a Google és a Microsoft az Ön által csatlakoztatott fiókokhoz; a kapcsolati űrlap szolgáltatásai a küldött üzenetekhez). Nem adom el az adatait, és soha nem is fogom.
+    Senkinek, a fent említett szolgáltatásokon kívül, amelyek a feladatukhoz szükséges mértékben kezelik az adatokat (az Apple a vásárlásoknál; a Google és a Microsoft az Ön által csatlakoztatott fiókoknál; a kapcsolatfelvételi űrlap szolgáltatásai az Ön üzeneteinél; a Cloudflare az anonim használati számoknál). Nem adom el az adatait, és soha nem is fogom.
 
     ## Az Ön jogai
 

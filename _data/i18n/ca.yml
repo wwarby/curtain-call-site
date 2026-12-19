@@ -76,7 +76,7 @@ features:
     - {h: "Es reté mentre presentes", p: "Compartint la pantalla? L'avís espera com una petita pancarta fins que pares, perquè ningú no vegi el teu calendari per sorpresa."}
     - {h: "Recordatoris puntuals", p: "Afegeix un recordatori des del menú i ocuparà la pantalla com qualsevol reunió. El pots veure i esborrar a Configuració."}
     - {h: "Compte enrere a la barra de menú", p: "La propera reunió i els minuts que falten, sempre a la vista, amb la llista d'avui i una pausa d'un clic."}
-    - {h: "Privat per disseny", p: "Sense compte, sense servidors, sense seguiment. Els teus esdeveniments es llegeixen al teu Mac i mai no en surten."}
+    - {h: "Privat per disseny", p: "Cap compte ni dades del calendari en cap servidor. Els teus esdeveniments es llegeixen al teu Mac i mai no en surten."}
     - {h: "Pausa quan necessitis silenci", p: "Atura els avisos una estona des de la barra de menú, i després continua on ho havies deixat."}
 fair:
   eyebrow: "Un preu just"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call fa una cosa senzilla, i no costa res mantenir-lo en marxa, perquè no hi ha servidors. Per tant, no hi ha subscripció, ni anuncis, ni vendes addicionals. Prova'l gratis durant 14 dies, i la prova mai no et cobrarà res. Si t'agrada, pagues $7.99 una sola vegada i és teu."
   points:
     - {h: "Sense subscripció", p: "El programari sense costos de funcionament no t'ha de cobrar cada any."}
-    - {h: "Sense anuncis ni seguiment", p: "Ni ara ni més endavant. El teu calendari mai no surt del teu Mac."}
+    - {h: "Sense anuncis, sense comptes", p: "Ni ara ni més endavant. El teu calendari mai no surt del teu Mac."}
     - {h: "Tot inclòs", p: "Cap funció bloquejada i cap nivell «pro»."}
 pricing:
   title: "Un sol preu, pagat una vegada"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dies gratis per provar-lo"
     - "Sense subscripció, mai"
-    - "Sense anuncis ni seguiment"
+    - "Sense anuncis ni comptes"
     - "Totes les funcions incloses"
     - "Compartició en família inclosa"
   both: "El preu en altres monedes el fixa l'App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Suport de Curtain Call"
   support_desc: "Ajuda amb Curtain Call, l'aplicació d'avisos de reunions per al Mac. Respostes a les preguntes habituals i un formulari per contactar amb el desenvolupador."
   privacy_title: "Política de privadesa · Curtain Call"
-  privacy_desc: "Com gestiona Curtain Call les teves dades. El teu calendari es llegeix al teu Mac i mai no s'envia a ningú. Sense compte ni seguiment."
+  privacy_desc: "Com gestiona Curtain Call les teves dades. El teu calendari es llegeix al teu Mac i mai no s'envia a ningú. Sense compte ni anuncis."
   og_alt: "L'avís a pantalla completa de Curtain Call per a la propera reunió"
   app_desc: "Una aplicació de barra de menú per al Mac que ocupa tota la pantalla just abans de les reunions que importen i et posa a la trucada amb una tecla."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Política de privadesa"
   updated_label: "Última actualització"
-  updated: "18 de desembre de 2026"
+  updated: "19 de desembre de 2026"
+  opt_out: "Deixa de comptar les meves visites a aquest lloc web"
+  opt_in: "Torna a comptar les meves visites"
   body: |
-    Curtain Call la fa William Warby («jo», «em»). Aquesta política cobreix l'aplicació de Mac Curtain Call i aquest lloc web. La versió curta: el teu calendari es queda al teu Mac, no tinc servidors que el rebin i no hi ha compte ni seguiment.
+    Curtain Call el fa William Warby («jo», «em»). Aquesta política cobreix l’aplicació Curtain Call per al Mac i aquest lloc web. La versió curta: el teu calendari es queda al teu Mac, no tinc servidors que el rebin i no hi ha compte. L’única cosa que compto és quines funcions s’utilitzen, de manera anònima, i pots desactivar-ho.
 
     ## Què fa l'aplicació amb les teves dades
 
@@ -190,7 +192,7 @@ privacy:
 
     **Compres.** La compra la gestiona íntegrament Apple a través de l'App Store. Jo no rebo dades de pagament ni informació personal dels compradors. Curtain Call només pregunta a l'App Store si el tens, perquè sàpiga si ha d'avisar.
 
-    **Analítica i seguiment.** Cap. Curtain Call no té serveis d'analítica, publicitat ni informes de fallades, ni sistema de comptes, i no elabora cap perfil teu. Si això canvia mai, aquesta política s'actualitzarà primer i el canvi es descriurà a les notes de la versió de l'aplicació.
+    **Estadístiques d’ús anònimes.** Curtain Call compta quines funcions s’utilitzen (per exemple, que una alerta s’ha posposat, que s’ha iniciat una pausa o que s’ha canviat una configuració) perquè jo la pugui millorar. Cada recompte és una etiqueta curta, com «snoozed, 5 minutes». Mai no inclou el teu calendari, els títols de les reunions, els assistents, els comptes, res del que escrius, la teva adreça de correu, la teva ubicació ni cap identificador teu o del teu Mac. Els recomptes van a un servei que executo a Cloudflare, que utilitza la teva adreça IP només en el moment per saber en quin país ets i mai no la desa. Només les còpies instal·lades des de la Mac App Store o TestFlight envien alguna cosa. Pots desactivar-ho a Configuració → General → «Comparteix estadístiques anònimes d'ús». Curtain Call no té publicitat, ni seguiment entre altres aplicacions o llocs, ni sistema de comptes, i no construeix un perfil teu.
 
     ## Dades de Google i Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Aquest lloc web
 
-    Aquest lloc web no defineix cookies i no usa analítica ni rastrejadors publicitaris. Les pàgines i les tipografies es serveixen des del propi lloc. Com qualsevol allotjament web, el seu allotjador (GitHub Pages) i el seu proveïdor de DNS (Cloudflare) poden conservar registres de servidor habituals, com ara adreces IP, segons les seves pròpies polítiques.
+    Aquest lloc web no defineix galetes i no té rastrejadors publicitaris. Compta de manera anònima les visualitzacions de pàgina i els clics als seus botons i enllaços (sense galetes, sense cap identificador emmagatzemat, sense dades personals), fent servir el mateix servei que l’aplicació, i no fa res si el teu navegador envia un senyal de Global Privacy Control. També el pots aturar més avall. Les pàgines i els tipus de lletra es serveixen des del mateix lloc. Com qualsevol allotjament web, el seu allotjador (GitHub Pages) i el proveïdor de DNS (Cloudflare) poden conservar registres de servidor habituals, com ara adreces IP, segons les seves pròpies polítiques.
 
     **Formulari de contacte.** Si envies un missatge des de la pàgina de suport, els detalls que escriguis, els fitxers que adjuntis i la teva adreça de correu electrònic s'usen per respondre't. Els protegeix del correu brossa Cloudflare Turnstile, s'envien per correu electrònic amb Resend i els llegeix el meu correu. Guardo els correus de suport mentre siguin útils per ajudar-te i millorar l'aplicació, i els elimino si m'ho demanes.
 
     ## Amb qui comparteixo les dades
 
-    Amb ningú, més enllà dels serveis anteriors que gestionen el que necessiten per a la seva feina (Apple per a les compres; Google i Microsoft pels comptes que connectes; els serveis del formulari de contacte pels missatges que envies). No venc les teves dades i mai no ho faré.
+    Ningú, més enllà dels serveis anteriors que gestionen el que necessiten per a la seva feina (Apple per a les compres; Google i Microsoft per als comptes que connectes; els serveis del formulari de contacte per als missatges que envies; Cloudflare per als recomptes d’ús anònims). No venc les teves dades i no ho faré mai.
 
     ## Els teus drets
 

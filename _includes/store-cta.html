@@ -1,7 +1,11 @@
 {%- include t.html -%}
-<div class="cta-block">
-  {%- if site.data.site.store.live %}
-  <a class="btn btn-primary" href="{{ site.data.site.store.url }}">{{ t.cta.store }}</a>
+{%- assign placement = include.placement | default: "hero" -%}
+{%- assign store = site.data.site.store -%}
+{%- assign sep = "?" -%}{%- if store.url contains "?" %}{% assign sep = "&" %}{% endif -%}
+{%- capture store_href %}{{ store.url }}{{ sep }}{% if store.provider_token != "" %}pt={{ store.provider_token }}&amp;{% endif %}ct=curtaincall-site-{{ placement }}{% endcapture -%}
+<div class="cta-block" data-placement="{{ placement }}">
+  {%- if store.live %}
+  <a class="btn btn-primary" href="{{ store_href }}">{{ t.cta.store }}</a>
   {%- else %}
   <span class="btn btn-primary is-soon">{{ t.cta.soon }}</span>
   {%- endif %}

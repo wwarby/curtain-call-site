@@ -74,7 +74,7 @@ features:
     - {h: "Svako upozorenje kaže zašto", p: "Blag red na upozorenju kaže šta ga je izazvalo, na primer „Prihvatili ste, a ima goste ili video vezu“ ili „Vaše pravilo kaže da se obavesti“."}
     - {h: "Upozorenje za uzastopne sastanke", p: "Ako drugi sastanak počinje odmah kada se ovaj završi, upozorenje vam kaže i koliko ćete imati vremena između."}
     - {h: "Čeka dok prikazujete", p: "Delite ekran? Upozorenje čeka kao mali baner dok ne prestanete, pa niko ne vidi vaš kalendar iznenada."}
-    - {h: "Jednokratni podsetnici", p: "Dodajte podsetnik iz menija i on preuzima ekran kao svaki sastanak. Pregledajte ih i brišite u Podešavanjima."}
+    - {h: "Jednokratni podsetnici", p: "Bez naloga i bez podataka iz kalendara na bilo kom serveru. Događaji se čitaju na vašem Macu i nikada ga ne napuštaju."}
     - {h: "Odbrojavanje u traci menija", p: "Sledeći sastanak i minuti do njega, uvek na vidiku, sa listom za danas i pauzom jednim klikom."}
     - {h: "Privatnost je ugrađena", p: "Bez naloga, bez servera, bez praćenja. Događaje čita vaš Mac i nikada ih ne napuštaju."}
     - {h: "Pauzirajte kada treba mir", p: "Zadržite upozorenja neko vreme iz trake menija, pa nastavite tamo gde ste stali."}
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call radi jednu jednostavnu stvar, a održavanje ga ne košta ništa, jer nema servera. Zato nema pretplate, oglasa ni nagovaranja na skuplje. Isprobajte besplatno 14 dana, a proba vas nikada ne naplaćuje. Ako vam se svidi, platite $7.99 jednom i vaše je."
   points:
     - {h: "Bez pretplate", p: "Softver bez tekućih troškova ne bi trebalo da vas naplaćuje svake godine."}
-    - {h: "Bez oglasa, bez praćenja", p: "Ni sada, ni kasnije. Vaš kalendar nikada ne napušta vaš Mac."}
+    - {h: "Bez oglasa i naloga", p: "Ni sada, ni kasnije. Vaš kalendar nikada ne napušta vaš Mac."}
     - {h: "Sve je uključeno", p: "Nema zaključanih funkcija ni „pro“ verzije."}
 pricing:
   title: "Jedna cena, plaća se jednom"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dana besplatne probe"
     - "Bez pretplate, nikada"
-    - "Bez oglasa i praćenja"
+    - "Bez oglasa i naloga"
     - "Sve funkcije uključene"
     - "Deljenje u porodici uključeno"
   both: "Cenu u drugim valutama određuje App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Podrška za Curtain Call"
   support_desc: "Potražite pomoć za Curtain Call, aplikaciju za upozorenja o sastancima na Mac-u. Odgovori na česta pitanja i obrazac za kontakt sa programerom."
   privacy_title: "Politika privatnosti · Curtain Call"
-  privacy_desc: "Kako Curtain Call postupa sa vašim podacima. Kalendar čita vaš Mac i nikada ga ne šalje nama. Bez naloga i bez praćenja."
+  privacy_desc: "Kako Curtain Call postupa sa vašim podacima. Kalendar se čita na vašem Macu i nikada se ne šalje nama. Bez naloga i bez oglasa."
   og_alt: "Curtain Call preko celog ekrana prikazuje upozorenje za sledeći sastanak"
   app_desc: "Aplikacija u traci menija za Mac koja preuzima ceo ekran pred važne sastanke i jednim tasterom vas pridružuje pozivu."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Politika privatnosti"
   updated_label: "Poslednji put ažurirano"
-  updated: "18. decembra 2026."
+  updated: "19. decembra 2026."
+  opt_out: "Prestani da brojim moje posete ovom sajtu"
+  opt_in: "Ponovo broji moje posete"
   body: |
-    Curtain Call je napravio William Warby („ja“, „mene“). Ova politika obuhvata aplikaciju Curtain Call za Mac i ovaj sajt. Ukratko: vaš kalendar ostaje na vašem Mac-u, nemam servere koji ga primaju, i nema naloga ni praćenja.
+    Curtain Call je napravio William Warby („ja“, „mene“). Ova politika obuhvata aplikaciju Curtain Call za Mac i ovaj sajt. Ukratko: vaš kalendar ostaje na Macu, nema servera koji bi ga primali i nema naloga. Jedino što brojim jesu funkcije koje se koriste, anonimno, a to možete isključiti.
 
     ## Šta aplikacija radi sa vašim podacima
 
@@ -190,7 +192,7 @@ privacy:
 
     **Kupovine.** Kupovinu u potpunosti obrađuje Apple preko App Store-a. Ja ne primam podatke o plaćanju niti lične podatke kupaca. Curtain Call od App Store-a traži samo da li ga posedujete, da bi znao da li da vas obaveštava.
 
-    **Analitika i praćenje.** Nema. Curtain Call nema analitiku, oglašavanje ni servis za izveštavanje o padovima, nema sistem naloga i ne pravi vaš profil. Ako se to ikada promeni, ova politika će se najpre ažurirati, a promena će biti opisana u beleškama o izdanju aplikacije.
+    **Anonimna statistika korišćenja.** Curtain Call broji koje se funkcije koriste (na primer da je upozorenje odloženo, da je pokrenuta pauza ili da je podešavanje promenjeno), kako bih ga mogao poboljšavati. Svaki broj je kratka oznaka, na primer „odloženo, 5 minuta“. Nikada ne sadrži vaš kalendar, nazive sastanaka, učesnike, naloge, ono što ukucate, vašu e-adresu, lokaciju ni bilo koji identifikator vas ili vašeg Maca. Brojevi se šalju usluzi koju vodim na Cloudflare-u; ona koristi vašu IP adresu samo u trenutku da utvrdi zemlju i nikada je ne čuva. Šalju bilo šta samo primerci instalirani iz Mac App Store-a ili TestFlight-a. Ovo možete isključiti u Podešavanja → Opšte → „Дели анонимну статистику коришћења“. Curtain Call nema oglašavanje, praćenje preko drugih aplikacija ili sajtova, ni sistem naloga i ne pravi vaš profil.
 
     ## Podaci Google-a i Microsoft-a
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Ovaj sajt
 
-    Ovaj sajt ne postavlja kolačiće i ne koristi analitiku niti oglasne pratioce. Stranice i fontovi služe se sa samog sajta. Kao i svaki veb hosting, njegov host (GitHub Pages) i DNS provajder (Cloudflare) mogu čuvati uobičajene zapise servera, kao što su IP adrese, prema sopstvenim pravilima.
+    Ovaj sajt ne postavlja kolačiće i nema oglasne pratioce. Anonimno broji preglede stranica i klikove na svoje dugmiće i veze (bez kolačića, bez sačuvanog identifikatora, bez ličnih podataka), koristeći istu uslugu kao aplikacija, i ne radi ništa ako vaš pregledač pošalje signal Global Privacy Control. Ovo možete zaustaviti i ispod. Stranice i fontovi služe se sa samog sajta. Kao i svaki veb hosting, njegov domaćin (GitHub Pages) i DNS provajder (Cloudflare) mogu čuvati uobičajene serverske dnevnike, poput IP adresa, prema sopstvenim pravilima.
 
     **Kontakt forma.** Ako pošaljete poruku sa stranice za podršku, podaci koje unesete, svi fajlovi koje priložite i vaša imejl adresa koriste se da bi vam odgovorio. Štiti ih od neželjene pošte Cloudflare Turnstile, isporučuju se imejlom preko Resend-a i čitaju u mom poštanskom sandučetu. Imejlove za podršku čuvam dok su korisni za pomoć vama i za poboljšanje aplikacije, a brišem ih na zahtev.
 
     ## Sa kim delim podatke
 
-    Ni sa kim, osim usluga navedenih iznad koje obrađuju ono što im je potrebno za njihov posao (Apple za kupovine; Google i Microsoft za naloge koje povežete; usluge kontakt forme za poruke koje pošaljete). Ne prodajem vaše podatke i nikada neću.
+    Ni sa kim, osim usluga navedenih iznad koje obrađuju ono što im je potrebno za njihov posao (Apple za kupovine; Google i Microsoft za naloge koje povežete; usluge kontakt obrasca za poruke koje pošaljete; Cloudflare za anonimne brojače korišćenja). Vaše podatke ne prodajem i nikada neću.
 
     ## Vaša prava
 

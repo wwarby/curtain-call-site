@@ -76,7 +76,7 @@ features:
     - {h: "Sulaiko, kol demonstruojate", p: "Demonstruojate ekraną? Pranešimas lieka mažos juostelės pavidalu, kol nustosite, todėl niekas netikėtai nepamatys jūsų kalendoriaus."}
     - {h: "Vienkartiniai priminimai", p: "Pridėkite priminimą iš meniu, ir jis užpildys ekraną kaip bet kuris susitikimas. Peržiūrėkite ir ištrinkite juos Nustatymuose."}
     - {h: "Atgalinė skaičiuoklė meniu juostoje", p: "Artimiausias susitikimas ir likusios minutės visada matomi, kartu su šiandienos sąrašu ir vienu spustelėjimu įjungiama pauze."}
-    - {h: "Privatumas kuriant", p: "Jokios paskyros, jokių serverių, jokio sekimo. Jūsų renginiai nuskaitomi jūsų Mac kompiuteryje ir niekada jo nepalieka."}
+    - {h: "Privatumas kuriant", p: "Jokio serverio nėra paskyros ir kalendoriaus duomenų. Jūsų įvykiai nuskaitomi jūsų Mac kompiuteryje ir niekada jo nepalieka."}
     - {h: "Pauzė, kai reikia tylos", p: "Sustabdykite pranešimus meniu juostoje kuriam laikui, o tada tęskite ten, kur baigėte."}
 fair:
   eyebrow: "Sąžininga kaina"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call atlieka vieną paprastą dalyką, o jo išlaikymas nieko nekainuoja, nes serverių nėra. Todėl nėra prenumeratos, skelbimų ar papildomų pasiūlymų. Išbandykite nemokamai 14 dienų, o bandymo laikotarpis niekada nenuskaito pinigų. Jei jums patinka, sumokėkite $7.99 vienkartinai, ir ji taps jūsų."
   points:
     - {h: "Jokios prenumeratos", p: "Programinė įranga be išlaikymo išlaidų neturėtų kasmet imti mokesčio."}
-    - {h: "Jokių skelbimų, jokio sekimo", p: "Nei dabar, nei vėliau. Jūsų kalendorius niekada nepalieka jūsų Mac kompiuterio."}
+    - {h: "Jokių skelbimų, jokių paskyrų", p: "Nei dabar, nei vėliau. Jūsų kalendorius niekada nepalieka jūsų Mac kompiuterio."}
     - {h: "Viskas įtraukta", p: "Jokių užrakintų funkcijų ir jokio „pro“ lygio."}
 pricing:
   title: "Viena kaina, mokama vieną kartą"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dienų nemokamai išbandyti"
     - "Jokios prenumeratos, niekada"
-    - "Jokių skelbimų ir jokio sekimo"
+    - "Jokių skelbimų ir paskyrų"
     - "Visos funkcijos įtrauktos"
     - "Šeimos bendrinimas įtrauktas"
   both: "Kainą kitomis valiutomis nustato App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Call pagalba"
   support_desc: "Gaukite pagalbos su Curtain Call, Mac susitikimų pranešimų programa. Atsakymai į dažniausius klausimus ir forma susisiekti su kūrėju."
   privacy_title: "Privatumo politika · Curtain Call"
-  privacy_desc: "Kaip Curtain Call tvarko jūsų duomenis. Kalendorius nuskaitomas jūsų Mac kompiuteryje ir niekada neperduodamas mums. Jokios paskyros ir jokio sekimo."
+  privacy_desc: "Kaip Curtain Call tvarko jūsų duomenis. Jūsų kalendorius nuskaitomas jūsų Mac kompiuteryje ir niekada nesiunčiamas mums. Jokios paskyros, jokių skelbimų."
   og_alt: "Curtain Call pilno ekrano pranešimas apie artimiausią susitikimą"
   app_desc: "Mac meniu juostos programa, kuri prieš svarbius susitikimus užpildo visą ekraną ir vienu klavišu prisijungia prie skambučio."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Privatumo politika"
   updated_label: "Atnaujinta"
-  updated: "2026 m. gruodžio 18 d."
+  updated: "2026 m. gruodžio 19 d."
+  opt_out: "Nebeskaičiuoti mano apsilankymų šioje svetainėje"
+  opt_in: "Vėl skaičiuoti mano apsilankymus"
   body: |
-    Curtain Call sukūrė William Warby („aš“). Ši politika taikoma Curtain Call Mac programai ir šiai svetainei. Trumpai tariant: jūsų kalendorius lieka jūsų Mac kompiuteryje, neturiu serverių, kurie jį gautų, ir nėra nei paskyros, nei sekimo.
+    Curtain Call sukūrė William Warby („aš“, „mane“). Ši politika taikoma Curtain Call Mac programai ir šiai svetainei. Trumpai: jūsų kalendorius lieka jūsų Mac kompiuteryje, serverių, kurie jį gautų, neturiu ir paskyros nėra. Vienintelis dalykas, kurį skaičiuoju, – kurios funkcijos naudojamos, anonimiškai, ir tai galite išjungti.
 
     ## Ką programa daro su jūsų duomenimis
 
@@ -190,7 +192,7 @@ privacy:
 
     **Pirkiniai.** Pirkimą visiškai tvarko Apple per App Store. Aš negaunu mokėjimo duomenų ar jokios asmeninės informacijos apie pirkėjus. Curtain Call App Store klausia tik, ar jūs ją turite, kad žinotų, ar pranešti.
 
-    **Analitika ir sekimas.** Nėra. Curtain Call neturi analitikos, reklamos ar avarijų ataskaitų teikimo paslaugos ir paskyrų sistemos, ir nekuria jūsų profilio. Jei tai kada nors pasikeis, pirmiausia bus atnaujinta ši politika, o pakeitimas bus aprašytas programos išleidimo pastabose.
+    **Anoniminė naudojimo statistika.** Curtain Call skaičiuoja, kurios funkcijos naudojamos (pavyzdžiui, kad įspėjimas atidėtas, pradėta pertrauka arba pakeistas nustatymas), kad galėčiau ją tobulinti. Kiekvienas skaičius – trumpa etiketė, pavyzdžiui, „atidėta, 5 minutės“. Jame niekada nėra jūsų kalendoriaus, susitikimų pavadinimų, dalyvių, paskyrų, to, ką įvedate, jūsų el. pašto adreso, jūsų vietos ar bet kokio jūsų ar jūsų Mac kompiuterio identifikatoriaus. Skaičiai siunčiami į paslaugą, kurią valdau Cloudflare, ši paslauga jūsų IP adresą naudoja tik tą akimirką, kad nustatytų jūsų šalį, ir jo niekada nesaugo. Tik iš Mac App Store ar TestFlight įdiegtos kopijos ką nors siunčia. Tai galite išjungti Nustatymai → Bendra → „Bendrinti anoniminę naudojimo statistiką“. Curtain Call neturi skelbimų, sekimo per kitas programas ar svetaines ir paskyrų sistemos, ir ji nekuria jūsų profilio.
 
     ## Google ir Microsoft duomenys
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Ši svetainė
 
-    Ši svetainė nenaudoja slapukų ir nenaudoja analitikos ar reklamos sekimo priemonių. Puslapiai ir šriftai teikiami iš pačios svetainės. Kaip ir bet kuri prieglobos paslauga, jos prieglobos teikėjas (GitHub Pages) ir DNS teikėjas (Cloudflare) gali pagal savo politikas saugoti įprastus serverio žurnalus, pavyzdžiui, IP adresus.
+    Ši svetainė nenustato slapukų ir neturi reklamos sekimo priemonių. Ji anonimiškai skaičiuoja puslapių peržiūras ir paspaudimus mygtukuose bei nuorodose (be slapukų, be saugomo identifikatoriaus ir be asmens duomenų), naudoja tą pačią paslaugą kaip programa ir nieko nedaro, jei jūsų naršyklė siunčia Global Privacy Control signalą. Galite ją sustabdyti ir žemiau. Puslapius ir šriftus pateikia pati svetainė. Kaip ir bet kuris žiniatinklio talpintojas, jos talpintojas (GitHub Pages) ir DNS paslaugų teikėjas (Cloudflare) pagal savo taisykles gali saugoti įprastus serverio žurnalus, pavyzdžiui, IP adresus.
 
     **Kontaktų forma.** Jei siunčiate žinutę iš pagalbos puslapio, jūsų įvesti duomenys, prikabinti failai ir el. pašto adresas naudojami, kad jums atsakyčiau. Nuo šlamšto juos saugo Cloudflare Turnstile, siunčia el. paštu Resend, o skaito mano pašte. Pagalbos laiškus saugau tol, kol jie naudingi jums padedant ir programai tobulinti, o ištrinu pagal prašymą.
 
     ## Su kuo dalinuosi duomenimis
 
-    Su niekuo, išskyrus aukščiau nurodytas paslaugas, kurios tvarko tai, ko reikia jų darbui (Apple pirkimams; Google ir Microsoft prijungtoms paskyroms; kontaktų formos paslaugoms už jūsų siunčiamas žinutes). Jūsų duomenų nepardavinėju ir niekada nepardavinėsiu.
+    Niekam, išskyrus pirmiau minėtas paslaugas, kurios tvarko tai, ko joms reikia jų darbui (Apple – pirkiniams; Google ir Microsoft – jūsų prijungtoms paskyroms; kontaktų formos paslaugos – jūsų siunčiamoms žinutėms; Cloudflare – anoniminiams naudojimo skaičiams). Aš neparduodu jūsų duomenų ir niekada neparduosiu.
 
     ## Jūsų teisės
 

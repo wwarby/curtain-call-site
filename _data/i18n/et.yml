@@ -76,7 +76,7 @@ features:
     - {h: "Jääb tagasi, kui esitad", p: "Ekraani jagamisel jääb hoiatus väikese bännerina ootele, kuni lõpetad, et keegi ei näeks su kalendrit üllatuseks."}
     - {h: "Ühekordsed meeldetuletused", p: "Lisa meeldetuletus menüüst ja see täidab ekraani nagu iga koosolek. Vaata ja kustuta neid seadetes."}
     - {h: "Loendur menüüribas", p: "Järgmine koosolek ja minutid selleni on alati nähtaval, koos tänase nimekirja ja ühe klikiga pausiga."}
-    - {h: "Privaatsus on disainitud sisse", p: "Kontot, servereid ega jälgimist ei ole. Sinu sündmusi loetakse su Macis ega lahku need sealt kunagi."}
+    - {h: "Privaatsus on disainitud sisse", p: "Ühelgi serveril pole kontot ega kalendriandmeid. Sinu sündmusi loetakse sinu Macis ja need ei lahku sealt kunagi."}
     - {h: "Peata, kui vajad vaikust", p: "Hoia hoiatused mõneks ajaks menüüribast tagasi ja jätka sealt, kus pooleli jäid."}
 fair:
   eyebrow: "Õiglane hind"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call teeb ühte lihtsat asja ja selle käigus hoidmine ei maksa midagi, sest serverid puuduvad. Seega ei ole tellimust, reklaame ega lisamüüki. Proovi tasuta 14 päeva, prooviaeg ei too kaasa ühtegi arvet. Kui meeldib, maksad $7.99 üks kord ja see on sinu."
   points:
     - {h: "Ei mingit tellimust", p: "Tarkvara, millel ei ole jooksvaid kulusid, ei peaks sind igal aastal arvele võtma."}
-    - {h: "Reklaame ega jälgimist ei ole", p: "Ei praegu ega hiljem. Sinu kalender ei lahku kunagi su Macist."}
+    - {h: "Reklaame ega kontosid ei ole", p: "Ei praegu ega hiljem. Sinu kalender ei lahku kunagi su Macist."}
     - {h: "Kõik on kaasas", p: "Ei ole lukustatud funktsioone ega „pro“-taset."}
 pricing:
   title: "Üks hind, makstud üks kord"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 päeva tasuta proovimiseks"
     - "Ei mingit tellimust, iialgi"
-    - "Ei reklaame ega jälgimist"
+    - "Reklaame ja kontosid ei ole"
     - "Kõik funktsioonid on kaasas"
     - "Perejagamine on kaasas"
   both: "Muude valuutade hinna määrab App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Calli tugi"
   support_desc: "Abi Curtain Call'iga, Maci koosolekuteadete rakendusega. Vastused levinud küsimustele ning vorm, millega arendajaga ühendust võtta."
   privacy_title: "Privaatsuspoliitika · Curtain Call"
-  privacy_desc: "Kuidas Curtain Call käsitleb sinu andmeid. Sinu kalendrit loetakse su Macis ega saadeta meile kunagi. Kontot ega jälgimist ei ole."
+  privacy_desc: "Kuidas Curtain Call käsitleb sinu andmeid. Sinu kalendrit loetakse su Macis ega saadeta meile kunagi. Kontot ega reklaame ei ole."
   og_alt: "Curtain Calli täisekraanihoiatus eelseisva koosoleku kohta"
   app_desc: "Maci menüüriba rakendus, mis katab ekraani vahetult enne olulisi koosolekuid ja viib kõnesse ühe klahvivajutusega."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Privaatsuspoliitika"
   updated_label: "Viimati uuendatud"
-  updated: "18. detsember 2026"
+  updated: "19. detsember 2026"
+  opt_out: "Lõpeta selle veebisaidi külastuste loendamine"
+  opt_in: "Hakka mu külastusi uuesti loendama"
   body: |
-    Curtain Call on valmistanud William Warby („mina“). See poliitika katab Curtain Calli Maci-rakendust ja seda veebisaiti. Lühidalt: sinu kalender jääb su Maci, mul ei ole servereid, mis seda vastu võtaksid, ning kontot ega jälgimist ei ole.
+    Curtain Calli on loonud William Warby („mina“). See privaatsuspoliitika hõlmab Curtain Calli Maci rakendust ja seda veebisaiti. Lühidalt: sinu kalender jääb su Maci, mul ei ole ühtegi serverit, mis seda vastu võtaks, ja kontot ei ole. Ainus, mida loen, on see, milliseid funktsioone kasutatakse, anonüümselt, ning seda saab välja lülitada.
 
     ## Mida rakendus sinu andmetega teeb
 
@@ -190,7 +192,7 @@ privacy:
 
     **Ostud.** Ostu käsitleb täielikult Apple App Store'i kaudu. Mina ei saa makseandmeid ega ostjate isikuandmeid. Curtain Call küsib App Store'ilt ainult, kas sa oled rakenduse omanik, et teada, kas hoiatada.
 
-    **Analüütika ja jälgimine.** Puudub. Curtain Callil ei ole analüütikat, reklaami- ega veateadete teenust ega kontosüsteemi ning see ei koosta sinust profiili. Kui see kunagi muutub, uuendatakse esmalt seda poliitikat ja muudatus kirjeldatakse rakenduse väljalaskemärkmetes.
+    **Anonüümne kasutusstatistika.** Curtain Call loeb, milliseid funktsioone kasutatakse (näiteks et hoiatust lükati edasi, pausi alustati või seadet muudeti), et ma saaksin seda parandada. Iga loendus on lühike silt, näiteks „snoozed, 5 minutes“. See ei hõlma kunagi sinu kalendrit, koosoleku pealkirju, osalejaid, kontosid, midagi, mida kirjutad, sinu e-posti aadressi, asukohta ega sinu ega sinu Maci identifikaatorit. Loendused lähevad teenusesse, mida ma käitan Cloudflare'is; see kasutab sinu IP-aadressi ainult hetkeks, et teha kindlaks sinu riik, ja ei salvesta seda kunagi. Ainult Mac App Store'ist või TestFlightist installitud koopiad saadavad midagi. Selle saab välja lülitada seadetes: Seaded → Üldine → „Jaga anonüümset kasutusstatistikat“. Curtain Callil ei ole reklaame, jälgimist teistes rakendustes ega veebisaitides ega kontosüsteemi ning see ei koosta sinu kohta profiili.
 
     ## Google'i ja Microsofti andmed
 
@@ -202,13 +204,13 @@ privacy:
 
     ## See veebisait
 
-    See veebisait ei sea küpsiseid ega kasuta analüütika ega reklaamide jälgijaid. Lehed ja fondid serveeritakse otse saidilt. Nagu iga veebimajutus, võivad selle majutaja (GitHub Pages) ja DNS-teenuse pakkuja (Cloudflare) oma poliitika alusel hoida tavapäraseid serverilogisid, näiteks IP-aadresse.
+    See veebisait ei sea küpsiseid ja sellel ei ole reklaamijälgijaid. See loendab anonüümselt lehevaatamisi ja klikke nuppudele ja linkidele (ilma küpsisteta, ilma salvestatud identifikaatorita, ilma isikuandmeteta), kasutades sama teenust mis rakendus, ning ei tee midagi, kui sinu brauser saadab Global Privacy Controli signaali. Saad seda ka allpool peatada. Lehed ja fondid serveeritakse saidilt endalt. Nagu iga veebimajutaja, võivad ka selle majutaja (GitHub Pages) ja DNS-pakkuja (Cloudflare) oma poliitikate alusel hoida tavalisi serverilogisid, näiteks IP-aadresse.
 
     **Kontaktvorm.** Kui saadad sõnumi tugilehelt, kasutatakse sinu sisestatud andmeid, lisatud faile ja e-posti aadressi sulle vastamiseks. Rämpsposti eest kaitseb neid Cloudflare Turnstile, need saadetakse e-postiga teenuse Resend kaudu ning neid loeb mu postkast. Tugikirju hoian nii kaua, kui need on kasulikud sulle abi andmiseks ja rakenduse parandamiseks, ning kustutan need soovi korral.
 
     ## Kellega jagan andmeid
 
-    Mitte kellegagi peale ülal nimetatud teenuste, mis käsitlevad seda, mida nende töö nõuab (Apple ostude jaoks; Google ja Microsoft ühendatud kontode jaoks; kontaktvormi teenused sinu saadetud sõnumite jaoks). Ma ei müü su andmeid ega hakka seda kunagi tegema.
+    Mitte keegi peale ülalnimetatud teenuste, mis käsitlevad seda, mida nende enda töö nõuab (Apple ostude jaoks; Google ja Microsoft sinu ühendatud kontode jaoks; kontaktivormi teenused sinu saadetud sõnumite jaoks; Cloudflare anonüümsete kasutusloenduste jaoks). Ma ei müü sinu andmeid ega hakka seda kunagi tegema.
 
     ## Sinu õigused
 

@@ -76,7 +76,7 @@ features:
     - {h: "Houdt zich in tijdens presenteren", p: "Scherm delen? De melding wacht als kleine banner tot je stopt, zodat niemand per verrassing je agenda ziet."}
     - {h: "Eenmalige herinneringen", p: "Voeg via het menu een herinnering toe en die neemt het scherm over, net als een vergadering. Bekijk en verwijder ze in Instellingen."}
     - {h: "Aftelling in de menubalk", p: "De volgende vergadering en de minuten tot die begint, altijd zichtbaar, met de lijst van vandaag en een pauze met één klik."}
-    - {h: "Privé van nature", p: "Geen account, geen servers, geen tracking. Je afspraken worden op je Mac gelezen en verlaten die nooit."}
+    - {h: "Privé van nature", p: "Geen account en geen agendagegevens op een server. Je afspraken worden op je Mac gelezen en verlaten die nooit."}
     - {h: "Pauzeer als je rust wilt", p: "Houd meldingen even tegen vanuit de menubalk en ga daarna verder waar je was gebleven."}
 fair:
   eyebrow: "Een eerlijke prijs"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call doet één simpele taak, en het kost niets om het draaiend te houden, omdat er geen servers zijn. Er is dus geen abonnement, geen advertenties en geen bijbetalingen. Probeer het 14 dagen gratis; in de proefperiode word je nooit gefactureerd. Bevalt het, dan betaal je eenmalig $7.99 en is het van jou."
   points:
     - {h: "Geen abonnement", p: "Software zonder doorlopende kosten hoort je niet elk jaar te laten betalen."}
-    - {h: "Geen advertenties, geen tracking", p: "Nu niet, straks niet. Je agenda verlaat je Mac nooit."}
+    - {h: "Geen advertenties, geen accounts", p: "Nu niet, straks niet. Je agenda verlaat je Mac nooit."}
     - {h: "Alles inbegrepen", p: "Geen afgesloten functies en geen “pro”-variant."}
 pricing:
   title: "Eén prijs, eenmalig betaald"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dagen gratis proberen"
     - "Nooit een abonnement"
-    - "Geen advertenties en geen tracking"
+    - "Geen advertenties en geen accounts"
     - "Alle functies inbegrepen"
     - "Gezinsdeling inbegrepen"
   both: "De prijs in andere valuta’s wordt door de App Store bepaald."
@@ -143,7 +143,7 @@ meta:
   support_title: "Curtain Call ondersteuning"
   support_desc: "Hulp bij Curtain Call, de vergadermelding-app voor Mac. Antwoorden op veelgestelde vragen en een formulier om de ontwikkelaar te bereiken."
   privacy_title: "Privacybeleid · Curtain Call"
-  privacy_desc: "Hoe Curtain Call met je gegevens omgaat. Je agenda wordt op je Mac gelezen en nooit naar ons gestuurd. Geen account, geen tracking."
+  privacy_desc: "Hoe Curtain Call met je gegevens omgaat. Je agenda wordt op je Mac gelezen en nooit naar ons gestuurd. Geen account, geen advertenties."
   og_alt: "De volledigschermmelding van Curtain Call voor de volgende vergadering"
   app_desc: "Een menubalk-app voor Mac die vlak voor de vergaderingen die ertoe doen elk scherm overneemt en met één toetsaanslag aan het gesprek deelneemt."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Privacybeleid"
   updated_label: "Laatst bijgewerkt"
-  updated: "18 december 2026"
+  updated: "19 december 2026"
+  opt_out: "Stop met het tellen van mijn bezoeken aan deze website"
+  opt_in: "Tel mijn bezoeken weer mee"
   body: |
-    Curtain Call is gemaakt door William Warby ("ik", "mij"). Dit beleid geldt voor de Curtain Call-app voor Mac en voor deze website. In het kort: je agenda blijft op je Mac, ik heb geen servers die hem ontvangen, en er is geen account en geen tracking.
+    Curtain Call is gemaakt door William Warby („ik”, „mij”). Dit privacybeleid geldt voor de Curtain Call-app voor Mac en voor deze website. Kort samengevat: je agenda blijft op je Mac, ik heb geen servers die die ontvangen en er is geen account. Het enige wat ik tel, is welke functies worden gebruikt, anoniem, en dat kun je uitzetten.
 
     ## Wat de app met je gegevens doet
 
@@ -190,7 +192,7 @@ privacy:
 
     **Aankopen.** De aankoop wordt volledig door Apple afgehandeld via de App Store. Ik ontvang geen betaalgegevens of persoonlijke gegevens van kopers. Curtain Call vraagt de App Store alleen of je de app bezit, zodat het weet of het moet melden.
 
-    **Analyse en tracking.** Geen. Curtain Call heeft geen analyse-, advertentie- of crashrapportageservice en geen accountsysteem, en het bouwt geen profiel van je op. Mocht dat ooit veranderen, dan wordt dit beleid eerst bijgewerkt en de wijziging beschreven in de releasenotities van de app.
+    **Anonieme gebruiksstatistieken.** Curtain Call telt welke functies worden gebruikt (bijvoorbeeld dat een melding is uitgesteld, een pauze is gestart of een instelling is gewijzigd), zodat ik de app kan verbeteren. Elke telling is een kort label, zoals „uitgesteld, 5 minuten”. Er zit nooit je agenda, een vergadertitel, een deelnemer, een account, iets wat je typt, je e-mailadres, je locatie of een identificatie van jou of je Mac in. De tellingen gaan naar een dienst die ik op Cloudflare draai; die gebruikt je IP-adres alleen op het moment zelf om je land te bepalen en slaat het nooit op. Alleen exemplaren die via de Mac App Store of TestFlight zijn geïnstalleerd, sturen iets. Je kunt dit uitzetten via Instellingen → Algemeen → „Anonieme gebruiksstatistieken delen”. Curtain Call heeft geen advertenties, geen tracking over andere apps of sites en geen accountsysteem, en het bouwt geen profiel van je op.
 
     ## Google- en Microsoft-gegevens
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Deze website
 
-    Deze website plaatst geen cookies en gebruikt geen analyse- of advertentietrackers. De pagina's en lettertypen worden door de site zelf aangeboden. Net als elke webhost kunnen de host (GitHub Pages) en de DNS-provider (Cloudflare) gewone serverlogs bijhouden, zoals IP-adressen, volgens hun eigen beleid.
+    Deze website plaatst geen cookies en heeft geen advertentietrackers. Ze telt anoniem paginaweergaven en klikken op haar knoppen en links (zonder cookies, zonder opgeslagen identificatie en zonder persoonsgegevens), met dezelfde dienst als de app, en doet niets als je browser een Global Privacy Control-signaal stuurt. Je kunt het hieronder ook stoppen. De pagina’s en lettertypen worden vanaf de site zelf geleverd. Zoals elke webhost kunnen de host (GitHub Pages) en de DNS-provider (Cloudflare) gewone serverlogs bijhouden, zoals IP-adressen, volgens hun eigen beleid.
 
     **Contactformulier.** Als je een bericht stuurt via de ondersteuningspagina, worden de gegevens die je invult, eventuele bijlagen en je e-mailadres gebruikt om je te antwoorden. Ze worden tegen spam beschermd door Cloudflare Turnstile, per e-mail verzonden via Resend, en gelezen in mijn mailbox. Ik bewaar supportmails zolang ze nuttig zijn om je te helpen en de app te verbeteren, en ik verwijder ze op verzoek.
 
     ## Met wie ik gegevens deel
 
-    Met niemand, behalve de diensten hierboven die doen wat ze nodig hebben voor hun eigen werk (Apple voor aankopen; Google en Microsoft voor de accounts die je koppelt; de diensten van het contactformulier voor berichten die je stuurt). Ik verkoop je gegevens niet en zal dat nooit doen.
+    Niemand, behalve de hierboven genoemde diensten die verwerken wat zij voor hun eigen taak nodig hebben (Apple voor aankopen; Google en Microsoft voor de accounts die je koppelt; de diensten achter het contactformulier voor berichten die je stuurt; Cloudflare voor de anonieme gebruikstellingen). Ik verkoop je gegevens niet en zal dat nooit doen.
 
     ## Jouw rechten
 

@@ -76,7 +76,7 @@ features:
     - {h: "Heldur aftur af sér meðan þú kynnir", p: "Deilir þú skjánum? Tilkynningin bíður sem lítill borði þar til þú hættir, svo enginn sér dagatalið þitt óvænt."}
     - {h: "Stakar áminningar", p: "Bættu við áminningu úr valmyndinni og hún tekur yfir skjáinn eins og hver annar fundur. Sjáðu þær og eyddu þeim í Stillingum."}
     - {h: "Niðurtalning í valmyndarstikunni", p: "Næsti fundur og mínúturnar í hann, alltaf sýnilegt, með lista dagsins og hléi með einum smelli."}
-    - {h: "Einkamál frá hönnun", p: "Enginn aðgangur, engir netþjónar, engin rakning. Viðburðir þínir eru lesnir á Mac-tölvunni þinni og fara aldrei þaðan."}
+    - {h: "Einkamál frá hönnun", p: "Enginn aðgangur og engin dagatalsgögn á neinum netþjóni. Viðburðirnir þínir eru lesnir í Mac-tölvunni þinni og fara aldrei þaðan."}
     - {h: "Hlé þegar þú þarft ró", p: "Haltu tilkynningum í smá stund úr valmyndarstikunni og haltu svo áfram þar sem frá var horfið."}
 fair:
   eyebrow: "Sanngjarnt verð"
@@ -84,7 +84,7 @@ fair:
   lead: "Curtain Call gerir einn einfaldan hlut og kostar ekkert að halda úti, því það eru engir netþjónar. Engin áskrift, engar auglýsingar og engin sölutilboð. Prófaðu ókeypis í 14 daga, og prufutímabilið rukkar þig aldrei. Ef þér líkar það borgar þú $7.99 einu sinni og það er þitt."
   points:
     - {h: "Engin áskrift", p: "Hugbúnaður án rekstrarkostnaðar á ekki að rukka þig á hverju ári."}
-    - {h: "Engar auglýsingar, engin rakning", p: "Hvorki núna né síðar. Dagatalið þitt fer aldrei af Mac-tölvunni þinni."}
+    - {h: "Engar auglýsingar, engir aðgangar", p: "Hvorki núna né síðar. Dagatalið þitt fer aldrei af Mac-tölvunni þinni."}
     - {h: "Allt innifalið", p: "Engir læstir eiginleikar og enginn \"pro\" flokkur."}
 pricing:
   title: "Eitt verð, greitt einu sinni"
@@ -95,7 +95,7 @@ pricing:
   list:
     - "14 dagar ókeypis"
     - "Engin áskrift, nokkurn tímann"
-    - "Engar auglýsingar og engin rakning"
+    - "Engar auglýsingar og engir aðgangar"
     - "Allir eiginleikar innifaldir"
     - "Fjölskyldudeiling innifalin"
   both: "Verð í öðrum gjaldmiðlum ákveður App Store."
@@ -143,7 +143,7 @@ meta:
   support_title: "Aðstoð við Curtain Call"
   support_desc: "Fáðu hjálp með Curtain Call, Mac-forritið fyrir fundartilkynningar. Svör við algengum spurningum og form til að ná í þróunaraðilann."
   privacy_title: "Persónuverndarstefna · Curtain Call"
-  privacy_desc: "Hvernig Curtain Call meðhöndlar gögnin þín. Dagatalið þitt er lesið á Mac-tölvunni og aldrei sent til okkar. Enginn aðgangur, engin rakning."
+  privacy_desc: "Hvernig Curtain Call meðhöndlar gögnin þín. Dagatalið þitt er lesið í Mac-tölvunni þinni og sent aldrei til okkar. Enginn aðgangur, engar auglýsingar."
   og_alt: "Skjáviðvörun Curtain Call fyrir næsta fund"
   app_desc: "Mac-forrit í valmyndarstikunni sem tekur yfir skjáinn rétt fyrir fundina sem skipta máli og kemur þér í símtalið með einum takka."
 aria:
@@ -174,9 +174,11 @@ support:
 privacy:
   title: "Persónuverndarstefna"
   updated_label: "Síðast uppfært"
-  updated: "18. desember 2026"
+  updated: "19. desember 2026"
+  opt_out: "Hætta að telja heimsóknir mínar á þessa vefsíðu"
+  opt_in: "Telja heimsóknir mínar aftur"
   body: |
-    Curtain Call er búið til af William Warby („ég“). Þessi stefna nær yfir Curtain Call-forritið fyrir Mac og þessa vefsíðu. Stutta útgáfan: dagatalið þitt er áfram á Mac-tölvunni þinni, ég á enga netþjóna sem taka við því, og það er enginn aðgangur og engin rakning.
+    Curtain Call er gert af William Warby („ég“, „mig“). Þessi stefna nær yfir Mac-forritið Curtain Call og þessa vefsíðu. Í stuttu máli: dagatalið þitt er áfram í Mac-tölvunni þinni, ég á enga netþjóna sem taka við því og enginn aðgangur er til. Það eina sem ég tel er hvaða eiginleikar eru notaðir, nafnlaust, og þú getur slökkt á því.
 
     ## Hvað forritið gerir við gögnin þín
 
@@ -190,7 +192,7 @@ privacy:
 
     **Kaup.** Kaupin fara alfarið fram hjá Apple í gegnum App Store. Ég fæ engar greiðsluupplýsingar né persónuupplýsingar um kaupendur. Curtain Call spyr App Store aðeins hvort þú eigir forritið, svo það viti hvort það eigi að tilkynna.
 
-    **Greining og rakning.** Engin. Curtain Call er án greiningar-, auglýsinga- og hrunskýrsluþjónustu og án reikningskerfis, og byggir enga persónusnið af þér. Ef það breytist verður þessi stefna uppfærð fyrst og breytingin lýst í útgáfuskýringum forritsins.
+    **Nafnlausar notkunartölfræðigögn.** Curtain Call telur hvaða eiginleikar eru notaðir (til dæmis að viðvörun var sett á bið, að hlé var hafið eða að stillingu var breytt) til að ég geti bætt forritið. Hver talning er stuttur merkimiði, eins og „á bið, 5 mínútur“. Hún inniheldur aldrei dagatalið þitt, heiti funda, þátttakendur, aðganga, það sem þú skrifar, netfangið þitt, staðsetningu þína eða neitt auðkenni þitt eða Mac-tölvunnar þinnar. Talningarnar fara til þjónustu sem ég rek á Cloudflare, sem notar IP-töluna þína aðeins á því augnabliki til að finna út landið þitt og geymir hana aldrei. Aðeins eintök sem eru sett upp úr Mac App Store eða TestFlight senda nokkuð. Þú getur slökkt á þessu í Stillingar → Almennt → „Deila nafnlausum notkunartölfræði“. Curtain Call hefur engar auglýsingar, enga rakningu milli annarra forrita eða vefsíðna og ekkert aðgangskerfi, og það býr ekki til snið af þér.
 
     ## Gögn frá Google og Microsoft
 
@@ -202,13 +204,13 @@ privacy:
 
     ## Þessi vefsíða
 
-    Þessi vefsíða setur engar vafrakökur og notar hvorki greiningar né auglýsingarakningu. Síðurnar og leturgerðirnar eru þjónaðar frá síðunni sjálfri. Eins og hver annar vefhýsir geta hýsingaraðilinn hennar (GitHub Pages) og DNS-þjónustan (Cloudflare) geymt venjulegar þjónustuskrár, svo sem IP-tölur, samkvæmt eigin stefnum.
+    Þessi vefsíða setur engar vafrakökur og er ekki með auglýsingarakningu. Hún telur flettingar á síðum og smelli á hnappa og tengla nafnlaust (án vafraköku, án geymds auðkennis og án persónuupplýsinga), með sömu þjónustu og forritið notar, og gerir ekkert ef vafrinn þinn sendir Global Privacy Control-merki. Þú getur líka stöðvað þetta hér fyrir neðan. Síðurnar og leturgerðirnar eru birtar frá síðunni sjálfri. Eins og hver annar vefhýsingaraðili geta hýsingaraðilinn (GitHub Pages) og DNS-þjónustan (Cloudflare) geymt venjulegar netþjónsskrár, til dæmis IP-tölur, samkvæmt eigin stefnum.
 
     **Snertieyðublað.** Ef þú sendir skilaboð af stuðningssíðunni eru upplýsingarnar sem þú skrifar, skrárnar sem þú festir og netfangið þitt notuð til að svara þér. Þær eru varðar gegn ruslpósti með Cloudflare Turnstile, sendar með tölvupósti í gegnum Resend, og lesnar í pósthólfinu mínu. Ég geymi stuðningspóst svo lengi sem hann nýtist til að hjálpa þér og bæta forritið, og eyði honum ef þú biður um það.
 
     ## Með hverjum ég deili gögnum
 
-    Engum, nema þjónustunum hér að ofan sem sinna því sem þær þurfa fyrir sitt starf (Apple fyrir kaup; Google og Microsoft fyrir reikningana sem þú tengir; þjónusturnar fyrir snertieyðublaðið fyrir skilaboð sem þú sendir). Ég sel ekki gögnin þín og mun aldrei gera það.
+    Engum, nema þjónustunum hér að ofan sem fara með það sem þær þurfa vegna síns hlutverks (Apple vegna kaupa; Google og Microsoft vegna aðganganna sem þú tengir; þjónustum tengiliðaeyðublaðsins vegna skilaboða sem þú sendir; Cloudflare vegna nafnlausra notkunartalna). Ég sel ekki gögnin þín og mun aldrei gera það.
 
     ## Réttindi þín
 

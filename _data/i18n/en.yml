@@ -174,7 +174,7 @@ support:
 privacy:
   title: Privacy policy
   updated_label: Last updated
-  updated: 19 December 2026
+  updated: 22 December 2026
   opt_out: Stop counting my visits to this website
   opt_in: Count my visits again
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google and Microsoft data
 
-    If you connect a Google account, Curtain Call asks for read-only access to your calendars (the `calendar.readonly` permission) and your email address, to list your events and show which account they came from. Curtain Call's use and transfer of information received from Google APIs to any other app adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements: the data is used only to provide alerts to you on your own Mac, is not transferred to anyone, is not used for advertising, and is not read by people.
+    **What Google data Curtain Call uses.** If you connect a Google account, Curtain Call asks for two read-only permissions: `calendar.calendarlist.readonly` (to see the list of calendars you subscribe to, so you can choose which ones alert you) and `calendar.events.readonly` (to see the events on them: titles, times, locations, guests and your response, and any video-call link), plus your email address to label the account. It cannot create, change or delete anything in your calendar, and it does not ask for your calendar settings or sharing.
+
+    **How Google data is protected.** Everything is processed on your Mac. Requests go straight from your Mac to Google over encrypted HTTPS (TLS), and the data is never sent to me or to any server of mine, because I run none that receive it. Sign-in tokens are stored only in your Mac's Keychain, which is encrypted and tied to your login, and Curtain Call never sees your password. The app runs in the macOS App Sandbox, so other apps cannot read its files. Event details are held in memory while the app runs; the only thing saved on disk is a short record of which alerts were already shown, which holds opaque event identifiers and times, not titles, guests or notes. Disconnecting an account in Settings deletes its tokens and removes its events from the app. No person reads your Google data.
+
+    **How Google data is used.** Only to show your own alerts, countdowns and Join buttons on your own Mac. It is not sold, shared, transferred to anyone, used for advertising or to build profiles, or used to train AI or machine-learning models. Curtain Call's use and transfer of information received from Google APIs to any other app adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements.
 
     If you connect a Microsoft account, Curtain Call asks for read-only access to your calendar and basic profile through Microsoft Graph, with the same limits.
 

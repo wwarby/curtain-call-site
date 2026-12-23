@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Chính sách quyền riêng tư"
   updated_label: "Cập nhật lần cuối"
-  updated: "19 tháng 12 năm 2026"
+  updated: "22 tháng 12 năm 2026"
   opt_out: "Ngừng đếm lượt truy cập của tôi vào trang web này"
   opt_in: "Đếm lại lượt truy cập của tôi"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Dữ liệu của Google và Microsoft
 
-    Nếu bạn kết nối tài khoản Google, Curtain Call sẽ xin quyền chỉ đọc đối với lịch của bạn (quyền `calendar.readonly`) và địa chỉ email của bạn, để liệt kê sự kiện và hiển thị sự kiện đến từ tài khoản nào. Việc Curtain Call sử dụng và chuyển thông tin nhận từ các API của Google sang bất kỳ ứng dụng nào khác tuân theo [Chính sách Dữ liệu người dùng của Dịch vụ API Google](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu Sử dụng hạn chế: dữ liệu chỉ được dùng để gửi thông báo cho bạn trên Mac của bạn, không được chuyển cho bất kỳ ai, không được dùng cho quảng cáo và không có người nào đọc.
+    **Dữ liệu Google mà Curtain Call sử dụng.** Nếu bạn kết nối tài khoản Google, Curtain Call sẽ xin hai quyền chỉ đọc: `calendar.calendarlist.readonly` (để xem danh sách lịch bạn đăng ký, nhờ đó bạn chọn được lịch nào sẽ thông báo cho bạn) và `calendar.events.readonly` (để xem các sự kiện trên những lịch đó: tiêu đề, thời gian, địa điểm, khách mời và phản hồi của bạn, cùng mọi liên kết cuộc gọi video), cộng với địa chỉ email của bạn để gắn nhãn tài khoản. Ứng dụng không thể tạo, thay đổi hay xóa bất cứ thứ gì trong lịch của bạn, và không yêu cầu cài đặt lịch hay quyền chia sẻ của bạn.
+
+    **Dữ liệu Google được bảo vệ như thế nào.** Mọi thứ đều được xử lý trên Mac của bạn. Yêu cầu được gửi thẳng từ Mac của bạn đến Google qua HTTPS được mã hóa (TLS), và dữ liệu không bao giờ được gửi cho tôi hay bất kỳ máy chủ nào của tôi, vì tôi không vận hành máy chủ nào nhận dữ liệu này. Mã đăng nhập chỉ được lưu trong Chuỗi khóa trên Mac của bạn, được mã hóa và gắn với phiên đăng nhập của bạn, và Curtain Call không bao giờ thấy mật khẩu của bạn. Ứng dụng chạy trong App Sandbox của macOS, nên các ứng dụng khác không đọc được tệp của nó. Chi tiết sự kiện chỉ được giữ trong bộ nhớ khi ứng dụng đang chạy; thứ duy nhất được lưu xuống đĩa là một bản ghi ngắn về những thông báo đã hiển thị, chỉ gồm mã định danh sự kiện không có ý nghĩa rõ ràng và thời gian, không có tiêu đề, khách mời hay ghi chú. Ngắt kết nối một tài khoản trong Cài đặt sẽ xóa mã đăng nhập của tài khoản đó và xóa các sự kiện của nó khỏi ứng dụng. Không ai đọc dữ liệu Google của bạn.
+
+    **Dữ liệu Google được dùng như thế nào.** Chỉ để hiển thị thông báo, đếm ngược và nút Tham gia của chính bạn trên Mac của bạn. Dữ liệu không được bán, chia sẻ, chuyển cho bất kỳ ai, dùng cho quảng cáo hay để xây dựng hồ sơ, và không được dùng để huấn luyện mô hình AI hay học máy. Việc Curtain Call sử dụng và chuyển thông tin nhận từ API của Google sang bất kỳ ứng dụng nào khác tuân theo [Chính sách Dữ liệu người dùng của Dịch vụ API Google](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu Sử dụng hạn chế.
 
     Nếu bạn kết nối tài khoản Microsoft, Curtain Call sẽ xin quyền chỉ đọc đối với lịch và hồ sơ cơ bản của bạn thông qua Microsoft Graph, với cùng các giới hạn.
 
@@ -206,7 +210,7 @@ privacy:
 
     Trang web này không đặt cookie và không có trình theo dõi quảng cáo. Trang web đếm lượt xem trang và lượt nhấp vào các nút và liên kết một cách ẩn danh (không cookie, không lưu định danh, không dữ liệu cá nhân), dùng cùng dịch vụ với ứng dụng, và không làm gì nếu trình duyệt của bạn gửi tín hiệu Global Privacy Control. Bạn cũng có thể tắt bên dưới. Các trang và phông chữ được phục vụ từ chính trang web. Như mọi máy chủ lưu trữ web, máy chủ lưu trữ (GitHub Pages) và nhà cung cấp DNS (Cloudflare) có thể giữ nhật ký máy chủ thông thường như địa chỉ IP, theo chính sách của họ.
 
-    **Biểu mẫu liên hệ.** Nếu bạn gửi tin nhắn từ trang hỗ trợ, các thông tin bạn nhập, mọi tệp đính kèm và địa chỉ email của bạn sẽ được dùng để trả lời bạn. Chúng được bảo vệ khỏi thư rác bởi Cloudflare Turnstile, được gửi qua email bằng Resend, và được đọc trong hộp thư của tôi. Tôi giữ email hỗ trợ miễn là chúng còn hữu ích để giúp bạn và cải thiện ứng dụng, và sẽ xóa theo yêu cầu.
+    **Biểu mẫu liên hệ.** Nếu bạn gửi tin nhắn từ trang hỗ trợ, các thông tin bạn nhập, mọi tệp đính kèm và địa chỉ email của bạn sẽ được dùng để trả lời bạn. Chúng được Cloudflare Turnstile bảo vệ khỏi thư rác, được gửi qua email bằng Resend, và được đọc trong hộp thư của tôi. Tôi giữ email hỗ trợ miễn là chúng còn hữu ích để giúp bạn và cải thiện ứng dụng, và sẽ xóa theo yêu cầu.
 
     ## Tôi chia sẻ dữ liệu với ai
 

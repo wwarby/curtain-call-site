@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Privātuma politika"
   updated_label: "Pēdējo reizi atjaunināts"
-  updated: "2026. gada 19. decembrī"
+  updated: "2026. gada 22. decembris"
   opt_out: "Pārtraukt manu apmeklējumu skaitīšanu šajā vietnē"
   opt_in: "Atkal skaitīt manus apmeklējumus"
   body: |
@@ -196,9 +196,13 @@ privacy:
 
     ## Google un Microsoft dati
 
-    Ja savienojat Google kontu, Curtain Call lūdz tikai lasāmu piekļuvi jūsu kalendāriem (atļauja `calendar.readonly`) un jūsu e-pasta adresei, lai nolasītu jūsu pasākumus un parādītu, no kura konta tie nākuši. Curtain Call informācijas izmantošana un nodošana citām lietotnēm, kas saņemta no Google API, atbilst [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), tostarp tā Limited Use prasībām: dati tiek izmantoti tikai, lai sniegtu brīdinājumus jums pašam jūsu Mac datorā, netiek nodoti nevienam, netiek izmantoti reklāmām un netiek lasīti cilvēkiem.
+    **Kādus Google datus izmanto Curtain Call.** Ja savienojat Google kontu, Curtain Call pieprasa divas tikai lasāmas atļaujas: `calendar.calendarlist.readonly` (lai redzētu kalendāru sarakstu, uz kuriem esat abonējis, un varētu izvēlēties, kuri no tiem jūs brīdina) un `calendar.events.readonly` (lai redzētu tajos esošos pasākumus: nosaukumus, laikus, atrašanās vietas, dalībniekus un jūsu atbildi, kā arī video zvana saiti), kā arī jūsu e-pasta adresi, lai iezīmētu kontu. Tas nevar neko izveidot, mainīt vai dzēst jūsu kalendārā, un tas nepieprasa jūsu kalendāra iestatījumus vai koplietošanu.
 
-    Ja savienojat Microsoft kontu, Curtain Call lūdz tikai lasāmu piekļuvi jūsu kalendāram un pamata profilam, izmantojot Microsoft Graph, ar tādiem pašiem ierobežojumiem.
+    **Kā Google dati ir aizsargāti.** Viss tiek apstrādāts jūsu Mac datorā. Pieprasījumi tiek sūtīti tieši no jūsu Mac datora uz Google, izmantojot šifrētu HTTPS (TLS), un dati nekad netiek sūtīti man vai kādam manam serverim, jo es neuzturu nevienu, kas tos saņemtu. Pieteikšanās marķieri tiek glabāti tikai jūsu Mac datora Atslēgu piekariņā, kas ir šifrēts un saistīts ar jūsu pieteikšanos, un Curtain Call nekad neredz jūsu paroli. Lietotne darbojas macOS App Sandbox vidē, tāpēc citas lietotnes nevar lasīt tās failus. Pasākumu informācija tiek turēta atmiņā, kamēr lietotne darbojas; vienīgais, kas tiek saglabāts diskā, ir īss ieraksts par to, kuri brīdinājumi jau ir parādīti, un tajā ir necaurspīdīgi pasākumu identifikatori un laiki, nevis nosaukumi, dalībnieki vai piezīmes. Konta atvienošana iestatījumos dzēš tā marķierus un noņem tā pasākumus no lietotnes. Neviens cilvēks nelasa jūsu Google datus.
+
+    **Kā Google dati tiek izmantoti.** Tikai, lai jūsu Mac datorā rādītu jūsu pašu brīdinājumus, atpakaļskaitīšanas un pogas „Pievienoties“. Tie netiek pārdoti, koplietoti, nodoti kādam, izmantoti reklāmām vai profilu veidošanai, kā arī netiek izmantoti AI vai mašīnmācīšanās modeļu apmācībai. Curtain Call informācijas izmantošana un nodošana citām lietotnēm, kas saņemta no Google API, atbilst [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), tostarp tās Limited Use prasībām.
+
+    Ja savienojat Microsoft kontu, Curtain Call pieprasa tikai lasāmu piekļuvi jūsu kalendāram un pamata profilam, izmantojot Microsoft Graph, ar tādiem pašiem ierobežojumiem.
 
     Piekļuvi jebkurā brīdī varat atsaukt [jūsu Google konta trešo pušu piekļuves lapā](https://myaccount.google.com/permissions) vai jūsu Microsoft konta lietotņu atļaujās, kā arī, noņemot kontu Curtain Call iestatījumos.
 

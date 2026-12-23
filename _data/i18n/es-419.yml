@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Política de privacidad"
   updated_label: "Última actualización"
-  updated: "19 de diciembre de 2026"
+  updated: "22 de diciembre de 2026"
   opt_out: "Dejar de contar mis visitas a este sitio web"
   opt_in: "Volver a contar mis visitas"
   body: |
@@ -182,7 +182,7 @@ privacy:
 
     ## Qué hace la app con tus datos
 
-    **Tu calendario.** Para decidir qué reuniones necesitan un aviso, Curtain Call lee tus eventos (títulos, horarios, ubicaciones, notas, listas de invitados y tu respuesta, y cualquier enlace de video) desde los calendarios de tu Mac, a través del acceso a calendarios de Apple, que primero te pide permiso. Si conectas Google Calendar, Microsoft 365 u Outlook.com, lee el mismo tipo de datos de solo lectura directamente de Google o Microsoft. Todo esto se procesa en tu Mac. Nada se envía a mí ni a nadie más.
+    **Tu calendario.** Para decidir qué reuniones necesitan un aviso, Curtain Call lee tus eventos (títulos, horarios, ubicaciones, notas, listas de invitados, tu respuesta y cualquier enlace de video) desde los calendarios de tu Mac, a través del acceso a calendarios de Apple, que primero te pide permiso. Si conectas Google Calendar, Microsoft 365 u Outlook.com, lee el mismo tipo de datos de solo lectura directamente de Google o Microsoft. Todo esto se procesa en tu Mac. Nada se envía a mí ni a nadie más.
 
     **Tokens de inicio de sesión.** Cuando conectas una cuenta de Google o Microsoft, los tokens de inicio de sesión se guardan en el Llavero de tu Mac. Curtain Call nunca ve tu contraseña. Puedes desconectar una cuenta en Ajustes, y eso borra sus tokens.
 
@@ -196,7 +196,11 @@ privacy:
 
     ## Datos de Google y Microsoft
 
-    Si conectas una cuenta de Google, Curtain Call pide acceso de solo lectura a tus calendarios (el permiso `calendar.readonly`) y a tu dirección de correo, para listar tus eventos y mostrar de qué cuenta provienen. El uso y la transferencia que Curtain Call hace de la información recibida de las API de Google a cualquier otra app cumple con la [Política de datos de usuario de los servicios de API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos sus requisitos de uso limitado: los datos solo se usan para darte avisos en tu propio Mac, no se transfieren a nadie, no se usan para publicidad y no los leen personas.
+    **Qué datos de Google usa Curtain Call.** Si conectas una cuenta de Google, Curtain Call pide dos permisos de solo lectura: `calendar.calendarlist.readonly` (para ver la lista de calendarios a los que estás suscrito, y así elegir cuáles te avisan) y `calendar.events.readonly` (para ver los eventos de esos calendarios: títulos, horarios, ubicaciones, invitados y tu respuesta, y cualquier enlace de videollamada), además de tu dirección de correo para identificar la cuenta. No puede crear, cambiar ni borrar nada en tu calendario, y no pide la configuración ni los permisos para compartir de tu calendario.
+
+    **Cómo se protegen los datos de Google.** Todo se procesa en tu Mac. Las peticiones van directamente de tu Mac a Google por HTTPS cifrado (TLS), y los datos nunca se envían a mí ni a ningún servidor mío, porque no tengo ninguno que los reciba. Los tokens de inicio de sesión se guardan solo en el Llavero de tu Mac, que está cifrado y vinculado a tu sesión, y Curtain Call nunca ve tu contraseña. La app se ejecuta dentro de App Sandbox de macOS, así que otras apps no pueden leer sus archivos. Los detalles de los eventos se mantienen en memoria mientras la app está abierta; lo único que se guarda en disco es un registro breve de las alertas que ya se mostraron, con identificadores opacos de eventos y horas, no títulos, invitados ni notas. Desconectar una cuenta en Ajustes borra sus tokens y elimina sus eventos de la app. Ninguna persona lee tus datos de Google.
+
+    **Cómo se usan los datos de Google.** Solo para mostrarte tus propias alertas, cuentas atrás y botones de unirte, en tu propio Mac. No se venden, no se comparten, no se transfieren a nadie, no se usan para publicidad ni para crear perfiles, y no se usan para entrenar modelos de IA o de aprendizaje automático. El uso y la transferencia que Curtain Call hace de la información recibida de las API de Google hacia cualquier otra app cumplen la [Política de datos de usuario de los servicios de API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos sus requisitos de Uso limitado.
 
     Si conectas una cuenta de Microsoft, Curtain Call pide acceso de solo lectura a tu calendario y a tu perfil básico a través de Microsoft Graph, con los mismos límites.
 

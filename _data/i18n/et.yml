@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Privaatsuspoliitika"
   updated_label: "Viimati uuendatud"
-  updated: "19. detsember 2026"
+  updated: "22. detsember 2026"
   opt_out: "Lõpeta selle veebisaidi külastuste loendamine"
   opt_in: "Hakka mu külastusi uuesti loendama"
   body: |
@@ -190,13 +190,17 @@ privacy:
 
     **Mikrofon.** Et teada, kas oled kõnes, küsib Curtain Call macOS-ilt ainult, kas mõni rakendus kasutab mikrofoni. See ei salvesta, ei võta vastu ega kuula kunagi heli ning ei küsi mikrofoniluba.
 
-    **Ostud.** Ostu käsitleb täielikult Apple App Store'i kaudu. Mina ei saa makseandmeid ega ostjate isikuandmeid. Curtain Call küsib App Store'ilt ainult, kas sa oled rakenduse omanik, et teada, kas hoiatada.
+    **Ostud.** Ostu käsitleb täielikult Apple App Store'i kaudu. Mina ei saa makseandmeid ega ostjate isikuandmeid. Curtain Call küsib App Store'ilt ainult, kas sul on rakendus ostetud, et teada, kas hoiatada.
 
-    **Anonüümne kasutusstatistika.** Curtain Call loeb, milliseid funktsioone kasutatakse (näiteks et hoiatust lükati edasi, pausi alustati või seadet muudeti), et ma saaksin seda parandada. Iga loendus on lühike silt, näiteks „snoozed, 5 minutes“. See ei hõlma kunagi sinu kalendrit, koosoleku pealkirju, osalejaid, kontosid, midagi, mida kirjutad, sinu e-posti aadressi, asukohta ega sinu ega sinu Maci identifikaatorit. Loendused lähevad teenusesse, mida ma käitan Cloudflare'is; see kasutab sinu IP-aadressi ainult hetkeks, et teha kindlaks sinu riik, ja ei salvesta seda kunagi. Ainult Mac App Store'ist või TestFlightist installitud koopiad saadavad midagi. Selle saab välja lülitada seadetes: Seaded → Üldine → „Jaga anonüümset kasutusstatistikat“. Curtain Callil ei ole reklaame, jälgimist teistes rakendustes ega veebisaitides ega kontosüsteemi ning see ei koosta sinu kohta profiili.
+    **Anonüümne kasutusstatistika.** Curtain Call loeb, milliseid funktsioone kasutatakse (näiteks et hoiatust lükati edasi, pausi alustati või seadet muudeti), et ma saaksin seda parandada. Iga loendus on lühike silt, näiteks „snoozed, 5 minutes“. See ei hõlma kunagi sinu kalendrit, koosoleku pealkirju, osalejaid, kontosid, midagi, mida kirjutad, sinu e-posti aadressi, asukohta ega sinu ega sinu Maci identifikaatorit. Loendused lähevad teenusesse, mida ma käitan Cloudflare'is; see kasutab sinu IP-aadressi ainult hetkeks, et teha kindlaks sinu riik, ja ei salvesta seda kunagi. Ainult Mac App Storest või TestFlightist installitud koopiad saadavad midagi. Selle saab välja lülitada seadetes: Seaded → Üldine → „Jaga anonüümset kasutusstatistikat“. Curtain Callil ei ole reklaame, jälgimist teistes rakendustes ega veebisaitides ega kontosüsteemi ning see ei koosta sinu kohta profiili.
 
     ## Google'i ja Microsofti andmed
 
-    Kui ühendad Google'i konto, küsib Curtain Call ainult lugemise luba su kalendritele (`calendar.readonly` luba) ja sinu e-posti aadressi, et loetleda sinu sündmused ning näidata, millisest kontost need pärinevad. Curtain Calli kasutus ja edastamine teabe puhul, mis on saadud Google API-dest, mis tahes teisele rakendusele, vastab [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy) nõuetele, sealhulgas selle piiratud kasutuse nõuetele: andmeid kasutatakse ainult sulle hoiatuste andmiseks sinu enda Macis, neid ei edastata kellelegi, neid ei kasutata reklaamiks ega loe neid inimesed.
+    **Milliseid Google'i andmeid Curtain Call kasutab.** Kui ühendad Google'i konto, küsib Curtain Call kaks ainult lugemiseks mõeldud luba: `calendar.calendarlist.readonly` (et näha kalendrite loendit, mida tellid, ja valida, millised neist sind hoiatavad) ja `calendar.events.readonly` (et näha nende kalendrite sündmusi: pealkirju, aegu, asukohti, külalisi ja sinu vastust ning videokõne linke), lisaks sinu e-posti aadress konto märgistamiseks. See ei saa sinu kalendrisse midagi luua, muuta ega kustutada ning ei küsi sinu kalendri seadeid ega jagamisõigusi.
+
+    **Kuidas Google'i andmeid kaitstakse.** Kõik töödeldakse sinu Macis. Päringud lähevad otse sinu Macist Google'ile krüpteeritud HTTPS-i (TLS) kaudu ning andmeid ei saadeta kunagi mulle ega ühelegi minu serverile, sest ma ei käita ühtegi, mis neid vastu võtaks. Sisselogimise tõendeid hoitakse ainult su Maci Võtmehoidjas, mis on krüpteeritud ja seotud sinu sisselogimisega, ning Curtain Call ei näe kunagi sinu parooli. Rakendus töötab macOS-i App Sandboxis, nii et teised rakendused ei saa selle faile lugeda. Sündmuste üksikasju hoitakse rakenduse töötamise ajal mälus; ketta peale salvestatakse ainult lühike ülevaade juba näidatud hoiatustest, mis sisaldab läbipaistmatuid sündmuste identifikaatoreid ja aegu, mitte pealkirju, külalisi ega märkmeid. Konto lahtiühendamine seadetes kustutab selle tõendid ja eemaldab selle sündmused rakendusest. Ükski inimene ei loe sinu Google'i andmeid.
+
+    **Kuidas Google'i andmeid kasutatakse.** Ainult selleks, et näidata sinu enda hoiatusi, loenduseid ja nuppe „Liitu“ sinu enda Macis. Neid ei müüda, ei jagata, ei edastata kellelegi, ei kasutata reklaamiks ega profiilide koostamiseks ega tehisintellekti ega masinõppe mudelite treenimiseks. Curtain Calli kasutus ja edastamine Google API-dest saadud teabe puhul mis tahes teisele rakendusele vastab [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy) nõuetele, sealhulgas selle piiratud kasutuse nõuetele.
 
     Kui ühendad Microsofti konto, küsib Curtain Call ainult lugemise luba su kalendrile ja põhilisele profiilile Microsoft Graphi kaudu samade piirangutega.
 

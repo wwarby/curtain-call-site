@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Adatvédelmi szabályzat"
   updated_label: "Utoljára frissítve"
-  updated: "2026. december 19."
+  updated: "2026. december 22."
   opt_out: "Ne számolja tovább a látogatásaimat ezen a weboldalon"
   opt_in: "Számolja újra a látogatásaimat"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google- és Microsoft-adatok
 
-    Ha Google-fiókot csatlakoztat, a Curtain Call csak olvasási hozzáférést kér a naptárakhoz (a `calendar.readonly` engedély) és az e-mail-címéhez, hogy listázhassa az eseményeit, és megmutathassa, melyik fiókból származnak. A Google API-kból kapott információk használata és továbbítása a Curtain Call részéről megfelel a [Google API Services felhasználói adatokra vonatkozó irányelveinek](https://developers.google.com/terms/api-services-user-data-policy) is, beleértve a korlátozott felhasználásra vonatkozó követelményeket: az adatokat kizárólag arra használjuk, hogy a saját Macén értesítéseket küldjünk Önnek, nem továbbítjuk senkinek, nem használjuk reklámozásra, és nem engedjük meg, hogy embernek olvassa el.
+    **Milyen Google-adatokat használ a Curtain Call.** Ha Google-fiókot csatlakoztat, a Curtain Call két csak olvasási engedélyt kér: a `calendar.calendarlist.readonly` engedélyt (hogy lássa az Ön által követett naptárak listáját, így kiválaszthatja, melyek értesítsék Önt), és a `calendar.events.readonly` engedélyt (hogy lássa az ezeken lévő eseményeket: címeket, időpontokat, helyszíneket, vendégeket és az Ön válaszát, valamint bármely videóhívás-linket), továbbá az e-mail-címét, hogy a fiókot megjelölhesse. Nem tud semmit létrehozni, módosítani vagy törölni a naptárában, és nem kéri a naptárbeállításait vagy a megosztást.
+
+    **A Google-adatok védelme.** Minden a Macen kerül feldolgozásra. A kérések közvetlenül a Macről mennek a Google-höz, titkosított HTTPS-en (TLS), az adatok pedig soha nem jutnak el hozzám vagy a szervereim egyikéhez, mert nekem nincs olyan, amely fogadná őket. A bejelentkezési jogkivonatok kizárólag a Mac Kulcstartójában tárolódnak, amely titkosított és a bejelentkezéséhez kötött, a Curtain Call pedig soha nem látja a jelszavát. Az alkalmazás a macOS App Sandboxában fut, így más alkalmazások nem olvashatják a fájljait. Az eseményadatok az alkalmazás futása alatt a memóriában vannak; a lemezre egyedül egy rövid nyilvántartás mentődik arról, mely értesítések jelentek már meg, amely átlátszatlan eseményazonosítókat és időpontokat tartalmaz, címeket, vendégeket vagy jegyzeteket nem. Ha a Beállításokban lecsatlakoztat egy fiókot, annak jogkivonatai törlődnek, és az eseményei eltávolítódnak az alkalmazásból. Senki nem olvassa a Google-adatait.
+
+    **A Google-adatok felhasználása.** Kizárólag az Ön saját értesítéseinek, visszaszámlálóinak és csatlakozás-gombjainak megjelenítésére, az Ön saját Macén. Nem adják el, nem osztják meg, senkinek nem továbbítják, nem használják reklámozásra vagy profilalkotásra, és nem használják AI- vagy gépi tanulási modellek betanítására. A Curtain Call által a Google API-kból kapott információk használata és más alkalmazások felé történő továbbítása megfelel a [Google API Services felhasználói adatokra vonatkozó irányelveinek](https://developers.google.com/terms/api-services-user-data-policy) előírásainak, beleértve a korlátozott felhasználásra vonatkozó követelményeket is.
 
     Ha Microsoft-fiókot csatlakoztat, a Curtain Call csak olvasási hozzáférést kér a naptárához és az alapvető profiljához a Microsoft Graph-on keresztül, ugyanezekkel a korlátokkal.
 

@@ -174,11 +174,11 @@ support:
 privacy:
   title: "隐私政策"
   updated_label: "最后更新"
-  updated: "2026年12月19日"
+  updated: "2026年12月22日"
   opt_out: "停止统计我对本网站的访问次数"
   opt_in: "重新统计我对本网站的访问次数"
   body: |
-    Curtain Call 由 William Warby（“我”）制作。本政策涵盖 Curtain Call Mac 应用和本网站。简而言之：你的日历留在你的 Mac 上，我没有接收它的服务器，也没有账户。我只统计哪些功能被使用，而且是匿名的，你可以关闭这项统计。
+    Curtain Call 由 William Warby 制作（“我”）。本政策涵盖 Curtain Call Mac 应用和本网站。简而言之：你的日历留在你的 Mac 上，我没有接收它的服务器，也没有账户。我只统计哪些功能被使用，而且是匿名的，你可以关闭这项统计。
 
     ## 应用如何处理你的数据
 
@@ -196,7 +196,11 @@ privacy:
 
     ## Google 和 Microsoft 数据
 
-    如果你连接 Google 账户，Curtain Call 会请求对你日历的只读访问权限（`calendar.readonly` 权限）以及你的电子邮件地址，用于列出你的活动，并显示它们来自哪个账户。Curtain Call 对从 Google API 获得的信息的使用和向任何其他应用的传输，遵守 [Google API 服务用户数据政策](https://developers.google.com/terms/api-services-user-data-policy)，包括其“有限使用”要求：数据仅用于在你自己的 Mac 上向你提供提醒，不会转移给任何人，不用于广告，也不会由人工阅读。
+    **Curtain Call 使用的 Google 数据。** 如果你连接 Google 账户，Curtain Call 会请求两项只读权限：`calendar.calendarlist.readonly`（查看你订阅的日历列表，以便选择哪些日历提醒你）和 `calendar.events.readonly`（查看这些日历中的活动：标题、时间、地点、参会人和你的回复，以及任何视频通话链接），另外还有你的电子邮件地址，用于标注该账户。它不能在你的日历中创建、更改或删除任何内容，也不会请求你的日历设置或共享权限。
+
+    **Google 数据如何受到保护。** 所有内容都在你的 Mac 上处理。请求从你的 Mac 直接通过加密的 HTTPS（TLS）发送到 Google，数据从不发送给我或我的任何服务器，因为我并不运行任何接收这些数据的服务器。登录令牌仅保存在你 Mac 的钥匙串中，该钥匙串经过加密并与你的登录绑定，Curtain Call 从不会看到你的密码。应用在 macOS 应用沙盒（App Sandbox）中运行，因此其他应用无法读取其文件。活动详情仅在应用运行期间保存在内存中；唯一保存到磁盘的是一份简短记录，列出哪些提醒已经显示过，其中只有不透明的活动标识符和时间，没有标题、参会人或备注。在“设置”中断开账户连接会删除其令牌，并将其活动从应用中移除。没有任何人会阅读你的 Google 数据。
+
+    **Google 数据如何使用。** 仅用于在你自己的 Mac 上显示你自己的提醒、倒计时和“加入”按钮。数据不会被出售、共享、转让给任何人，不用于广告或建立个人档案，也不用于训练 AI 或机器学习模型。Curtain Call 对从 Google API 获得的信息的使用以及向任何其他应用的转移，均遵守 [Google API 服务用户数据政策](https://developers.google.com/terms/api-services-user-data-policy)，包括其“有限使用”要求。
 
     如果你连接 Microsoft 账户，Curtain Call 会通过 Microsoft Graph 请求对你的日历和基本个人资料的只读访问权限，并受同样的限制。
 

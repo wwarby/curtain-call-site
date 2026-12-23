@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Politika privatnosti"
   updated_label: "Poslednji put ažurirano"
-  updated: "19. decembra 2026."
+  updated: "22. decembra 2026."
   opt_out: "Prestani da brojim moje posete ovom sajtu"
   opt_in: "Ponovo broji moje posete"
   body: |
@@ -192,11 +192,15 @@ privacy:
 
     **Kupovine.** Kupovinu u potpunosti obrađuje Apple preko App Store-a. Ja ne primam podatke o plaćanju niti lične podatke kupaca. Curtain Call od App Store-a traži samo da li ga posedujete, da bi znao da li da vas obaveštava.
 
-    **Anonimna statistika korišćenja.** Curtain Call broji koje se funkcije koriste (na primer da je upozorenje odloženo, da je pokrenuta pauza ili da je podešavanje promenjeno), kako bih ga mogao poboljšavati. Svaki broj je kratka oznaka, na primer „odloženo, 5 minuta“. Nikada ne sadrži vaš kalendar, nazive sastanaka, učesnike, naloge, ono što ukucate, vašu e-adresu, lokaciju ni bilo koji identifikator vas ili vašeg Maca. Brojevi se šalju usluzi koju vodim na Cloudflare-u; ona koristi vašu IP adresu samo u trenutku da utvrdi zemlju i nikada je ne čuva. Šalju bilo šta samo primerci instalirani iz Mac App Store-a ili TestFlight-a. Ovo možete isključiti u Podešavanja → Opšte → „Дели анонимну статистику коришћења“. Curtain Call nema oglašavanje, praćenje preko drugih aplikacija ili sajtova, ni sistem naloga i ne pravi vaš profil.
+    **Anonimna statistika korišćenja.** Curtain Call broji koje se funkcije koriste (na primer da je upozorenje odloženo, da je pokrenuta pauza ili da je podešavanje promenjeno), kako bih ga mogao poboljšavati. Svaki broj je kratka oznaka, na primer „odloženo, 5 minuta“. Nikada ne sadrži vaš kalendar, nazive sastanaka, učesnike, naloge, ono što ukucate, vašu e-adresu, lokaciju ni bilo koji identifikator vas ili vašeg Maca. Brojevi se šalju usluzi koju vodim na Cloudflare-u; ona koristi vašu IP adresu samo u trenutku da utvrdi zemlju i nikada je ne čuva. Šalju bilo šta samo primerci instalirani iz Mac App Store-a ili TestFlight-a. Ovo možete isključiti u Podešavanja → Opšte → „Deli anonimnu statistiku korišćenja“. Curtain Call nema oglašavanje, praćenje preko drugih aplikacija ili sajtova, ni sistem naloga i ne pravi vaš profil.
 
     ## Podaci Google-a i Microsoft-a
 
-    Ako povežete Google nalog, Curtain Call traži pristup kalendarima samo za čitanje (dozvola `calendar.readonly`) i vašu imejl adresu, da bi prikazao vaše događaje i pokazao sa kog naloga dolaze. Upotreba i prenos informacija koje Curtain Call dobija preko Google API-ja u bilo koju drugu aplikaciju usklađeni su sa [Pravilima o korisničkim podacima za Google API servise](https://developers.google.com/terms/api-services-user-data-policy), uključujući njegove zahteve ograničene upotrebe: podaci se koriste samo da bi vam pružili upozorenja na vašem Mac-u, ne prenose se nikome, ne koriste se za oglašavanje i ne čitaju ih ljudi.
+    **Koje Google podatke Curtain Call koristi.** Ako povežete Google nalog, Curtain Call traži dve dozvole samo za čitanje: `calendar.calendarlist.readonly` (da vidi spisak kalendara na koje ste pretplaćeni, kako biste mogli da izaberete koji vas obaveštavaju) i `calendar.events.readonly` (da vidi događaje u njima: naslove, vreme, lokacije, goste i vaš odgovor, kao i svaku vezu za video poziv), plus vašu imejl adresu radi oznake naloga. Ne može ništa da kreira, menja ili briše u vašem kalendaru i ne traži podešavanja kalendara ni deljenje.
+
+    **Kako su Google podaci zaštićeni.** Sve se obrađuje na vašem Mac-u. Zahtevi idu direktno sa vašeg Mac-a ka Google-u preko šifrovanog HTTPS-a (TLS), a podaci se nikada ne šalju meni ili nekom mom serveru, jer ni jedan takav ne vodim. Tokeni za prijavu čuvaju se samo u Privezku za ključeve vašeg Mac-a, koji je šifrovan i vezan za vašu prijavu, i Curtain Call nikada ne vidi vašu lozinku. Aplikacija radi u macOS App Sandbox-u, pa druge aplikacije ne mogu da čitaju njene fajlove. Detalji događaja drže se u memoriji dok aplikacija radi; jedino što se čuva na disku jeste kratak zapis o tome koja upozorenja su već prikazana, a on sadrži neprozirne identifikatore događaja i vremena, ne naslove, goste ili beleške. Odvajanje naloga u Podešavanjima briše njegove tokene i uklanja njegove događaje iz aplikacije. Nijedna osoba ne čita vaše Google podatke.
+
+    **Kako se Google podaci koriste.** Samo za prikaz vaših upozorenja, odbrojavanja i dugmadi Pridruži se na vašem Mac-u. Ne prodaju se, ne dele, ne prenose nikome, ne koriste se za oglašavanje ili pravljenje profila i ne koriste se za obuku modela veštačke inteligencije ili mašinskog učenja. Curtain Call-ova upotreba i prenos informacija dobijenih preko Google API-ja u bilo koju drugu aplikaciju usklađeni su sa [Pravilima o korisničkim podacima za Google API servise](https://developers.google.com/terms/api-services-user-data-policy), uključujući njegove zahteve ograničene upotrebe.
 
     Ako povežete Microsoft nalog, Curtain Call traži pristup kalendaru samo za čitanje i osnovnom profilu preko Microsoft Graph-a, uz ista ograničenja.
 

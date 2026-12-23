@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Personvernerklæring"
   updated_label: "Sist oppdatert"
-  updated: "19. desember 2026"
+  updated: "22. desember 2026"
   opt_out: "Slutt å telle besøkene mine på denne nettsiden"
   opt_in: "Tell besøkene mine igjen"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google- og Microsoft-data
 
-    Hvis du kobler til en Google-konto, ber Curtain Call om skrivebeskyttet tilgang til kalenderne dine (tillatelsen `calendar.readonly`) og e-postadressen din, for å hente hendelsene dine og vise hvilken konto de kommer fra. Curtain Calls bruk og overføring av informasjon mottatt fra Google-API-er til andre apper følger [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), inkludert kravene til begrenset bruk: dataene brukes bare for å gi deg varsler på din egen Mac, overføres ikke til noen, brukes ikke til reklame og leses ikke av mennesker.
+    **Hvilke Google-data Curtain Call bruker.** Hvis du kobler til en Google-konto, ber Curtain Call om to skrivebeskyttede tillatelser: `calendar.calendarlist.readonly` (for å se listen over kalendere du abonnerer på, slik at du kan velge hvilke som skal varsle deg) og `calendar.events.readonly` (for å se hendelsene i dem: titler, tidspunkt, steder, gjester og svaret ditt, og eventuelle videomøtelenker), pluss e-postadressen din for å merke kontoen. Den kan ikke opprette, endre eller slette noe i kalenderen din, og den ber ikke om kalenderinnstillingene eller delingen din.
+
+    **Hvordan Google-data beskyttes.** Alt behandles på Mac-en din. Forespørsler går direkte fra Mac-en din til Google over kryptert HTTPS (TLS), og dataene sendes aldri til meg eller til noen av mine servere, fordi jeg ikke driver noen som mottar dem. Innloggingstokener lagres bare i Nøkkelring på Mac-en din, som er kryptert og knyttet til innloggingen din, og Curtain Call ser aldri passordet ditt. Appen kjører i macOS App Sandbox, så andre apper kan ikke lese filene dens. Hendelsesdetaljer holdes i minnet mens appen kjører; det eneste som lagres på disk, er en kort oversikt over hvilke varsler som allerede er vist, og den inneholder uklare hendelsesidentifikatorer og tidspunkter, ikke titler, gjester eller notater. Å koble fra en konto i Innstillinger sletter tokenene og fjerner hendelsene fra appen. Ingen leser Google-dataene dine.
+
+    **Hvordan Google-data brukes.** Bare for å vise dine egne varsler, nedtellinger og Join-knapper på din egen Mac. De selges ikke, deles ikke, overføres ikke til noen, brukes ikke til reklame eller profilbygging, og brukes ikke til å trene AI- eller maskinlæringsmodeller. Curtain Calls bruk og videreformidling av informasjon fra Google-API-er til andre apper følger [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), inkludert kravene til begrenset bruk.
 
     Hvis du kobler til en Microsoft-konto, ber Curtain Call om skrivebeskyttet tilgang til kalenderen din og grunnleggende profilopplysninger via Microsoft Graph, med de samme begrensningene.
 

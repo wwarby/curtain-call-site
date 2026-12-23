@@ -174,11 +174,11 @@ support:
 privacy:
   title: "Dasar privasi"
   updated_label: "Kemas kini terakhir"
-  updated: "19 Disember 2026"
+  updated: "22 Disember 2026"
   opt_out: "Berhenti mengira lawatan saya ke laman web ini"
   opt_in: "Kira semula lawatan saya"
   body: |
-    Curtain Call dibuat oleh William Warby (“saya”). Dasar ini meliputi aplikasi Mac Curtain Call dan laman web ini. Ringkasnya: kalendar anda kekal pada Mac anda, saya tiada pelayan yang menerimanya dan tiada akaun. Satu-satunya perkara yang saya kira ialah ciri mana yang digunakan, secara tanpa nama, dan anda boleh mematikannya.
+    Curtain Call dibuat oleh William Warby („saya“). Dasar ini meliputi aplikasi Mac Curtain Call dan laman web ini. Ringkasnya: kalendar anda kekal pada Mac anda, saya tiada pelayan yang menerimanya dan tiada akaun. Satu-satunya perkara yang saya kira ialah ciri mana yang digunakan, secara tanpa nama, dan anda boleh mematikannya.
 
     ## Apa yang dilakukan apl dengan data anda
 
@@ -196,7 +196,11 @@ privacy:
 
     ## Data Google dan Microsoft
 
-    Jika anda menyambungkan akaun Google, Curtain Call meminta akses baca-sahaja kepada kalendar anda (kebenaran `calendar.readonly`) dan alamat e-mel anda, untuk menyenaraikan acara anda dan menunjukkan akaun mana asalnya. Penggunaan dan pemindahan maklumat yang diterima daripada API Google oleh Curtain Call kepada mana-mana apl lain mematuhi [Dasar Data Pengguna Perkhidmatan API Google](https://developers.google.com/terms/api-services-user-data-policy), termasuk keperluan Penggunaan Terhad: data hanya digunakan untuk memberi amaran kepada anda sahaja pada Mac anda sendiri, tidak dipindahkan kepada sesiapa, tidak digunakan untuk pengiklanan, dan tidak dibaca oleh manusia.
+    **Data Google yang digunakan oleh Curtain Call.** Jika anda menyambungkan akaun Google, Curtain Call meminta dua kebenaran baca-sahaja: `calendar.calendarlist.readonly` (untuk melihat senarai kalendar yang anda langgan, supaya anda boleh memilih yang mana akan memberi amaran kepada anda) dan `calendar.events.readonly` (untuk melihat acara dalamnya: tajuk, masa, lokasi, tetamu dan respons anda, dan sebarang pautan panggilan video), serta alamat e-mel anda untuk melabelkan akaun itu. Ia tidak boleh mencipta, menukar atau memadamkan apa-apa dalam kalendar anda, dan ia tidak meminta tetapan atau perkongsian kalendar anda.
+
+    **Cara data Google dilindungi.** Semuanya diproses pada Mac anda. Permintaan pergi terus daripada Mac anda ke Google melalui HTTPS (TLS) yang disulitkan, dan data itu tidak pernah dihantar kepada saya atau mana-mana pelayan saya, kerana saya tidak menjalankan sebarang pelayan yang menerimanya. Token log masuk hanya disimpan dalam Rantai Kunci Mac anda, yang disulitkan dan dikaitkan dengan log masuk anda, dan Curtain Call tidak pernah melihat kata laluan anda. Apl ini berjalan dalam App Sandbox macOS, jadi apl lain tidak dapat membaca failnya. Butiran acara disimpan dalam memori semasa apl berjalan; satu-satunya perkara yang disimpan pada cakera ialah rekod ringkas tentang amaran yang telah ditunjukkan, dan rekod itu mengandungi pengecam acara yang legap serta masa, bukan tajuk, tetamu atau nota. Memutuskan sambungan akaun dalam Tetapan memadamkan tokennya dan mengeluarkan acaranya daripada apl. Tiada orang membaca data Google anda.
+
+    **Cara data Google digunakan.** Hanya untuk memaparkan amaran, kiraan detik dan butang Join anda sendiri pada Mac anda sendiri. Ia tidak dijual, dikongsi, dipindahkan kepada sesiapa, digunakan untuk pengiklanan atau untuk membina profil, atau digunakan untuk melatih model AI atau pembelajaran mesin. Penggunaan dan pemindahan maklumat yang diterima daripada API Google oleh Curtain Call kepada mana-mana apl lain mematuhi [Dasar Data Pengguna Perkhidmatan API Google](https://developers.google.com/terms/api-services-user-data-policy), termasuk keperluan Penggunaan Terhad.
 
     Jika anda menyambungkan akaun Microsoft, Curtain Call meminta akses baca-sahaja kepada kalendar dan profil asas anda melalui Microsoft Graph, dengan had yang sama.
 

@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Politika zasebnosti"
   updated_label: "Nazadnje posodobljeno"
-  updated: "19. december 2026"
+  updated: "22. december 2026"
   opt_out: "Preneha šteti moje obiske tega spletnega mesta"
   opt_in: "Znova šteti moje obiske"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Podatki Google in Microsoft
 
-    Če povežete račun Google, Curtain Call zahteva dostop samo za branje do vaših koledarjev (dovoljenje `calendar.readonly`) in vašega e-poštnega naslova, da prikaže vaše dogodke in pokaže, iz katerega računa prihajajo. Curtain Call pri uporabi in prenosu informacij, prejetih iz Google API-jev, v katero koli drugo aplikacijo sledi [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), vključno z zahtevami glede omejene uporabe: podatki se uporabljajo samo za zagotavljanje opozoril vam na vašem Macu, ne prenašajo se nikomur, ne uporabljajo se za oglaševanje in jih ljudje ne berejo.
+    **Kateri podatki Google jih uporablja Curtain Call.** Če povežete račun Google, Curtain Call zahteva dve dovoljenji samo za branje: `calendar.calendarlist.readonly` (da vidi seznam koledarjev, na katere ste naročeni, in lahko izberete, katerih opozorila želite) in `calendar.events.readonly` (da vidi dogodke v njih: naslove, čase, lokacije, goste in vaš odgovor ter morebitno povezavo do videoklica), poleg vašega e-poštnega naslova za označevanje računa. Ne more ustvarjati, spreminjati ali brisati ničesar v vašem koledarju in ne zahteva nastavitev koledarja ali deljenja.
+
+    **Kako so podatki Google zaščiteni.** Vse se obdeluje na vašem Macu. Zahteve gredo neposredno z vašega Maca do Googla prek šifriranega HTTPS (TLS), podatki pa nikoli ne gredo meni ali kateremu koli mojemu strežniku, ker nobenega takega ne vodim. Žetoni za prijavo so shranjeni samo v Ključnici vašega Maca, ki je šifrirana in vezana na vašo prijavo, Curtain Call pa nikoli ne vidi vašega gesla. Aplikacija teče v peskovniku macOS (App Sandbox), zato druge aplikacije ne morejo brati njenih datotek. Podrobnosti dogodkov se med delovanjem aplikacije hranijo v pomnilniku; na disk se shrani samo kratek zapis o tem, katera opozorila so bila že prikazana, in ta vsebuje neprozorne identifikatorje dogodkov in čase, ne naslovov, gostov ali opomb. Odklop računa v Nastavitvah izbriše njegove žetone in odstrani njegove dogodke iz aplikacije. Nobena oseba ne bere vaših podatkov Google.
+
+    **Kako se podatki Google uporabljajo.** Samo za prikaz vaših lastnih opozoril, odštevanj in gumbov Pridruži se na vašem Macu. Ne prodajajo se, ne delijo, ne prenašajo nikomur, ne uporabljajo se za oglaševanje ali ustvarjanje profilov in ne za učenje modelov umetne inteligence ali strojnega učenja. Uporaba in prenos informacij, prejetih iz Google API-jev, v katero koli drugo aplikacijo, je v skladu z [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), vključno z zahtevami glede omejene uporabe.
 
     Če povežete račun Microsoft, Curtain Call zahteva dostop samo za branje do vašega koledarja in osnovnega profila prek Microsoft Graph, z enakimi omejitvami.
 

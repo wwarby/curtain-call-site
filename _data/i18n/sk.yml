@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Zásady ochrany súkromia"
   updated_label: "Naposledy aktualizované"
-  updated: "19. decembra 2026"
+  updated: "22. decembra 2026"
   opt_out: "Prestať počítať moje návštevy tejto webovej stránky"
   opt_in: "Počítať moje návštevy znova"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Údaje Google a Microsoft
 
-    Ak pripojíte účet Google, Curtain Call požiada o prístup na čítanie k vašim kalendárom (oprávnenie `calendar.readonly`) a k vašej e-mailovej adrese, aby vypísal vaše udalosti a ukázal, z ktorého účtu pochádzajú. Používanie a prenos informácií získaných z rozhraní Google API do akejkoľvek inej aplikácie sa riadi [zásadami používania údajov používateľov v službách Google API](https://developers.google.com/terms/api-services-user-data-policy), vrátane požiadaviek na obmedzené použitie: údaje sa používajú iba na to, aby vám Curtain Call poskytoval upozornenia na vašom vlastnom Macu, nikomu sa neprenášajú, nepoužívajú sa na reklamu a nečítajú ich ľudia.
+    **Aké údaje Google Curtain Call používa.** Ak pripojíte účet Google, Curtain Call žiada o dve oprávnenia len na čítanie: `calendar.calendarlist.readonly` (aby videl zoznam kalendárov, ktoré odoberáte, a mohli ste si vybrať, ktoré vás majú upozorňovať) a `calendar.events.readonly` (aby videl udalosti v nich: názvy, časy, miesta, hostí a vašu odpoveď a akýkoľvek odkaz na videohovor), a navyše vašu e-mailovú adresu na označenie účtu. Nemôže v kalendári nič vytvárať, meniť ani mazať a nežiada o nastavenia kalendára ani zdieľanie.
+
+    **Ako sú údaje Google chránené.** Všetko sa spracúva na vašom Macu. Požiadavky idú priamo z vášho Macu k Google cez šifrované HTTPS (TLS) a údaje sa nikdy neposielajú mne ani na žiaden môj server, pretože žiadny takýto nepreviadzkujem. Prihlasovacie tokeny sú uložené iba v Kľúčenke na vašom Macu, ktorá je šifrovaná a viazaná na vaše prihlásenie, a Curtain Call nikdy nevidí vaše heslo. Aplikácia beží v sandboxe macOS (App Sandbox), takže iné aplikácie nemôžu čítať jej súbory. Podrobnosti o udalostiach sú počas behu aplikácie v pamäti; jediné, čo sa ukladá na disk, je krátky záznam o tom, ktoré upozornenia už boli zobrazené, a ten obsahuje neprehľadné identifikátory udalostí a časy, nie názvy, hostí ani poznámky. Odpojenie účtu v Nastaveniach vymaže jeho tokeny a odstráni jeho udalosti z aplikácie. Žiadna osoba nečíta vaše údaje Google.
+
+    **Ako sa údaje Google používajú.** Iba na zobrazovanie vašich vlastných upozornení, odpočtov a tlačidiel Pripojiť sa na vašom Macu. Nepredávajú sa, nezdieľajú, neprenášajú nikomu, nepoužívajú sa na reklamu ani na vytváranie profilov a neslúžia na trénovanie modelov umelej inteligencie či strojového učenia. Používanie a prenos informácií získaných z rozhraní Google API Curtain Call do akejkoľvek inej aplikácie sa riadi [zásadami používania údajov používateľov v službách Google API](https://developers.google.com/terms/api-services-user-data-policy), vrátane ich požiadaviek na obmedzené použitie.
 
     Ak pripojíte účet Microsoft, Curtain Call požiada o prístup na čítanie k vášmu kalendáru a základnému profilu cez Microsoft Graph, s rovnakými obmedzeniami.
 

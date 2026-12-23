@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Persónuverndarstefna"
   updated_label: "Síðast uppfært"
-  updated: "19. desember 2026"
+  updated: "22. desember 2026"
   opt_out: "Hætta að telja heimsóknir mínar á þessa vefsíðu"
   opt_in: "Telja heimsóknir mínar aftur"
   body: |
@@ -192,11 +192,15 @@ privacy:
 
     **Kaup.** Kaupin fara alfarið fram hjá Apple í gegnum App Store. Ég fæ engar greiðsluupplýsingar né persónuupplýsingar um kaupendur. Curtain Call spyr App Store aðeins hvort þú eigir forritið, svo það viti hvort það eigi að tilkynna.
 
-    **Nafnlausar notkunartölfræðigögn.** Curtain Call telur hvaða eiginleikar eru notaðir (til dæmis að viðvörun var sett á bið, að hlé var hafið eða að stillingu var breytt) til að ég geti bætt forritið. Hver talning er stuttur merkimiði, eins og „á bið, 5 mínútur“. Hún inniheldur aldrei dagatalið þitt, heiti funda, þátttakendur, aðganga, það sem þú skrifar, netfangið þitt, staðsetningu þína eða neitt auðkenni þitt eða Mac-tölvunnar þinnar. Talningarnar fara til þjónustu sem ég rek á Cloudflare, sem notar IP-töluna þína aðeins á því augnabliki til að finna út landið þitt og geymir hana aldrei. Aðeins eintök sem eru sett upp úr Mac App Store eða TestFlight senda nokkuð. Þú getur slökkt á þessu í Stillingar → Almennt → „Deila nafnlausum notkunartölfræði“. Curtain Call hefur engar auglýsingar, enga rakningu milli annarra forrita eða vefsíðna og ekkert aðgangskerfi, og það býr ekki til snið af þér.
+    **Nafnlaus notkunartölfræði.** Curtain Call telur hvaða eiginleikar eru notaðir (til dæmis að tilkynning var sett á bið, að hlé var hafið eða að stillingu var breytt) til að ég geti bætt forritið. Hver talning er stuttur merkimiði, eins og „á bið, 5 mínútur“. Hún inniheldur aldrei dagatalið þitt, heiti funda, þátttakendur, aðganga, það sem þú skrifar, netfangið þitt, staðsetningu þína eða neitt auðkenni þitt eða Mac-tölvunnar þinnar. Talningarnar fara til þjónustu sem ég rek á Cloudflare, sem notar IP-töluna þína aðeins á því augnabliki til að finna út landið þitt og geymir hana aldrei. Aðeins eintök sem eru sett upp úr Mac App Store eða TestFlight senda nokkuð. Þú getur slökkt á þessu í Stillingar → Almennt → „Deila nafnlausri notkunartölfræði“. Curtain Call hefur engar auglýsingar, enga rakningu milli annarra forrita eða vefsíðna og ekkert aðgangskerfi, og það býr ekki til snið af þér.
 
     ## Gögn frá Google og Microsoft
 
-    Ef þú tengir Google-reikning biður Curtain Call um aðgang til lestrar að dagatölunum þínum (heimildina `calendar.readonly`) og netfangið þitt, til að lista viðburðina þína og sýna hvaða reikningur þeir eru frá. Notkun og flutningur upplýsinga sem Curtain Call fær frá Google API til annarra forrita er í samræmi við [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), þar á meðal takmörkunarkröfur þess: gögnin eru aðeins notuð til að veita þér tilkynningar á þinni eigin Mac-tölvu, eru ekki flutt til neins, eru ekki notuð í auglýsingar og fólk les þau ekki.
+    **Hvaða Google-gögn Curtain Call notar.** Ef þú tengir Google-reikning biður Curtain Call um tvær heimildir sem eingöngu lesa: `calendar.calendarlist.readonly` (til að sjá listann yfir dagatölin sem þú fylgist með, svo þú getir valið hvaða þeirra tilkynna þér) og `calendar.events.readonly` (til að sjá viðburðina í þeim: titla, tíma, staði, gesti og svörin þín, og tengil á myndsímtal), auk netfangsins þíns til að merkja reikninginn. Það getur ekki búið til, breytt né eytt neinu í dagatalinu þínu, og biður hvorki um dagatalsstillingarnar þínar né deilingarstillingar.
+
+    **Hvernig Google-gögnin eru varin.** Allt er unnið á Mac-tölvunni þinni. Beiðnir fara beint frá Mac-tölvunni þinni til Google með dulkóðuðu HTTPS (TLS), og gögnin eru aldrei send til mín né til neins netþjóns frá mér, því ég rek engan sem tekur við þeim. Innskráningarlyklar eru geymdir eingöngu í Lyklakippu Mac-tölvunnar, sem er dulkóðuð og tengd innskráningunni þinni, og Curtain Call sér aldrei lykilorðið þitt. Forritið keyrir í macOS App Sandbox, svo önnur forrit geta ekki lesið skrárnar þess. Upplýsingar um viðburði eru geymdar í minni meðan forritið keyrir; það eina sem er vistað á diski er stutt skrá yfir hvaða tilkynningar hafa þegar birst, sem geymir ógagnsæ auðkenni viðburða og tíma, ekki titla, gesti né minnispunkta. Ef þú aftengir reikning í Stillingum eyðast lyklar hans og viðburðir hans hverfa úr forritinu. Enginn les Google-gögnin þín.
+
+    **Hvernig Google-gögnin eru notuð.** Aðeins til að sýna þér þínar eigin tilkynningar, niðurtalningar og Join-hnappa á þinni eigin Mac-tölvu. Þau eru ekki seld, deild, flutt til neins, notuð í auglýsingar né til að búa til snið, og ekki notuð til að þjálfa gervigreind eða vélanámslíkön. Notkun og flutningur Curtain Call á upplýsingum sem berast frá Google API til annarra forrita er í samræmi við [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), þar á meðal kröfur þess um takmarkaða notkun (Limited Use).
 
     Ef þú tengir Microsoft-reikning biður Curtain Call um aðgang til lestrar að dagatalinu þínu og grunnupplýsingum um prófílinn í gegnum Microsoft Graph, með sömu takmörkunum.
 

@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Kebijakan privasi"
   updated_label: "Terakhir diperbarui"
-  updated: "19 Desember 2026"
+  updated: "22 Desember 2026"
   opt_out: "Berhenti menghitung kunjungan saya ke situs web ini"
   opt_in: "Hitung kembali kunjungan saya"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Data Google dan Microsoft
 
-    Jika Anda menghubungkan akun Google, Curtain Call meminta akses hanya-baca ke kalender Anda (izin `calendar.readonly`) dan alamat email Anda, untuk membaca acara Anda dan menampilkan dari akun mana acara itu berasal. Penggunaan dan pengiriman informasi yang diterima Curtain Call dari Google API ke aplikasi lain mematuhi [Kebijakan Data Pengguna Layanan API Google](https://developers.google.com/terms/api-services-user-data-policy), termasuk persyaratan Penggunaan Terbatas: data hanya digunakan untuk memberi peringatan kepada Anda di Mac Anda sendiri, tidak dikirim kepada siapa pun, tidak digunakan untuk iklan, dan tidak dibaca oleh manusia.
+    **Data Google yang digunakan Curtain Call.** Jika Anda menghubungkan akun Google, Curtain Call meminta dua izin hanya-baca: `calendar.calendarlist.readonly` (untuk melihat daftar kalender yang Anda langgani, sehingga Anda bisa memilih mana yang memberi peringatan) dan `calendar.events.readonly` (untuk melihat acara di dalamnya: judul, waktu, lokasi, tamu dan respons Anda, serta tautan panggilan video apa pun), ditambah alamat email Anda untuk memberi label pada akun. Aplikasi tidak dapat membuat, mengubah, atau menghapus apa pun di kalender Anda, dan tidak meminta pengaturan atau pembagian kalender Anda.
+
+    **Cara data Google dilindungi.** Semuanya diproses di Mac Anda. Permintaan dikirim langsung dari Mac Anda ke Google melalui HTTPS terenkripsi (TLS), dan data tidak pernah dikirim kepada saya atau server milik saya, karena saya tidak menjalankan server yang menerimanya. Token masuk hanya disimpan di Keychain Mac Anda, yang terenkripsi dan terikat pada login Anda, dan Curtain Call tidak pernah melihat kata sandi Anda. Aplikasi berjalan di dalam App Sandbox macOS, sehingga aplikasi lain tidak dapat membaca berkasnya. Rincian acara disimpan di memori selama aplikasi berjalan; satu-satunya yang disimpan di disk adalah catatan singkat tentang peringatan mana yang sudah ditampilkan, yang berisi pengenal acara yang tidak terbaca dan waktu, bukan judul, tamu, atau catatan. Memutuskan akun di Pengaturan akan menghapus tokennya dan menghapus acaranya dari aplikasi. Tidak ada orang yang membaca data Google Anda.
+
+    **Cara data Google digunakan.** Hanya untuk menampilkan peringatan, hitungan mundur, dan tombol Gabung milik Anda sendiri di Mac Anda. Data tidak dijual, dibagikan, dialihkan kepada siapa pun, digunakan untuk iklan atau membangun profil, atau digunakan untuk melatih model AI atau pembelajaran mesin. Penggunaan dan pengalihan informasi yang diterima Curtain Call dari Google API ke aplikasi lain mematuhi [Kebijakan Data Pengguna Layanan API Google](https://developers.google.com/terms/api-services-user-data-policy), termasuk persyaratan Penggunaan Terbatas-nya.
 
     Jika Anda menghubungkan akun Microsoft, Curtain Call meminta akses hanya-baca ke kalender dan profil dasar Anda melalui Microsoft Graph, dengan batasan yang sama.
 

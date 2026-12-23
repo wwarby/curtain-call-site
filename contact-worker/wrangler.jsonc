@@ -2,6 +2,7 @@
   "name": "curtaincall-contact",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
+  "tail_consumers": [{ "service": "usage-analytics" }],
   "routes": [{ "pattern": "curtaincall-api.wwarby.com", "custom_domain": true }],
   "vars": {
     "TO_EMAIL": "curtaincall@wwarby.com",

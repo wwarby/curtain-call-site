@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Privatumo politika"
   updated_label: "Atnaujinta"
-  updated: "2026 m. gruodžio 19 d."
+  updated: "2026 m. gruodžio 22 d."
   opt_out: "Nebeskaičiuoti mano apsilankymų šioje svetainėje"
   opt_in: "Vėl skaičiuoti mano apsilankymus"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google ir Microsoft duomenys
 
-    Jei prijungiate Google paskyrą, Curtain Call prašo tik skaitymo prieigos prie jūsų kalendorių (leidimas `calendar.readonly`) ir jūsų el. pašto adreso, kad išvardytų renginius ir parodytų, iš kurios paskyros jie atkeliavo. Curtain Call naudojimas ir informacijos, gautos iš Google API, perdavimas bet kuriai kitai programai atitinka [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), įskaitant jos Ribotojo naudojimo reikalavimus: duomenys naudojami tik pranešimams jums pateikti jūsų Mac kompiuteryje, neperduodami niekam, nenaudojami reklamai ir nepasiekiami žmonėms.
+    **Kokius Google duomenis naudoja Curtain Call.** Jei prijungiate Google paskyrą, Curtain Call prašo dviejų leidimų tik skaitymui: `calendar.calendarlist.readonly` (kad matytų kalendorių, kuriuos prenumeruojate, sąrašą ir galėtumėte pasirinkti, kurie jums praneša) ir `calendar.events.readonly` (kad matytų juose esančius renginius: pavadinimus, laiką, vietas, dalyvius ir jūsų atsakymą bei vaizdo skambučio nuorodas), be to, jūsų el. pašto adresą paskyrai pažymėti. Ji negali sukurti, pakeisti ar ištrinti nieko jūsų kalendoriuje, ir neprašo jūsų kalendoriaus nustatymų ar bendrinimo.
+
+    **Kaip saugomi Google duomenys.** Viskas apdorojama jūsų Mac kompiuteryje. Užklausos iš jūsų Mac kompiuterio siunčiamos tiesiai į Google šifruotu HTTPS (TLS) ryšiu, o duomenys niekada nesiunčiami nei man, nei bet kuriam mano serveriui, nes aš nevaldau jokio serverio, kuris juos priimtų. Prisijungimo raktai saugomi tik jūsų Mac kompiuterio raktinėje, kuri yra šifruota ir susieta su jūsų prisijungimu, o Curtain Call niekada nemato jūsų slaptažodžio. Programa veikia macOS App Sandbox aplinkoje, todėl kitos programos negali skaityti jos failų. Renginių duomenys programai veikiant laikomi atmintyje; vienintelis dalykas, saugomas diske, – trumpas įrašas apie tai, kurie pranešimai jau rodyti, o jame yra neskaidrūs renginių identifikatoriai ir laikas, o ne pavadinimai, dalyviai ar pastabos. Atjungus paskyrą Nustatymuose, ištrinami jos raktai ir pašalinami jos renginiai iš programos. Jūsų Google duomenų niekas neskaito.
+
+    **Kaip naudojami Google duomenys.** Tik tam, kad jūsų pačių Mac kompiuteryje būtų rodomi jūsų pranešimai, atskaitymai ir prisijungimo mygtukai. Jie neparduodami, nedalijami, niekam neperduodami, nenaudojami reklamai ar profiliams kurti ir nenaudojami dirbtinio intelekto ar mašininio mokymosi modeliams mokyti. Curtain Call naudojimas ir informacijos, gautos iš Google API, perdavimas bet kuriai kitai programai atitinka [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), įskaitant jos Ribotojo naudojimo reikalavimus.
 
     Jei prijungiate Microsoft paskyrą, Curtain Call prašo tik skaitymo prieigos prie jūsų kalendoriaus ir pagrindinės profilio informacijos per Microsoft Graph, su tais pačiais apribojimais.
 

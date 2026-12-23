@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Datenschutzerklärung"
   updated_label: "Zuletzt aktualisiert"
-  updated: "19. Dezember 2026"
+  updated: "22. Dezember 2026"
   opt_out: "Meine Besuche auf dieser Website nicht mehr zählen"
   opt_in: "Meine Besuche wieder zählen"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google- und Microsoft-Daten
 
-    Wenn du ein Google-Konto verbindest, fragt Curtain Call nach lesendem Zugriff auf deine Kalender (die Berechtigung `calendar.readonly`) und auf deine E-Mail-Adresse, um deine Termine aufzulisten und anzuzeigen, aus welchem Konto sie stammen. Die Nutzung und Weitergabe von Informationen, die Curtain Call von Google-APIs erhält, an andere Apps entspricht der [Google-API-Dienste-Richtlinie für Nutzerdaten](https://developers.google.com/terms/api-services-user-data-policy), einschließlich ihrer Anforderungen zur eingeschränkten Nutzung: Die Daten werden nur verwendet, um dir auf deinem eigenen Mac Hinweise zu geben, nicht an Dritte weitergegeben, nicht für Werbung genutzt und nicht von Menschen gelesen.
+    **Welche Google-Daten Curtain Call nutzt.** Wenn du ein Google-Konto verbindest, fragt Curtain Call nach zwei Berechtigungen mit reinem Lesezugriff: `calendar.calendarlist.readonly` (um die Liste der Kalender zu sehen, die du abonniert hast, damit du auswählen kannst, welche dich benachrichtigen) und `calendar.events.readonly` (um die Termine darin zu sehen: Titel, Zeiten, Orte, Gäste und deine Antwort sowie einen etwaigen Videokonferenz-Link), dazu deine E-Mail-Adresse, um das Konto zu kennzeichnen. Es kann in deinem Kalender nichts erstellen, ändern oder löschen, und es fragt weder nach deinen Kalendereinstellungen noch nach deiner Freigabe.
+
+    **Wie Google-Daten geschützt werden.** Alles wird auf deinem Mac verarbeitet. Anfragen gehen direkt von deinem Mac über verschlüsseltes HTTPS (TLS) an Google, und die Daten werden nie an mich oder an einen Server von mir gesendet, weil ich keinen betreibe, der sie empfängt. Anmelde-Token werden nur im Schlüsselbund deines Macs gespeichert, der verschlüsselt und an deine Anmeldung gebunden ist, und Curtain Call sieht dein Passwort nie. Die App läuft in der macOS-App-Sandbox, sodass andere Apps ihre Dateien nicht lesen können. Termindetails werden während der Laufzeit der App im Arbeitsspeicher gehalten; auf der Festplatte wird nur ein kurzer Eintrag darüber gespeichert, welche Hinweise bereits angezeigt wurden. Dieser enthält undurchsichtige Termin-Kennungen und Zeiten, aber keine Titel, Gäste oder Notizen. Wenn du ein Konto in den Einstellungen trennst, werden seine Token gelöscht und seine Termine aus der App entfernt. Niemand liest deine Google-Daten.
+
+    **Wie Google-Daten genutzt werden.** Nur um auf deinem eigenen Mac deine eigenen Hinweise, Countdowns und Beitreten-Schaltflächen anzuzeigen. Sie werden nicht verkauft, geteilt, an Dritte übertragen, für Werbung oder zum Erstellen von Profilen verwendet und nicht zum Trainieren von KI- oder Machine-Learning-Modellen genutzt. Die Nutzung und Weitergabe von Informationen, die Curtain Call von Google-APIs erhält, an andere Apps entspricht der [Google-API-Dienste-Richtlinie für Nutzerdaten](https://developers.google.com/terms/api-services-user-data-policy), einschließlich ihrer Anforderungen zur eingeschränkten Nutzung.
 
     Wenn du ein Microsoft-Konto verbindest, fragt Curtain Call nach lesendem Zugriff auf deinen Kalender und dein grundlegendes Profil über Microsoft Graph, mit denselben Einschränkungen.
 

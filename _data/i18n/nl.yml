@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Privacybeleid"
   updated_label: "Laatst bijgewerkt"
-  updated: "19 december 2026"
+  updated: "22 december 2026"
   opt_out: "Stop met het tellen van mijn bezoeken aan deze website"
   opt_in: "Tel mijn bezoeken weer mee"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google- en Microsoft-gegevens
 
-    Als je een Google-account koppelt, vraagt Curtain Call om alleen-lezen toegang tot je agenda's (de `calendar.readonly`-toestemming) en je e-mailadres, om je afspraken op te halen en te tonen van welk account ze komen. Het gebruik en de doorgifte van informatie die Curtain Call van Google-API's ontvangt, aan andere apps, voldoen aan het [Beleid voor gebruikersgegevens van Google API Services](https://developers.google.com/terms/api-services-user-data-policy), inclusief de Limited Use-vereisten: de gegevens worden alleen gebruikt om jou op je eigen Mac meldingen te geven, worden aan niemand doorgegeven, niet voor advertenties gebruikt en niet door mensen gelezen.
+    **Welke Google-gegevens Curtain Call gebruikt.** Als je een Google-account koppelt, vraagt Curtain Call om twee alleen-lezen toestemmingen: `calendar.calendarlist.readonly` (om de lijst met agenda's te zien waarop je bent geabonneerd, zodat je kunt kiezen welke je melding geven) en `calendar.events.readonly` (om de afspraken erin te zien: titels, tijden, locaties, gasten en je reactie, en eventuele videogesprekslinks), plus je e-mailadres om het account te labelen. Het kan niets in je agenda aanmaken, wijzigen of verwijderen, en het vraagt niet om je agendainstellingen of delen.
+
+    **Hoe Google-gegevens worden beschermd.** Alles wordt op je Mac verwerkt. Verzoeken gaan rechtstreeks van je Mac naar Google via versleutelde HTTPS (TLS), en de gegevens worden nooit naar mij of naar een server van mij gestuurd, omdat ik geen server draai die ze ontvangt. Aanmeldtokens worden alleen opgeslagen in de Sleutelhanger van je Mac, die versleuteld is en aan je login is gekoppeld, en Curtain Call ziet je wachtwoord nooit. De app draait in de macOS App Sandbox, dus andere apps kunnen de bestanden niet lezen. Afspraakgegevens worden in het geheugen bewaard terwijl de app draait; het enige dat op schijf wordt opgeslagen, is een korte registratie van welke meldingen al zijn getoond, met ondoorzichtige afspraak-ID's en tijden, niet titels, gasten of notities. Een account loskoppelen in Instellingen verwijdert de tokens en haalt de afspraken uit de app. Niemand leest je Google-gegevens.
+
+    **Hoe Google-gegevens worden gebruikt.** Alleen om je eigen meldingen, aftellingen en Join-knoppen op je eigen Mac te tonen. Ze worden niet verkocht, gedeeld, aan iemand doorgegeven, gebruikt voor advertenties of om profielen op te bouwen, of gebruikt om AI- of machine-learningmodellen te trainen. Het gebruik en de doorgifte van informatie die Curtain Call van Google-API's ontvangt, aan andere apps, voldoen aan het [Beleid voor gebruikersgegevens van Google API Services](https://developers.google.com/terms/api-services-user-data-policy), inclusief de Limited Use-vereisten.
 
     Als je een Microsoft-account koppelt, vraagt Curtain Call om alleen-lezen toegang tot je agenda en basisprofiel via Microsoft Graph, met dezelfde beperkingen.
 

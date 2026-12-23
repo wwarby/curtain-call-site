@@ -174,7 +174,7 @@ support:
 privacy:
   title: "私隱政策"
   updated_label: "最後更新"
-  updated: "2026年12月19日"
+  updated: "2026年12月22日"
   opt_out: "停止統計我對本網站的瀏覽次數"
   opt_in: "重新統計我對本網站的瀏覽次數"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google 及 Microsoft 資料
 
-    如果你連接 Google 帳戶，Curtain Call 會要求唯讀存取你的行事曆（`calendar.readonly` 權限）及你的電郵地址，以便列出你的活動，並顯示它們來自哪個帳戶。Curtain Call 對從 Google API 取得的資料的使用及轉移，會遵守 [Google API 服務使用者資料政策](https://developers.google.com/terms/api-services-user-data-policy)，包括其有限使用規定：資料只用於在你自己的 Mac 上向你提供提醒，不會轉移給任何人，不會用於廣告，也不會由人工閱讀。
+    **Curtain Call 使用的 Google 資料。** 如果你連接 Google 帳戶，Curtain Call 會要求兩項唯讀權限：`calendar.calendarlist.readonly`（查看你訂閱的行事曆清單，以便你選擇哪些行事曆會提醒你）和 `calendar.events.readonly`（查看這些行事曆中的活動：標題、時間、地點、參加者及你的回覆，以及任何視訊通話連結），另加你的電郵地址以標示該帳戶。它不能在你的行事曆中建立、更改或刪除任何內容，也不會要求你的行事曆設定或分享設定。
+
+    **Google 資料如何受到保護。** 所有資料都在你的 Mac 上處理。請求由你的 Mac 直接經加密的 HTTPS（TLS）傳送至 Google，而資料絕不會傳送給我或我的任何伺服器，因為我沒有營運任何接收此等資料的伺服器。登入權杖只保存在你 Mac 的鑰匙圈中，該處經過加密並與你的登入綁定，而 Curtain Call 永遠不會看到你的密碼。App 在 macOS App Sandbox 中運行，因此其他 App 無法讀取其檔案。活動詳細資料只會在 App 運行時保存在記憶體中；儲存在磁碟上的唯一內容，是一份簡短紀錄，列出哪些提醒已經顯示，其中只包括無法辨識意義的活動識別碼和時間，不包括標題、參加者或備註。在「設定」中斷開帳戶連接，會刪除其權杖，並從 App 中移除其活動。沒有任何人會閱讀你的 Google 資料。
+
+    **Google 資料如何使用。** 只用於在你自己的 Mac 上顯示你自己的提醒、倒數計時及「加入」按鈕。資料不會被出售、分享、轉交予任何人，不會用於廣告或建立個人檔案，亦不會用於訓練 AI 或機器學習模型。Curtain Call 對從 Google API 取得的資訊的使用及轉移至任何其他 App，均遵守 [Google API 服務使用者資料政策](https://developers.google.com/terms/api-services-user-data-policy)，包括其有限使用規定。
 
     如果你連接 Microsoft 帳戶，Curtain Call 會透過 Microsoft Graph 要求唯讀存取你的行事曆及基本個人資料，並受相同的限制。
 

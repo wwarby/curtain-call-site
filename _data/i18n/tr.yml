@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Gizlilik politikası"
   updated_label: "Son güncelleme"
-  updated: "19 Aralık 2026"
+  updated: "22 Aralık 2026"
   opt_out: "Bu web sitesine yaptığım ziyaretleri saymayı durdur"
   opt_in: "Ziyaretlerimi yeniden say"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google ve Microsoft verileri
 
-    Bir Google hesabı bağlarsanız Curtain Call, etkinliklerinizi listelemek ve hangi hesaptan geldiklerini göstermek için takvimlerinize (`calendar.readonly` izni) ve e-posta adresinize salt okunur erişim ister. Curtain Call’un Google API’lerinden aldığı bilgileri başka bir uygulamaya kullanımı ve aktarımı, Sınırlı Kullanım şartları dahil [Google API Hizmetleri Kullanıcı Verileri Politikası](https://developers.google.com/terms/api-services-user-data-policy) ile uyumludur: veriler yalnızca size kendi Mac’inizde uyarı sağlamak için kullanılır, kimseye aktarılmaz, reklam için kullanılmaz ve insanlar tarafından okunmaz.
+    **Curtain Call’un kullandığı Google verileri.** Bir Google hesabı bağlarsanız Curtain Call iki salt okunur izin ister: `calendar.calendarlist.readonly` (hangilerinin size uyarı vereceğini seçebilmeniz için abone olduğunuz takvimlerin listesini görmek) ve `calendar.events.readonly` (bu takvimlerdeki etkinlikleri görmek: başlıklar, saatler, konumlar, konuklar ve yanıtınız ile varsa video görüşme bağlantısı), ayrıca hesabı etiketlemek için e-posta adresiniz. Takviminizde hiçbir şey oluşturamaz, değiştiremez ya da silemez; takvim ayarlarınızı ya da paylaşımlarınızı da istemez.
+
+    **Google verilerinin korunması.** Her şey Mac’inizde işlenir. İstekler Mac’inizden doğrudan, şifrelenmiş HTTPS (TLS) üzerinden Google’a gider. Veriler asla bana ya da sunucularıma gönderilmez, çünkü bunları alacak bir sunucu işletmiyorum. Oturum açma belirteçleri yalnızca Mac’inizin Anahtarlık’ında saklanır; bu, şifrelenmiş ve oturum açmanıza bağlıdır. Curtain Call parolanızı asla görmez. Uygulama macOS App Sandbox içinde çalışır, bu yüzden diğer uygulamalar dosyalarını okuyamaz. Etkinlik ayrıntıları, uygulama çalışırken yalnızca bellekte tutulur. Diske kaydedilen tek şey, hangi uyarıların zaten gösterildiğine dair kısa bir kayıttır; bu kayıt yalnızca anlamsız etkinlik tanımlayıcılarını ve saatleri içerir, başlıkları, konukları ya da notları değil. Ayarlar’da bir hesabın bağlantısını kesmek belirteçlerini siler ve etkinliklerini uygulamadan kaldırır. Google verilerinizi hiçbir kişi okumaz.
+
+    **Google verilerinin kullanımı.** Yalnızca kendi Mac’inizde kendi uyarılarınızı, geri sayımlarınızı ve Katıl düğmelerinizi göstermek için kullanılır. Satılmaz, paylaşılmaz, kimseye aktarılmaz, reklam ya da profil oluşturmak için kullanılmaz, yapay zekâ ya da makine öğrenimi modellerini eğitmek için de kullanılmaz. Curtain Call’un Google API’lerinden aldığı bilgileri başka bir uygulamaya kullanması ve aktarması, Sınırlı Kullanım şartları dahil [Google API Hizmetleri Kullanıcı Verileri Politikası](https://developers.google.com/terms/api-services-user-data-policy) ile uyumludur.
 
     Bir Microsoft hesabı bağlarsanız Curtain Call, Microsoft Graph üzerinden takviminize ve temel profilinize aynı sınırlarla salt okunur erişim ister.
 

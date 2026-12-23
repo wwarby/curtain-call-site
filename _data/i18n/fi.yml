@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Tietosuojakäytäntö"
   updated_label: "Viimeksi päivitetty"
-  updated: "19. joulukuuta 2026"
+  updated: "22. joulukuuta 2026"
   opt_out: "Lopeta vierailujeni laskeminen tällä sivustolla"
   opt_in: "Laske vierailuni taas"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Google- ja Microsoft-tiedot
 
-    Jos yhdistät Google-tilin, Curtain Call pyytää vain luku -oikeutta kalentereihisi (`calendar.readonly`-oikeus) ja sähköpostiosoitteeseesi, jotta se voi luetella tapahtumasi ja näyttää, mistä tilistä ne tulevat. Curtain Callin Google API:sta saamien tietojen käyttö ja siirto muihin sovelluksiin noudattaa [Google API Services User Data Policy -käytäntöä](https://developers.google.com/terms/api-services-user-data-policy), mukaan lukien sen Limited Use -vaatimukset: tietoja käytetään vain hälytysten antamiseen sinulle omalla Macilla, niitä ei siirretä kenellekään, niitä ei käytetä mainontaan eikä ihmiset lue niitä.
+    **Mitä Google-tietoja Curtain Call käyttää.** Jos yhdistät Google-tilin, Curtain Call pyytää kaksi vain luku -oikeutta: `calendar.calendarlist.readonly` (nähdäkseen luettelon tilaamistasi kalentereista, jotta voit valita, mitkä niistä hälyttävät sinua) ja `calendar.events.readonly` (nähdäkseen näiden kalenterien tapahtumat: otsikot, ajat, sijainnit, vieraat ja vastauksesi sekä videopuhelulinkit), ja lisäksi sähköpostiosoitteesi tilin tunnistamiseksi. Se ei voi luoda, muuttaa eikä poistaa mitään kalenterissasi, eikä se pyydä kalenterisi asetuksia tai jakamisoikeuksia.
+
+    **Miten Google-tietoja suojataan.** Kaikki käsitellään Macilla. Pyynnöt menevät suoraan Macilta Googlelle salatun HTTPS-yhteyden (TLS) kautta, eikä tietoja lähetetä koskaan minulle tai kenellekään minun palvelimelleni, koska en ylläpidä yhtäkään palvelinta, joka niitä vastaanottaisi. Kirjautumistunnukset tallennetaan vain Macin Avainnippuun, joka on salattu ja sidottu kirjautumiseesi, eikä Curtain Call näe koskaan salasanaasi. Sovellus toimii macOS:n App Sandboxissa, joten muut sovellukset eivät voi lukea sen tiedostoja. Tapahtumien tiedot pidetään muistissa sovelluksen ollessa käynnissä; levylle tallennetaan vain lyhyt luettelo jo näytetyistä hälytyksistä, joka sisältää vain läpinäkymättömiä tapahtumatunnisteita ja aikoja, ei otsikoita, vieraita tai muistiinpanoja. Tilin irrottaminen Asetuksissa poistaa sen tunnukset ja poistaa sen tapahtumat sovelluksesta. Kukaan ihminen ei lue Google-tietojasi.
+
+    **Miten Google-tietoja käytetään.** Vain näyttämään omat hälytyksesi, laskurisi ja Liity-painikkeet omalla Macilla. Niitä ei myydä, jaeta, siirretä kenellekään, käytetä mainontaan tai profiilien rakentamiseen, eikä niitä käytetä tekoälyn tai koneoppimismallien kouluttamiseen. Curtain Callin tekemä Google API:sta saatujen tietojen käyttö ja siirto mihin tahansa muuhun sovellukseen noudattaa [Google API Services User Data Policy -käytäntöä](https://developers.google.com/terms/api-services-user-data-policy), mukaan lukien sen Limited Use -vaatimukset.
 
     Jos yhdistät Microsoft-tilin, Curtain Call pyytää vain luku -oikeutta kalenteriisi ja perusprofiiliisi Microsoft Graphin kautta samoin rajoituksin.
 

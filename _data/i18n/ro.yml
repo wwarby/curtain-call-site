@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Politica de confidențialitate"
   updated_label: "Ultima actualizare"
-  updated: "19 decembrie 2026"
+  updated: "22 decembrie 2026"
   opt_out: "Nu mai număra vizitele mele pe acest site"
   opt_in: "Numără din nou vizitele mele"
   body: |
@@ -196,7 +196,11 @@ privacy:
 
     ## Datele Google și Microsoft
 
-    Dacă conectezi un cont Google, Curtain Call cere acces doar în citire la calendarele tale (permisiunea `calendar.readonly`) și la adresa ta de e-mail, pentru a lista evenimentele și a arăta din ce cont provin. Modul în care Curtain Call folosește și transferă informațiile primite de la API-urile Google către orice altă aplicație respectă [Politica privind datele utilizatorilor pentru serviciile API Google](https://developers.google.com/terms/api-services-user-data-policy), inclusiv cerințele sale privind utilizarea limitată: datele sunt folosite doar ca să îți ofere alerte pe propriul Mac, nu sunt transferate nimănui, nu sunt folosite pentru publicitate și nu sunt citite de oameni.
+    **Ce date Google folosește Curtain Call.** Dacă conectezi un cont Google, Curtain Call cere două permisiuni doar în citire: `calendar.calendarlist.readonly` (ca să vadă lista calendarelor la care ești abonat, ca să poți alege care te alertează) și `calendar.events.readonly` (ca să vadă evenimentele din ele: titluri, ore, locații, invitați și răspunsul tău, precum și orice link de videoapel), plus adresa ta de e-mail, pentru a eticheta contul. Nu poate crea, modifica sau șterge nimic din calendarul tău și nu cere setările sau partajarea calendarului tău.
+
+    **Cum sunt protejate datele Google.** Totul este procesat pe Mac-ul tău. Cererile merg direct de pe Mac-ul tău la Google, prin HTTPS criptat (TLS), iar datele nu ajung niciodată la mine sau la vreun server al meu, pentru că nu administrez niciunul care să le primească. Jetoanele de autentificare sunt stocate doar în Breloc pe Mac-ul tău, care este criptat și legat de sesiunea ta, iar Curtain Call nu îți vede niciodată parola. Aplicația rulează în App Sandbox-ul macOS, deci alte aplicații nu pot citi fișierele ei. Detaliile evenimentelor sunt ținute în memorie cât timp rulează aplicația; singurul lucru salvat pe disc este o scurtă evidență a alertelor deja afișate, care conține identificatori opaci ai evenimentelor și ore, nu titluri, invitați sau notițe. Deconectarea unui cont din Setări șterge jetoanele lui și scoate evenimentele lui din aplicație. Nicio persoană nu citește datele tale Google.
+
+    **Cum sunt folosite datele Google.** Doar pentru a-ți afișa propriile alerte, numărători inverse și butoane Alătură-te pe propriul Mac. Nu sunt vândute, partajate, transferate cuiva, folosite pentru publicitate sau pentru crearea de profiluri ori pentru antrenarea modelelor de inteligență artificială sau de învățare automată. Modul în care Curtain Call folosește și transferă informațiile primite de la API-urile Google către orice altă aplicație respectă [Politica privind datele utilizatorilor pentru serviciile API Google](https://developers.google.com/terms/api-services-user-data-policy), inclusiv cerințele sale privind utilizarea limitată.
 
     Dacă conectezi un cont Microsoft, Curtain Call cere acces doar în citire la calendarul tău și la profilul de bază, prin Microsoft Graph, cu aceleași limite.
 

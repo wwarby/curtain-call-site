@@ -174,7 +174,7 @@ support:
 privacy:
   title: "Privaatheidsbeleid"
   updated_label: "Laas opgedateer"
-  updated: "19 Desember 2026"
+  updated: "22 Desember 2026"
   opt_out: "Hou op om my besoeke aan hierdie webwerf te tel"
   opt_in: "Tel my besoeke weer"
   body: |
@@ -188,15 +188,19 @@ privacy:
 
     **Instellings en waarskuwingsgeskiedenis.** Jou keuses, reëls en 'n rekord van onlangse waarskuwings word as gewone lêers in die program se vouer op jou Mac gestoor. Hulle verlaat nooit jou Mac nie, en as jy die program se data uitvee, verdwyn hulle.
 
-    **Mikrofoon.** Om te weet wanneer jy op 'n oproep is, vra Curtain Call macOS net of enige program 'n mikrofoon gebruik. Dit neem nooit oudio op, ontvang of luister daarna nie, en dit vra nie om mikrofoontoestemming nie.
+    **Mikrofoon.** Om te weet wanneer jy op 'n oproep is, vra Curtain Call net macOS of enige program 'n mikrofoon gebruik. Dit neem nooit oudio op, ontvang of luister daarna nie, en dit vra nie om mikrofoontoestemming nie.
 
     **Aankope.** Die aankoop word heeltemal deur Apple deur die App Store hanteer. Ek ontvang geen betaalbesonderhede of persoonlike inligting oor kopers nie. Curtain Call vra die App Store net of jy dit besit, sodat dit weet of dit moet waarsku.
 
-    **Anonieme gebruiksstatistieke.** Curtain Call tel watter kenmerke gebruik word (byvoorbeeld dat ’n waarskuwing uitgestel is, ’n pouse begin is of ’n instelling verander is) sodat ek dit kan verbeter. Elke telling is ’n kort etiket soos “snoozed, 5 minutes”. Dit sluit nooit jou kalender, vergadertitels, deelnemers, rekeninge, enigiets wat jy tik, jou e-posadres, jou ligging of enige identifiseerder van jou of jou Mac in nie. Die tellings gaan na ’n diens wat ek op Cloudflare bedryf; dit gebruik jou IP-adres net op die oomblik om jou land te bepaal en stoor dit nooit. Slegs kopieë wat vanaf die Mac App Store of TestFlight geïnstalleer is, stuur enigiets. Jy kan dit afskakel onder Instellings → Algemeen → “Deel anonieme gebruiksstatistieke”. Curtain Call het geen advertensies, opsporing oor ander apps of webwerwe nie, en geen rekeningstelsel nie, en dit bou nie ’n profiel van jou nie.
+    **Anonieme gebruiksstatistieke.** Curtain Call tel watter kenmerke gebruik word (byvoorbeeld dat 'n waarskuwing uitgestel is, 'n pouse begin is of 'n instelling verander is) sodat ek dit kan verbeter. Elke telling is 'n kort etiket soos “snoozed, 5 minutes”. Dit sluit nooit jou kalender, vergadertitels, deelnemers, rekeninge, enigiets wat jy tik, jou e-posadres, jou ligging of enige identifiseerder van jou of jou Mac in nie. Die tellings gaan na 'n diens wat ek op Cloudflare bedryf; dit gebruik jou IP-adres net op die oomblik om jou land te bepaal en stoor dit nooit. Slegs kopieë wat vanaf die Mac App Store of TestFlight geïnstalleer is, stuur enigiets. Jy kan dit afskakel onder Instellings → Algemeen → “Deel anonieme gebruiksstatistieke”. Curtain Call het geen advertensies, opsporing oor ander apps of webwerwe nie, en geen rekeningstelsel nie, en dit bou nie 'n profiel van jou nie.
 
     ## Google- en Microsoft-data
 
-    As jy 'n Google-rekening koppel, vra Curtain Call vir alleenlestoegang tot jou kalenders (die `calendar.readonly`-toestemming) en jou e-posadres, om jou gebeurtenisse te lys en te wys watter rekening hulle van kom. Curtain Call se gebruik en oordrag van inligting wat van Google-API's ontvang is na enige ander program, voldoen aan die [Google API Services-beleid vir gebruikersdata](https://developers.google.com/terms/api-services-user-data-policy), insluitend die Beperkte Gebruik-vereistes: die data word net gebruik om waarskuwings aan jou op jou eie Mac te gee, word aan niemand oorgedra nie, word nie vir advertensies gebruik nie, en word nie deur mense gelees nie.
+    **Watter Google-data Curtain Call gebruik.** As jy 'n Google-rekening koppel, vra Curtain Call vir twee alleenlees-toestemmings: `calendar.calendarlist.readonly` (om die lys kalenders te sien waarop jy inteken, sodat jy kan kies watter een jou waarsku) en `calendar.events.readonly` (om die gebeurtenisse daarop te sien: titels, tye, liggings, gaste en jou antwoord, en enige videoskakel), plus jou e-posadres om die rekening te merk. Dit kan niks in jou kalender skep, verander of uitvee nie, en dit vra nie vir jou kalenderinstellings of -deling nie.
+
+    **Hoe Google-data beskerm word.** Alles word op jou Mac verwerk. Versoeke gaan direk van jou Mac na Google oor geënkripteerde HTTPS (TLS), en die data word nooit aan my of aan enige bediener van my gestuur nie, omdat ek geen bedieners laat loop wat dit ontvang nie. Aanmeldtokens word slegs in jou Mac se Sleutelhanger gestoor, wat geënkripteer en aan jou aanmelding gekoppel is, en Curtain Call sien nooit jou wagwoord nie. Die program loop in die macOS App Sandbox, sodat ander programme nie sy lêers kan lees nie. Gebeurtenisbesonderhede word in geheue gehou terwyl die program loop; die enigste ding wat op skyf gestoor word, is 'n kort rekord van watter waarskuwings reeds gewys is, wat ondeursigtige gebeurtenisidentifiseerders en tye bevat, nie titels, gaste of notas nie. As jy 'n rekening in Instellings ontkoppel, vee dit sy tokens uit en verwyder dit sy gebeurtenisse uit die program. Geen mens lees jou Google-data nie.
+
+    **Hoe Google-data gebruik word.** Net om jou eie waarskuwings, aftellings en Join-knoppies op jou eie Mac te wys. Dit word nie verkoop, gedeel, aan iemand oorgedra, vir advertensies gebruik of om profiele te bou nie, en ook nie gebruik om KI- of masjienleermodelle op te lei nie. Curtain Call se gebruik en oordrag van inligting wat van Google-API's ontvang is na enige ander program, voldoen aan die [Google API Services-beleid vir gebruikersdata](https://developers.google.com/terms/api-services-user-data-policy), insluitend die Beperkte Gebruik-vereistes.
 
     As jy 'n Microsoft-rekening koppel, vra Curtain Call vir alleenlestoegang tot jou kalender en basiese profiel deur Microsoft Graph, met dieselfde beperkings.
 
@@ -204,7 +208,7 @@ privacy:
 
     ## Hierdie webwerf
 
-    Hierdie webwerf stel geen koekies nie en het geen advertensie-opsporers nie. Dit tel anoniem bladsybesoeke en klikke op sy knoppe en skakels (geen koekies, geen gestoorde identifiseerder, geen persoonlike data nie), deur dieselfde diens as die app, en dit doen niks as jou blaaier ’n Global Privacy Control-sein stuur nie. Jy kan dit ook hieronder stop. Die bladsye en fonts word vanaf die webwerf self bedien. Soos enige webgasheer kan sy gasheer (GitHub Pages) en DNS-verskaffer (Cloudflare) gewone bedienerlêers soos IP-adresse hou, onder hul eie beleide.
+    Hierdie webwerf stel geen koekies nie en het geen advertensie-opsporers nie. Dit tel anoniem bladsybesoeke en klikke op sy knoppe en skakels (geen koekies, geen gestoorde identifiseerder, geen persoonlike data nie), deur dieselfde diens as die app, en dit doen niks as jou blaaier 'n Global Privacy Control-sein stuur nie. Jy kan dit ook hieronder stop. Die bladsye en fonts word vanaf die webwerf self bedien. Soos enige webgasheer kan sy gasheer (GitHub Pages) en DNS-verskaffer (Cloudflare) gewone bedienerlêers soos IP-adresse hou, onder hul eie beleide.
 
     **Kontakvorm.** As jy 'n boodskap van die ondersteuningsbladsy stuur, word die besonderhede wat jy tik, enige lêers wat jy aanheg, en jou e-posadres gebruik om jou te antwoord. Dit word teen strooipos beskerm deur Cloudflare Turnstile, per e-pos afgelewer met Resend, en in my posbus gelees. Ek hou ondersteuningse-posse solank hulle nuttig is om jou te help en die program te verbeter, en vee hulle op versoek uit.
 

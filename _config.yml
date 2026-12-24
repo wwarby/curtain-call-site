@@ -2,6 +2,6 @@ title: Curtain Call
 url: https://curtaincall.wwarby.com
 lang: en
 permalink: pretty
-exclude: [scripts, contact-worker, README.md, Gemfile, Gemfile.lock, node_modules, vendor]
+exclude: [scripts, contact-worker, README.md, Gemfile, Gemfile.lock, node_modules, vendor, tests, package.json, package-lock.json, playwright.config.mjs, playwright.live.config.mjs, test-results, playwright-report]
 plugins: []
 sass: {style: compressed}

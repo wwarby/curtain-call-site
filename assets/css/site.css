@@ -78,7 +78,7 @@ a.btn-primary:hover{color:#fff;filter:brightness(1.08)}
 .ic{width:1em;height:1em;fill:currentColor;flex:none;vertical-align:-.12em}
 .ic.blue{color:#0a84ff}
 .mac-btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;white-space:nowrap;background:rgba(255,255,255,.14);color:#f2f2f7;border-radius:.45em;padding:.5em 1.05em;font-weight:500;box-shadow:inset 0 .5px 0 rgba(255,255,255,.18),0 .5px 1px rgba(0,0,0,.4)}
-.mac-btn.prominent{background:#0a84ff;color:#fff}
+.mac-btn.prominent{background:#0a6cff;color:#fff}
 
 /* takeover mock: 1 pt = --pt */
 .screen{--pt:calc(100cqw/620);container-type:inline-size;position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#12122a;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.12);font-family:var(--sans)}
@@ -101,7 +101,7 @@ a.btn-primary:hover{color:#fff;filter:brightness(1.08)}
 .tk-when{font-size:calc(22*var(--pt));color:rgba(235,235,245,.62)}
 .tk-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:calc(14*var(--pt))}
 .tk .mac-btn{font-size:calc(22*var(--pt));font-weight:500;padding:0 calc(22*var(--pt));height:calc(50*var(--pt));border-radius:calc(12*var(--pt));background:rgba(255,255,255,.14);box-shadow:none;border:1px solid rgba(255,255,255,.15)}
-.tk .mac-btn.prominent{background:#0a84ff;border-color:rgba(255,255,255,.15)}
+.tk .mac-btn.prominent{background:#0a6cff;border-color:rgba(255,255,255,.15)}
 .tk .mac-btn.big{min-width:calc(200*var(--pt))}
 .tk-hint{font-size:calc(20*var(--pt));color:rgba(235,235,245,.62)}
 .tk-link{font-size:calc(20*var(--pt));color:#4da3ff}
@@ -207,7 +207,7 @@ code{background:rgba(255,255,255,.1);padding:.1em .4em;border-radius:5px;font-si
 .site-footer{border-top:1px solid var(--line);padding:3rem 0 3.5rem;background:#090716}
 .foot-top{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center;margin-bottom:1.5rem}
 .foot-top nav{display:flex;flex-wrap:wrap;gap:1.4rem}
-.foot-top nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+.foot-top nav a{color:var(--ink);text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
 .site-footer .fine{max-width:60em;margin-bottom:.6rem}
 
 @media(prefers-reduced-motion:reduce){

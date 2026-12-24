@@ -1,0 +1,21 @@
+{
+  "name": "curtain-call-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "LANG=C.UTF-8 LC_ALL=C.UTF-8 JEKYLL_NO_BUNDLER_REQUIRE=true JEKYLL_ENV=production jekyll build",
+    "test": "npm run build && npm run test:static && npm run test:worker && npm run test:e2e",
+    "test:static": "node --test tests/static/*.test.mjs",
+    "test:worker": "node --test contact-worker/test.mjs",
+    "test:e2e": "playwright test --project=chromium --project=mobile-chrome",
+    "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit --project=mobile-chrome --project=mobile-safari --project=tablet-safari",
+    "test:live": "playwright test --config=playwright.live.config.mjs",
+    "privacy:update": "UPDATE_PRIVACY_GUARD=1 node --test tests/static/privacy-guard.test.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "1.63.0",
+    "node-html-parser": "^9.0.23",
+    "yaml": "^2.9.1"
+  }
+}

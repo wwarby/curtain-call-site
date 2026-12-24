@@ -9,6 +9,6 @@ layout: null
 {%- capture u %}{% if pl.slug != '' %}/{{ pl.slug }}{% endif %}/{{ p.base }}{% endcapture %}
   <url><loc>{{ u | absolute_url }}</loc>
 {%- for l in site.data.languages %}{% if l.enabled %}{% capture a %}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ p.base }}{% endcapture %}<xhtml:link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ a | absolute_url }}"/>{% endif %}{% endfor %}
-{%- capture x %}/{{ p.base }}{% endcapture %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ x | absolute_url }}"/><lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod></url>
+{%- capture x %}/{{ p.base }}{% endcapture %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ x | absolute_url }}"/></url>
 {%- endfor %}
 </urlset>

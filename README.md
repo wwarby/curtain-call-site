@@ -14,3 +14,16 @@ All 58 picker languages are live. Copy lives in `_data/i18n/<code>.yml` (English
 ## Usage analytics
 
 `_layouts/default.html` loads `https://i.wwarby.com/s.js` (production builds only, source ID `curtaincall-site`; the app's events are in the app repo's `docs/analytics.md`). It sends `page_view`, `page_leave`, `store_click` (the `data-placement` on `store-cta.html`), `outbound_click`, `support_click` (mailto), `form_submit` (the contact form) and `not_found`, and stores nothing on the device unless a visitor opts out (privacy page buttons). Store links get `ct=curtaincall-site-<placement>`, plus `pt=` once `store.provider_token` in `_data/site.yml` is set.
+
+## Tests
+
+`npm install`, then `npm test` builds the site and runs everything. Nothing talks to the real support worker, Turnstile or analytics: the e2e fixtures stub them and fail a test on any other outside request.
+
+- `npm run test:static`: reads `_site/` for all 58 languages: head metadata, hreflang reciprocity, one h1, heading order, links and anchors, sitemap, robots, JSON-LD price, weight budgets, i18n key parity.
+- `tests/static/privacy-guard.test.mjs`: pins a hash of every Google paragraph on every privacy page (Google's sign-in review). After a deliberate wording change, `npm run privacy:update` and review the snapshot diff.
+- `npm run test:worker`: the contact worker (Node's test runner).
+- `npm run test:e2e`: Playwright against a local GitHub Pages lookalike (`tests/lib/server.mjs`), on Chromium and Pixel 7: layout at 12 widths (320 to 2560), every language at 360px, RTL, behaviour, the support form, axe accessibility, Core Web Vitals (CLS, LCP, long tasks, weight). `npm run test:all-browsers` adds Firefox, WebKit, iPhone and iPad: `npx playwright install firefox webkit` first (only Chromium installs in the cloud sandbox).
+- `npm run test:live`: read-only smoke test of production. It never submits the form.
+- No CI workflow on purpose (Actions minutes): run `npm test` before pushing.
+
+GitHub Pages sets `Cache-Control: max-age=600` and no security headers and we cannot change them; that is the one thing the tests cannot improve.

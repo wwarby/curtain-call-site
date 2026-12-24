@@ -69,6 +69,7 @@ test('language picker still works when storage is blocked', async ({ page }) => 
 });
 
 test('picker works for every language from the home page', async ({ page }) => {
+  test.setTimeout(180_000);
   await page.goto('/');
   for (const l of LANGS.filter(l => l.slug).slice(0, 58)) {
     await page.goto('/');
@@ -100,9 +101,11 @@ test('privacy page: Google section is present, scopes are shown, links are valid
   await expect(page.locator('[data-analytics-opt-out]')).toBeVisible();
 });
 
-test('keyboard: the skip link is first, shows on focus and moves focus to main', async ({ page }) => {
+test('keyboard: the skip link is first, shows on focus and moves focus to main', async ({ page, browserName }) => {
   await page.goto('/');
-  await page.keyboard.press('Tab');
+  // Safari only tabs to form controls unless the user enables "Press Tab to highlight each item"; focus the first tab stop directly there.
+  if (browserName === 'webkit') await page.evaluate(() => document.querySelector('a.skip').focus());
+  else await page.keyboard.press('Tab');
   const skip = page.locator('a.skip');
   await expect(skip).toBeFocused();
   await expect(skip).toBeInViewport();

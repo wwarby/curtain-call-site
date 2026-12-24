@@ -34,15 +34,17 @@ for (const kind of ['', 'support/', 'privacy/']) {
   }
 }
 
-test('every language: home, support and privacy fit a 360px phone', async ({ page }) => {
-  await page.setViewportSize({ width: 360, height: 780 });
-  for (const l of LANGS) for (const kind of ['', 'support/', 'privacy/']) {
-    await page.goto(urlFor(l, kind));
-    const o = await overflow(page);
-    expect(o.scrollW, `${l.code} ${kind}`).toBeLessThanOrEqual(o.vw);
-    expect(o.bad, `${l.code} ${kind}`).toEqual([]);
-  }
-});
+for (const l of LANGS) {
+  test(`${l.code}: home, support and privacy fit a 360px phone`, async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 780 });
+    for (const kind of ['', 'support/', 'privacy/']) {
+      await page.goto(urlFor(l, kind));
+      const o = await overflow(page);
+      expect(o.scrollW, `${l.code} ${kind}`).toBeLessThanOrEqual(o.vw);
+      expect(o.bad, `${l.code} ${kind}`).toEqual([]);
+    }
+  });
+}
 
 test('every language: direction and language attributes are applied and the page is not blank', async ({ page }) => {
   for (const l of LANGS) {

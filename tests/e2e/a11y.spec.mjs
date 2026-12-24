@@ -27,12 +27,11 @@ test('axe: 404 page', async ({ page }) => {
   expect(await run(page, '/nope/')).toEqual([]);
 });
 
-test('axe: every language home page (default rules)', async ({ page }) => {
-  test.setTimeout(180_000);
-  const bad = [];
-  for (const l of LANGS) { const v = await run(page, urlFor(l)); if (v.length) bad.push(l.code + ': ' + v.join('; ')); }
-  expect(bad).toEqual([]);
-});
+for (const l of LANGS) {
+  test(`axe: ${l.code} home page (default rules)`, async ({ page }) => {
+    expect(await run(page, urlFor(l))).toEqual([]);
+  });
+}
 
 test('touch targets on a phone are at least 24x24 CSS px (WCAG 2.2) and primary buttons 44px', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 800 });

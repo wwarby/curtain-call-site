@@ -11,8 +11,9 @@ export const test = base.extend({
     page.apiCalls = apiCalls;
     page.apiResponse = { status: 200, body: '{"ok":true}' };
     page.on('pageerror', e => problems.push('pageerror: ' + e.message));
-    page.on('console', m => { if (m.type() === 'error' && !(page.expectHttpErrors && /Failed to load resource/.test(m.text()))) problems.push('console.error: ' + m.text()); });
-    page.on('requestfailed', r => { if (r.url().startsWith(baseURL)) problems.push('request failed: ' + r.url()); });
+    page.on('console', m => { if (m.type() === 'error' && !(page.expectHttpErrors && /Failed to load resource|Cross-Origin Request Blocked/.test(m.text()))) problems.push('console.error: ' + m.text()); });
+    // A fetch cut off by navigating away is reported as failed by WebKit and Firefox: not a site problem.
+    page.on('requestfailed', r => { if (r.url().startsWith(baseURL) && !/cancel|abort/i.test(r.failure()?.errorText ?? '')) problems.push('request failed: ' + r.url()); });
     page.on('response', r => { if (r.url().startsWith(baseURL) && r.status() >= 400 && !page.expectHttpErrors) problems.push(`${r.status()}: ${r.url()}`); });
     await page.route(u => !u.href.startsWith(baseURL), async route => {
       const url = route.request().url();

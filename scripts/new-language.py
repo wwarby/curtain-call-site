@@ -17,6 +17,6 @@ for line in rows:
             d = f'{root}/{slug}/{base}'.rstrip('/')
             os.makedirs(d, exist_ok=True)
             open(f'{d}/index.html', 'w', encoding='utf-8').write(
-                f'---\nlayout: default\nlang: {code}\nbase: "{base}"\npage_kind: {kind}\n{extra}---\n{{% include pages/{kind}.html %}}\n')
+                f'---\nlayout: default\nlang: "{code}"\nbase: "{base}"\npage_kind: {kind}\n{extra}---\n{{% include pages/{kind}.html %}}\n')
     out.append(line)
 open(f'{root}/_data/languages.yml', 'w', encoding='utf-8').write('\n'.join(out))
